@@ -1,136 +1,142 @@
 {
-  "date": "2026-11-28",
-  "dagur": 28,
+  "date": "2026-11-29",
+  "dagur": 29,
   "manudur": "nóvember",
-  "vikudagur": "Laugardagur",
-  "dagurArsins": 332,
-  "sunrise": "10:35",
-  "sunset": "15:53",
-  "mmdd": "11-28",
+  "vikudagur": "Sunnudagur",
+  "dagurArsins": 333,
+  "sunrise": "10:39",
+  "sunset": "15:51",
+  "mmdd": "11-29",
   "manudurNr": 11,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan daginn, kæru sagnfræðivinir! Vonandi hafið þið það gott í nóvemberrigningunni. Í dag er dagurinn sem minnir okkur á að jafnvel í miðri mestu tækniþróun geta óvæntir hlutir gerst – hvort sem það er uppgötvun á nýjum stjörnum eða einfaldlega það að bíll keppir í fyrsta skipti. Allt er hægt!",
-  "nafnadagur": "Auðunn",
+  "kvedja": "Góðan daginn, kæru sagnfræðiunnendur! Það er 29. nóvember, og dagurinn býður upp á sannkallaða sögulega veislu, allt frá tónlistargoðsögnum til knattspyrnuklúbba og jafnvel nokkurra apakatta í geimnum. Vonandi eigið þið jafn góðan dag og Michael Jackson árið 1982!",
+  "nafnadagur": "Steinunn",
   "atburdir": [
     {
-      "ar": "2016",
-      "texti": "LaMia flug 2933 brotlenti nálægt Medellín í Kólumbíu, þar sem 71 lést, margir þeirra leikmenn Chapecoense knattspyrnuliðsins."
+      "ar": "1982",
+      "texti": "Platan Thriller eftir Michael Jackson, sem er mest selda plata allra tíma, kom út."
     },
     {
-      "ar": "1979",
-      "texti": "Flugvél Air New Zealand, flug 901, flaug á Erebusfjall á Suðurskautslandinu með þeim afleiðingum að allir 257 um borð létust."
+      "ar": "1972",
+      "texti": "Atari tilkynnti útgáfu tölvuleiksins Pong, sem var einn fyrsti tölvuleikurinn til að ná miklum vinsældum í spilakössum og heimatölvum."
     },
     {
-      "ar": "1967",
-      "texti": "Jocelyn Bell Burnell tók eftir „rusli“ í gögnum frá útvarpssjónauka, sem reyndist vera frá PSR B1919+21, fyrsta púlsinum sem uppgötvaðist."
+      "ar": "1961",
+      "texti": "Um borð í Mercury-Atlas 5 varð simpansinn Enos fyrsti apinn til að fara á braut um jörðu."
     },
     {
-      "ar": "1925",
-      "texti": "Grand Ole Opry, lengsta samfellda útvarpsútsendingin í Bandaríkjunum, fór fyrst í loftið á WSM í Nashville, Tennessee."
+      "ar": "1899",
+      "texti": "FC Barcelona, einn farsælasti knattspyrnuklúbbur Spánar, var stofnaður af svissneska knattspyrnufrumkvöðlinum Joan Gamper."
     },
     {
-      "ar": "1660",
-      "texti": "Robert Boyle, John Wilkins, Christopher Wren og aðrir leiðandi vísindamenn hittust í Gresham College í London til að stofna lærdómsfélag, nú þekkt sem Royal Society."
+      "ar": "1781",
+      "texti": "Áhöfn breska þrælaflutningaskipsins Zong, sem var orðin vatnslítil, hóf að drepa yfir 130 þræla með því að kasta þeim í sjóinn til að krefjast tryggingabóta."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1700",
-      "texti": "Nýi stíllinn, gregoríska tímatalið, gekk í gildi á Íslandi, og þar með hoppuðum við yfir nokkra daga í einu vetfangi!",
+      "ar": "1906",
+      "texti": "Verkið „Rís þú unga Íslands merki“, ljóð Einars Benediktssonar við lag Sigfúsar Einarssonar, var frumflutt í Iðnaðarmannahúsinu í Reykjavík.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1930",
+      "texti": "Kommúnistaflokkur Íslands var stofnaður eftir klofning úr Alþýðuflokknum.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "1905",
-      "texti": "Gosdrykkjagerðin Sanitas var stofnuð í Reykjavík, sem gladdi eflaust marga þyrsta Reykvíkinga.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1974",
+      "texti": "Þjóðverjar settu löndunarbann á íslensk skip í þýskum höfnum vegna landhelgisdeilunnar.",
+      "landshluti": "Erlendis"
     },
     {
-      "ar": "1971",
-      "texti": "Bústaðakirkja var vígð, og hefur síðan þjónað samfélaginu í Bústaðahverfinu.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1998",
-      "texti": "Stofnfundur Frjálslynda flokksins var haldinn í Rúgbrauðsgerðinni, sem markaði nýtt kafla í íslenskum stjórnmálum.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1986",
+      "texti": "Lottó, happdrætti rekið af Íslenskri getspá, hóf göngu sína.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Alan Ritchson",
-      "starfsgrein": "amerískur leikari",
-      "ar": "1982"
+      "nafn": "Anna Faris",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1976"
     },
     {
-      "nafn": "Karen Gillan",
-      "starfsgrein": "skosk leikkona",
-      "ar": "1987"
+      "nafn": "Chadwick Boseman",
+      "starfsgrein": "bandarískur leikari og leikskáld",
+      "ar": "1976"
     },
     {
-      "nafn": "Jon Stewart",
-      "starfsgrein": "amerískur grínisti og sjónvarpsmaður",
-      "ar": "1962"
+      "nafn": "C. S. Lewis",
+      "starfsgrein": "breskur rithöfundur",
+      "ar": "1898"
     },
     {
-      "nafn": "William Blake",
-      "starfsgrein": "enskt skáld og listmálari",
-      "ar": "1757"
+      "nafn": "Don Cheadle",
+      "starfsgrein": "bandarískur leikari",
+      "ar": "1964"
     }
   ],
-  "afmaeli_island": [],
+  "afmaeli_island": [
+    {
+      "nafn": "Didda",
+      "starfsgrein": "íslenskt skáld",
+      "ar": "1964"
+    }
+  ],
   "spurningar": [
     {
-      "spurning": "Hvaða útvarpsútsending, sem fór fyrst í loftið þennan dag, er lengsta samfellda útvarpsútsendingin í Bandaríkjunum?",
+      "spurning": "Hvaða tölvuleikur var gefinn út af Atari þennan dag árið 1972?",
       "svor": [
-        "Grand Ole Opry",
-        "The Lone Ranger",
-        "Amos 'n' Andy",
-        "War of the Worlds"
+        "Pac-Man",
+        "Space Invaders",
+        "Pong",
+        "Tetris"
       ],
-      "rett": 0,
-      "skyring": "Grand Ole Opry hefur skemmt hlustendum í áratugi!"
+      "rett": 2,
+      "skyring": "Pong var einn af fyrstu tölvuleikjunum til að ná miklum vinsældum."
     },
     {
-      "spurning": "Hvaða kirkja var vígð á Íslandi þennan dag árið 1971?",
+      "spurning": "Hvaða fræga knattspyrnulið var stofnað þennan dag árið 1899?",
       "svor": [
-        "Hallgrímskirkja",
-        "Bústaðakirkja",
-        "Akureyrarkirkja",
-        "Hafnarfjarðarkirkja"
+        "Real Madrid",
+        "Manchester United",
+        "FC Barcelona",
+        "Bayern München"
       ],
-      "rett": 1,
-      "skyring": "Bústaðakirkja hefur verið miðpunktur í sínu hverfi síðan."
+      "rett": 2,
+      "skyring": "FC Barcelona var stofnað af svissneska knattspyrnufrumkvöðlinum Joan Gamper."
     },
     {
-      "spurning": "Hvaða frægi vísindafélag var stofnað í London þennan dag árið 1660?",
+      "spurning": "Hvaða íslenska happdrætti hóf göngu sína þennan dag árið 1986?",
       "svor": [
-        "Royal Astronomical Society",
-        "Royal Society",
-        "Linnean Society of London",
-        "Geological Society of London"
+        "Íslenskir getraunir",
+        "Lottó",
+        "Happdrætti Háskólans",
+        "Jóker"
       ],
       "rett": 1,
-      "skyring": "Royal Society er elsta starfandi lærdómsfélag heims!"
+      "skyring": "Lottó hefur glatt marga Íslendinga síðan 1986."
     }
   ],
-  "tonlistUSA": "I Will Always Love You – Whitney Houston (1992)",
-  "tonlistUK": "I Will Always Love You – Whitney Houston (1992)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "Billie Jean – Michael Jackson (1983)",
+  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
+  "bio": "E.T. the Extra-Terrestrial (1982)",
   "ord_dagsins": {
-    "ord": "Glotti",
-    "skyring": "Létt og glettin brosaðferð sem gefur til kynna ánægju eða sprell."
+    "ord": "sagnfræði",
+    "skyring": "Vísindagrein sem fjallar um atburði og þróun í fortíðinni."
   },
-  "vissir_thu": "Gregoríska tímatalið var tekið upp á Íslandi þennan dag árið 1700, sem þýddi að 11 dögum var sleppt úr almanakinu til að samræma sig við meginland Evrópu!",
-  "stjornuspa": "Bogmaður, í dag gætirðu fundið nýja leið til að sigra hindrun, eða jafnvel uppgötvað nýjan \"púls\" í lífi þínu. Mundu að hlátur lengir lífið, svo glottu aðeins meira en venjulega!",
+  "vissir_thu": "Michael Jackson's Thriller er enn mest selda plata allra tíma, með yfir 70 milljónir seldra eintaka um allan heim.",
+  "stjornuspa": "Bogmaður, í dag gætir þú fundið þig í miðpunkti athygli, rétt eins og stórstjarna á sviði. Mundu bara að halda fótum á jörðinni – nema þú sért simpansi á braut um jörðu, þá er það allt í lagi!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rescate_de_Polic%C3%ADa_al_vuelo_2933_-_05_%28cropped%29.jpg/500px-Rescate_de_Polic%C3%ADa_al_vuelo_2933_-_05_%28cropped%29.jpg",
-    "ar": "2016",
-    "texti": "LaMia flug 2933 brotlenti nálægt Medellín í Kólumbíu, þar sem 71 lést, margir þeirra leikmenn Chapecoense knattspyrnuliðsins.",
-    "heimild": "https://en.wikipedia.org/wiki/LaMia_Flight_2933",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/500px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg",
+    "ar": "1982",
+    "texti": "Platan Thriller eftir Michael Jackson, sem er mest selda plata allra tíma, kom út.",
+    "heimild": "https://en.wikipedia.org/wiki/Michael_Jackson",
     "breidd": 330,
-    "haed": 346
+    "haed": 439
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-11-28",
-  "verdlag": "Árið 1982 kostaði eintak af Morgunblaðinu um 8 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 36-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-11-29",
+  "verdlag": "Árið 2000 kostaði eintak af Morgunblaðinu um 150 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.3-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
