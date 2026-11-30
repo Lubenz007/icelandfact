@@ -6,39 +6,34 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "10:41",
   "sunset": "15:49",
-  "kvedja": "Góðan og gleðilegan 30. nóvember! Í dag sparkar sagan bolta í Glasgow, kveikir á hitaveitunni í Reykjavík og lætur meira að segja loftstein detta inn um þakið — svo hafðu kaffibollann innan seilingar og hjálminn sömuleiðis.",
-  "nafnadagur": "",
+  "kvedja": "Góðan daginn, kæru sagnfræðivinir! Í dag er 30. nóvember, og við skulum kafa ofan í söguna með opnum hug og glotti á vör. Þetta er dagurinn þegar óvæntir hlutir gerast – hvort sem það er loftsteinn sem lendir í stofunni, eða bara nýtt lýðveldi sem fæðist! Hvað sem gerist, þá er alltaf gaman að læra eitthvað nýtt.",
+  "nafnadagur": "Jón",
   "atburdir": [
     {
-      "ar": "1700",
-      "texti": "Sænskar hersveitir undir stjórn Karls 12. unnu sigur á rússneska hernum í orrustunni við Narva í Norðurlandaófriðnum mikla."
+      "ar": "2021",
+      "texti": "Barbados, sem hafði verið sjálfstætt ríki innan Breska samveldisins í 55 ár, varð lýðveldi og Sandra Mason tók við embætti sem fyrsti forseti landsins."
     },
     {
-      "ar": "1803",
-      "texti": "Leiðangur undir stjórn Francisco Javier de Balmis lagði af stað frá A Coruña á Spáni til að bólusetja milljónir manna í Suður-Ameríku og Asíu gegn bólusótt — heilbrigðisátak á tímum seglskipa."
-    },
-    {
-      "ar": "1872",
-      "texti": "Skotland og England mættust á Hamilton Crescent í Glasgow í fyrsta opinbera landsleik knattspyrnusögunnar. Leiknum lauk markalausum, svo fyrsta landsleikjamarkið varð að bíða."
-    },
-    {
-      "ar": "1936",
-      "texti": "Alan Turing birti fyrstu ítarlegu lýsinguna á Turing-vélinni, fræðilegu tæki sem gat líkt eftir rökvísi hvers kyns reiknirits og varð ein af undirstöðum tölvunarfræðinnar."
+      "ar": "1979",
+      "texti": "Rokkóperan og hugmyndafræðilega platan „The Wall“ eftir bresku hljómsveitina Pink Floyd kom fyrst út."
     },
     {
       "ar": "1954",
-      "texti": "Loftsteinn braust gegnum þak í Sylacauga í Alabama og hæfði sofandi konu. Þetta var fyrsta staðfesta tilfellið þar sem maður slasaðist af fyrirbæri utan úr geimnum — heldur ókurteis himnasending."
+      "texti": "Loftsteinn skall í gegnum þak í Sylacauga, Alabama, og lenti á sofandi konu, sem er fyrsta staðfesta tilfellið þar sem manneskja slasaðist af völdum geimfars."
+    },
+    {
+      "ar": "1936",
+      "texti": "Enski stærðfræðingurinn Alan Turing birti fyrstu upplýsingar um Turing-vélina, sem er óhlutbundin vél sem getur hermt eftir rökfræði hvers kyns tölvuforrits."
+    },
+    {
+      "ar": "1872",
+      "texti": "Fyrsti alþjóðlegi knattspyrnuleikurinn fór fram í Glasgow, Skotlandi, milli Skotlands og Englands."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1916",
-      "texti": "Goðafoss strandaði í hríðarveðri við Straumnes norðan Aðalvíkur á Hornströndum. Skipið náðist ekki aftur á flot, en öllum um borð var bjargað.",
-      "landshluti": "Vestfirðir"
-    },
-    {
-      "ar": "1943",
-      "texti": "Heitt vatn frá Reykjum í Mosfellssveit barst til Reykjavíkur og Listasafn Einars Jónssonar varð fyrst húsa til að tengjast hinni nýju hitaveitu.",
+      "ar": "1960",
+      "texti": "Ungmennafélagið Stjarnan var stofnað í Garðabæ.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
@@ -47,107 +42,112 @@
       "landshluti": "Erlendis"
     },
     {
+      "ar": "1943",
+      "texti": "Hitaveita kom til Reykjavíkur frá Reykjum í Mosfellssveit og var fyrst tengt í Listasafn Einars Jónssonar.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
       "ar": "2007",
-      "texti": "Kárahnjúkavirkjun var gangsett við formlega athöfn og eitt stærsta virkjunarverkefni Íslandssögunnar þar með tekið formlega í notkun.",
+      "texti": "Kárahnjúkavirkjun var gangsett við formlega athöfn.",
       "landshluti": "Austurland"
     }
   ],
   "afmaeli": [
     {
       "nafn": "Ben Stiller",
-      "starfsgrein": "leikari, leikstjóri og handritshöfundur",
+      "starfsgrein": "bandarískur leikari, leikstjóri og framleiðandi",
       "ar": "1965"
     },
     {
-      "nafn": "Billy Idol",
-      "starfsgrein": "söngvari og lagahöfundur",
-      "ar": "1955"
+      "nafn": "Winston Churchill",
+      "starfsgrein": "forsætisráðherra Bretlands og Nóbelsverðlaunahafi",
+      "ar": "1874"
     },
     {
-      "nafn": "Bo Jackson",
-      "starfsgrein": "hafnabolta- og ruðningsleikmaður",
-      "ar": "1962"
+      "nafn": "Woody Allen",
+      "starfsgrein": "bandarískur leikari, leikstjóri og handritshöfundur",
+      "ar": "1935"
     },
     {
-      "nafn": "Colin Mochrie",
-      "starfsgrein": "grínisti og leikari",
-      "ar": "1957"
+      "nafn": "Kaley Cuoco",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1985"
     },
     {
-      "nafn": "Andrea Palladio",
-      "starfsgrein": "arkitekt og byggingarlistafræðingur",
-      "ar": "1508"
+      "nafn": "Mark Twain",
+      "starfsgrein": "bandarískur rithöfundur og húmoristi",
+      "ar": "1835"
     }
   ],
   "afmaeli_island": [
     {
       "nafn": "Friðrik G. Olgeirsson",
-      "starfsgrein": "sagnfræðingur",
+      "starfsgrein": "íslenskur sagnfræðingur",
       "ar": "1950"
     },
     {
       "nafn": "Haraldur Níelsson",
-      "starfsgrein": "guðfræðingur",
+      "starfsgrein": "íslenskur guðfræðingur",
       "ar": "1868"
     },
     {
       "nafn": "Ásgeir Jónsson frá Gottorp",
-      "starfsgrein": "rithöfundur",
+      "starfsgrein": "íslenskur rithöfundur",
       "ar": "1876"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða tvö lönd léku fyrsta opinbera landsleik knattspyrnusögunnar?",
+      "spurning": "Hvaða hljómsveit gaf út rokkóperuna „The Wall“ þennan dag árið 1979?",
       "svor": [
-        "Skotland og England",
-        "England og Wales",
-        "Skotland og Írland",
-        "Frakkland og Belgía"
+        "Pink Floyd",
+        "Led Zeppelin",
+        "The Beatles",
+        "Queen"
       ],
       "rett": 0,
-      "skyring": "Skotland og England gerðu markalaust jafntefli í Glasgow árið 1872."
+      "skyring": "Pink Floyd sendi frá sér þessa frægu plötu árið 1979."
     },
     {
-      "spurning": "Hvað varð fyrst húsa í Reykjavík til að tengjast nýju hitaveitunni árið 1943?",
+      "spurning": "Hvaða frægi bandaríski leikari og leikstjóri fæddist þennan dag árið 1965?",
       "svor": [
-        "Alþingishúsið",
-        "Landspítalinn",
-        "Listasafn Einars Jónssonar",
-        "Hótel Borg"
-      ],
-      "rett": 2,
-      "skyring": "Listasafn Einars Jónssonar fékk ylinn fyrst — listin þurfti greinilega ekki að skjálfa lengur."
-    },
-    {
-      "spurning": "Hvaða fræðimaður birti lýsingu á fræðilegu reiknivélinni sem síðar var kennd við hann?",
-      "svor": [
-        "Isaac Newton",
-        "Alan Turing",
-        "Albert Einstein",
-        "Niels Bohr"
+        "Adam Sandler",
+        "Ben Stiller",
+        "Will Ferrell",
+        "Jim Carrey"
       ],
       "rett": 1,
-      "skyring": "Alan Turing lagði með Turing-vélinni mikilvægan fræðilegan grunn að nútímatölvum."
+      "skyring": "Ben Stiller, sem við þekkjum úr mörgum gamanmyndum, á afmæli í dag."
+    },
+    {
+      "spurning": "Hvaða íslenska handrit keyptu bankar á uppboði í London árið 1965?",
+      "svor": [
+        "Flateyjarbók",
+        "Grágás",
+        "Skarðsbók",
+        "Króksfjarðarbók"
+      ],
+      "rett": 2,
+      "skyring": "Skarðsbók var eina forníslenska handritið í einkaeigu á þeim tíma."
     }
   ],
-  "tonlistUSA": "No Diggity – Blackstreet featuring Dr. Dre (1996)",
-  "tonlistUK": "I Will Always Love You – Whitney Houston (1992)",
-  "bio": "Rocky IV (1985)",
+  "tonlistUSA": "You've Lost That Lovin' Feelin' – The Righteous Brothers (1964)",
+  "tonlistUK": "I Feel Fine – The Beatles (1964)",
+  "bio": "The Sound of Music (1965)",
   "ord_dagsins": {
-    "ord": "hrapsteinn",
-    "skyring": "Hrapsteinn er loftsteinn sem hefur komist í gegnum lofthjúpinn og fallið til jarðar."
+    "ord": "glæpur",
+    "skyring": "Sjaldgæft orð sem þýðir glæsileiki eða fegurð."
   },
-  "vissir_thu": "Loftsteinninn sem féll í Sylacauga árið 1954 fór fyrst í gegnum húsþak áður en hann hæfði sofandi konu og varð fyrsta staðfesta geimfyrirbærið til að valda manni áverka.",
-  "stjornuspa": "Bogmaður, dagurinn kallar á stórar hugmyndir, víðar buxur og ferðalag sem gæti allt eins hafist við landakortið á eldhúsveggnum. Gættu þess þó að lofa ekki meiru en þú getur staðið við — jafnvel bjartsýni þarf stundum vasareikni.",
+  "vissir_thu": "Fyrsti alþjóðlegi knattspyrnuleikur sögunnar, milli Skotlands og Englands, endaði með markalausu jafntefli.",
+  "stjornuspa": "Bogmaðurinn, í dag gætir þú fundið óvæntar lausnir á gömlum vandamálum – kannski jafnvel með smá geimveruhjálp! Vertu opinn fyrir nýjum hugmyndum og ekki vera hræddur við að skjóta á markið.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Great_Northern_War_Collage.jpg/500px-Great_Northern_War_Collage.jpg",
-    "ar": "1700",
-    "texti": "Sænskar hersveitir undir stjórn Karls 12. unnu sigur á rússneska hernum í orrustunni við Narva í Norðurlandaófriðnum mikla.",
-    "heimild": "https://en.wikipedia.org/wiki/Great_Northern_War",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Flag_of_Barbados_%28alternate_construction%29.svg/500px-Flag_of_Barbados_%28alternate_construction%29.svg.png",
+    "ar": "2021",
+    "texti": "Barbados, sem hafði verið sjálfstætt ríki innan Breska samveldisins í 55 ár, varð lýðveldi og Sandra Mason tók við embætti sem fyrsti forseti landsins.",
+    "heimild": "https://en.wikipedia.org/wiki/Barbados",
     "breidd": 330,
-    "haed": 376
+    "haed": 220
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-11-30"
 }
