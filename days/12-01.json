@@ -6,148 +6,143 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "10:44",
   "sunset": "15:47",
-  "kvedja": "Góðan og gleðilegan 1. desember! Í dag kveikjum við á fullveldinu, vitanum og söguljósinu sjálfu — og minnumst þess að jafnvel stórar þjóðfélagsbreytingar geta hafist á því einu að manneskja neiti að standa upp úr strætósæti. Haltu þínu striki í dag, með hlýju og örlitlu sagnfræðingsglotti.",
-  "nafnadagur": "",
+  "kvedja": "Góðan daginn, kæru lesendur! Í dag, 1. desember, fögnum við fullveldi Íslands – dagur sem minnir okkur á sjálfstæði og sjálfsákvörðunarrétt. En þessi dagur er líka fullur af óvæntum atburðum víðsvegar um heiminn, allt frá fótboltavöllum til pólitískra sviða. Leyfum okkur að kafa ofan í söguna!",
+  "nafnadagur": "Blær",
   "atburdir": [
     {
-      "ar": "1822",
-      "texti": "Pedro I var krýndur fyrsti keisari Brasilíu, aðeins sjö vikum eftir að valdatíð hans hófst á 24 ára afmælisdeginum. Sumir fá köku á afmælinu, aðrir heilt keisaradæmi."
-    },
-    {
-      "ar": "1918",
-      "texti": "Með undirritun Sambandslaganna viðurkenndi Danmörk Ísland sem frjálst og fullvalda ríki í konungssambandi við Danmörku."
-    },
-    {
-      "ar": "1955",
-      "texti": "Rosa Parks var handtekin í Montgomery í Alabama eftir að hún neitaði að láta hvítum manni eftir sæti sitt í strætisvagni. Atvikið varð kveikjan að strætisvagnasniðgöngunni í Montgomery og mikilvægu skrefi í bandarísku réttindabaráttunni."
+      "ar": "2019",
+      "text": "Vivianne Miedema skoraði sex mörk og átti fjórar stoðsendingar fyrir Arsenal W.F.C. í 11–1 sigri þeirra á Bristol City W.F.C., sem sló met yfir flest mörk skoruð í einum leik í FA Women's Super League."
     },
     {
       "ar": "1991",
-      "texti": "Yfir 92 prósent kjósenda samþykktu sjálfstæðisyfirlýsingu Úkraínu í þjóðaratkvæðagreiðslu. Niðurstaðan var svo afgerandi að kjörkassarnir þurftu vart að hvísla."
+      "text": "Þjóðaratkvæðagreiðsla sem haldin var til að staðfesta sjálfstæðisyfirlýsingu Úkraínu var samþykkt með yfir 92 prósentum atkvæða."
     },
     {
-      "ar": "2019",
-      "texti": "Vivianne Miedema skoraði sex mörk og lagði upp fjögur þegar Arsenal vann Bristol City 11–1. Leikurinn sló markamet ensku úrvalsdeildar kvenna."
+      "ar": "1959",
+      "text": "Tólf lönd undirrituðu Suðurskautssáttmálann, fyrsta vopnaeftirlitssamninginn sem gerður var í Kalda stríðinu, sem bannaði hernaðarstarfsemi á Suðurskautslandinu og gerði það að vísindarannsóknarsvæði."
+    },
+    {
+      "ar": "1955",
+      "text": "Rosa Parks var handtekin fyrir að neita að gefa eftir sæti sitt í almenningsvagni fyrir hvítum manni í Montgomery, Alabama, Bandaríkjunum, sem kveikti Montgomery strætisvagnaboycottinn."
+    },
+    {
+      "ar": "1953",
+      "text": "Bandaríska karlatímaritið Playboy var stofnað í Chicago af Hugh Hefner og félögum hans."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1878",
-      "texti": "Fyrsti viti Íslands, Reykjanesviti á Valahnúk, var tekinn í notkun og hóf að leiðbeina sjófarendum við hrikalega ströndina.",
-      "landshluti": "Reykjanes"
-    },
-    {
       "ar": "1918",
-      "texti": "Sambandslagasamningur Íslands og Danmerkur gekk í gildi og Ísland varð frjálst og fullvalda ríki. Íslenski fáninn var dreginn að húni sem fullgildur þjóðfáni, en hátíðahöld voru látlaus vegna spánsku veikinnar.",
+      "text": "Sambandslagasamningur Íslands og Danmerkur gekk í gildi og varð Ísland þá frjálst og fullvalda ríki. Um leið féllu stöðulögin frá 1871 úr gildi. Íslenski fáninn var dreginn að húni í fyrsta sinn sem fullgildur þjóðfáni. Lítið var um hátíðahöld, og olli spánska veikin þar mestu um. Dagurinn er almennt kallaður fullveldisdagurinn.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "1972",
-      "texti": "Áhugafólk um varðveislu Bernhöftstorfunnar gekk blysför um miðborg Reykjavíkur. Húsvernd var þar bókstaflega sett í sviðsljósið.",
+      "ar": "1918",
+      "text": "Vísindafélag Íslendinga var stofnað.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1994",
-      "texti": "Þjóðarbókhlaðan var opnuð í Reykjavík og fékk þjóðin þar veglegt heimili fyrir bækur, handrit og fróðleiksfýsn.",
+      "ar": "1878",
+      "text": "Fyrsti viti á Íslandi var tekinn í notkun, Reykjanesviti á Valahnúk.",
+      "landshluti": "Reykjanes"
+    },
+    {
+      "ar": "1932",
+      "text": "Sjálfvirkar símstöðvar voru teknar í notkun í Reykjavík og Hafnarfirði og misstu þá margir tugir símastúlkna vinnu sína.",
       "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Zoë Kravitz",
+      "starfsgrein": "bandarísk leikkona, söngkona og fyrirsæta",
+      "ar": "1988"
+    },
+    {
       "nafn": "Bette Midler",
-      "starfsgrein": "söngkona, leikkona og framleiðandi",
+      "starfsgrein": "bandarísk söngkona, lagahöfundur, leikkona og framleiðandi",
       "ar": "1945"
     },
     {
-      "nafn": "Alexandra af Danmörku",
-      "starfsgrein": "Bretadrottning og keisaraynja Indlands",
-      "ar": "1844"
+      "nafn": "Sarah Silverman",
+      "starfsgrein": "bandarísk grínisti, leikkona og söngkona",
+      "ar": "1970"
     },
     {
-      "nafn": "Brad Delson",
-      "starfsgrein": "gítarleikari og upptökustjóri",
-      "ar": "1977"
-    },
-    {
-      "nafn": "Candace Bushnell",
-      "starfsgrein": "blaðamaður og rithöfundur",
-      "ar": "1958"
-    },
-    {
-      "nafn": "Andrew Adamson",
-      "starfsgrein": "kvikmyndaleikstjóri, framleiðandi og handritshöfundur",
-      "ar": "1966"
+      "nafn": "Riz Ahmed",
+      "starfsgrein": "enskur leikari og rappari",
+      "ar": "1982"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Eggert Stefánsson",
-      "starfsgrein": "söngvari",
-      "ar": "1890"
-    },
-    {
       "nafn": "Eggert Ólafsson",
-      "starfsgrein": "skáld og náttúrufræðingur",
+      "starfsgrein": "íslenskt skáld",
       "ar": "1726"
     },
     {
+      "nafn": "Eggert Stefánsson",
+      "starfsgrein": "íslenskur söngvari",
+      "ar": "1890"
+    },
+    {
       "nafn": "Halldór Stefánsson",
-      "starfsgrein": "rithöfundur",
+      "starfsgrein": "íslenskur rithöfundur",
       "ar": "1892"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða kona var handtekin 1. desember 1955 fyrir að neita að gefa eftir sæti sitt í strætisvagni?",
+      "spurning": "Hvaða merkilega atburður átti sér stað á Íslandi 1. desember 1918?",
       "svor": [
-        "Rosa Parks",
-        "Bette Midler",
-        "Candace Bushnell",
-        "Alexandra af Danmörku"
-      ],
-      "rett": 0,
-      "skyring": "Rosa Parks stóð föst á sínu með því að sitja kyrr og varð tákn réttindabaráttunnar."
-    },
-    {
-      "spurning": "Hvað var tekið í notkun á Valahnúk árið 1878?",
-      "svor": [
-        "Fyrsta sjálfvirka símstöðin",
-        "Fyrsti viti Íslands",
-        "Fyrsta útvarpsloftnetið",
-        "Fyrsta almenningsbókasafnið"
+        "Fyrsti viti landsins var tekinn í notkun",
+        "Sambandslagasamningurinn gekk í gildi",
+        "Sjálfvirkar símstöðvar voru teknar í notkun",
+        "Vísindafélag Íslendinga var stofnað"
       ],
       "rett": 1,
-      "skyring": "Reykjanesviti varð fyrsti viti landsins og lýsti sjófarendum leið."
+      "skyring": "Þann 1. desember 1918 varð Ísland frjálst og fullvalda ríki!"
     },
     {
-      "spurning": "Hversu mörg mörk skoraði Vivianne Miedema í 11–1 sigri Arsenal árið 2019?",
+      "spurning": "Hvaða tímarit var stofnað af Hugh Hefner þennan dag árið 1953?",
       "svor": [
-        "Fjögur",
-        "Fimm",
-        "Sex",
-        "Átta"
+        "Vogue",
+        "Time",
+        "Playboy",
+        "National Geographic"
       ],
       "rett": 2,
-      "skyring": "Miedema skoraði sex mörk og lagði auk þess upp fjögur — býsna drjúgur vinnudagur."
+      "skyring": "Playboy tímaritið sá dagsins ljós þennan dag árið 1953."
+    },
+    {
+      "spurning": "Hvaða söngkona, leikkona og grínisti á afmæli í dag?",
+      "svor": [
+        "Zoë Kravitz",
+        "Bette Midler",
+        "Sarah Silverman",
+        "Janelle Monáe"
+      ],
+      "rett": 2,
+      "skyring": "Sarah Silverman, hin fyndna og hæfileikaríka, fagnar afmæli í dag!"
     }
   ],
   "tonlistUSA": "Physical – Olivia Newton-John (1981)",
-  "tonlistUK": "I Should Have Known Better – Jim Diamond (1984)",
-  "bio": "Frozen (2013)",
+  "tonlistUK": "Bohemian Rhapsody – Queen (1975)",
+  "bio": "Star Wars: Episode V – The Empire Strikes Back (1980)",
   "ord_dagsins": {
-    "ord": "árdegis",
-    "skyring": "Orðið merkir fyrri hluta dags, einkum tímann fyrir hádegi."
+    "ord": "kyrrþey",
+    "skyring": "Í laumi eða hljóði, án þess að vekja athygli."
   },
-  "vissir_thu": "Í þjóðaratkvæðagreiðslunni um sjálfstæði Úkraínu árið 1991 greiddu meira en 92 prósent atkvæði með sjálfstæði.",
-  "stjornuspa": "Bogmaður, í dag blæs fullveldisvindur í seglin og þú finnur óvænta löngun til að lýsa upp skammdegið eins og Reykjanesviti. Gættu þess þó að lofa ekki heilu keisaradæmi áður en kaffið er komið í bollann.",
+  "vissir_thu": "Suðurskautssáttmálinn, sem undirritaður var 1. desember 1959, tryggir að Suðurskautslandið verði notað í friðsamlegum tilgangi, aðallega vísindarannsóknum, og bannaði allar hernaðarathafnir á svæðinu.",
+  "stjornuspa": "Bogmaður, í dag gætirðu fundið óvæntar lausnir á gömlum vandamálum, kannski með smá húmor. Mundu að jafnvel í alvarlegustu málum er alltaf pláss fyrir léttleika.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DpedroI-brasil-full_%28cropped%29.jpg/500px-DpedroI-brasil-full_%28cropped%29.jpg",
-    "ar": "1822",
-    "texti": "Pedro I var krýndur fyrsti keisari Brasilíu, aðeins sjö vikum eftir að valdatíð hans hófst á 24 ára afmælisdeginum. Sumir fá köku á afmælinu, aðrir heilt keisaradæmi.",
-    "heimild": "https://en.wikipedia.org/wiki/Pedro_I_of_Brazil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Miedemavliverpool.jpg/500px-Miedemavliverpool.jpg",
+    "ar": "2019",
+    "texti": "Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.",
+    "heimild": "https://en.wikipedia.org/wiki/Vivianne_Miedema",
     "breidd": 330,
-    "haed": 427
+    "haed": 550
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-01"
 }

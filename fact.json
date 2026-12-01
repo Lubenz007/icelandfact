@@ -1,157 +1,152 @@
 {
-  "date": "2026-11-30",
-  "dagur": 30,
-  "manudur": "nóvember",
-  "vikudagur": "Mánudagur",
-  "dagurArsins": 334,
-  "sunrise": "10:41",
-  "sunset": "15:49",
-  "mmdd": "11-30",
-  "manudurNr": 11,
+  "date": "2026-12-01",
+  "dagur": 1,
+  "manudur": "desember",
+  "vikudagur": "Þriðjudagur",
+  "dagurArsins": 335,
+  "sunrise": "10:45",
+  "sunset": "15:47",
+  "mmdd": "12-01",
+  "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan daginn, kæru sagnfræðivinir! Í dag er 30. nóvember, og við skulum kafa ofan í söguna með opnum hug og glotti á vör. Þetta er dagurinn þegar óvæntir hlutir gerast – hvort sem það er loftsteinn sem lendir í stofunni, eða bara nýtt lýðveldi sem fæðist! Hvað sem gerist, þá er alltaf gaman að læra eitthvað nýtt.",
-  "nafnadagur": "Jón",
+  "kvedja": "Góðan daginn, kæru lesendur! Í dag, 1. desember, fögnum við fullveldi Íslands – dagur sem minnir okkur á sjálfstæði og sjálfsákvörðunarrétt. En þessi dagur er líka fullur af óvæntum atburðum víðsvegar um heiminn, allt frá fótboltavöllum til pólitískra sviða. Leyfum okkur að kafa ofan í söguna!",
+  "nafnadagur": "Blær",
   "atburdir": [
     {
-      "ar": "2021",
-      "texti": "Barbados, sem hafði verið sjálfstætt ríki innan Breska samveldisins í 55 ár, varð lýðveldi og Sandra Mason tók við embætti sem fyrsti forseti landsins."
+      "ar": "2019",
+      "text": "Vivianne Miedema skoraði sex mörk og átti fjórar stoðsendingar fyrir Arsenal W.F.C. í 11–1 sigri þeirra á Bristol City W.F.C., sem sló met yfir flest mörk skoruð í einum leik í FA Women's Super League."
     },
     {
-      "ar": "1979",
-      "texti": "Rokkóperan og hugmyndafræðilega platan „The Wall“ eftir bresku hljómsveitina Pink Floyd kom fyrst út."
+      "ar": "1991",
+      "text": "Þjóðaratkvæðagreiðsla sem haldin var til að staðfesta sjálfstæðisyfirlýsingu Úkraínu var samþykkt með yfir 92 prósentum atkvæða."
     },
     {
-      "ar": "1954",
-      "texti": "Loftsteinn skall í gegnum þak í Sylacauga, Alabama, og lenti á sofandi konu, sem er fyrsta staðfesta tilfellið þar sem manneskja slasaðist af völdum geimfars."
+      "ar": "1959",
+      "text": "Tólf lönd undirrituðu Suðurskautssáttmálann, fyrsta vopnaeftirlitssamninginn sem gerður var í Kalda stríðinu, sem bannaði hernaðarstarfsemi á Suðurskautslandinu og gerði það að vísindarannsóknarsvæði."
     },
     {
-      "ar": "1936",
-      "texti": "Enski stærðfræðingurinn Alan Turing birti fyrstu upplýsingar um Turing-vélina, sem er óhlutbundin vél sem getur hermt eftir rökfræði hvers kyns tölvuforrits."
+      "ar": "1955",
+      "text": "Rosa Parks var handtekin fyrir að neita að gefa eftir sæti sitt í almenningsvagni fyrir hvítum manni í Montgomery, Alabama, Bandaríkjunum, sem kveikti Montgomery strætisvagnaboycottinn."
     },
     {
-      "ar": "1872",
-      "texti": "Fyrsti alþjóðlegi knattspyrnuleikurinn fór fram í Glasgow, Skotlandi, milli Skotlands og Englands."
+      "ar": "1953",
+      "text": "Bandaríska karlatímaritið Playboy var stofnað í Chicago af Hugh Hefner og félögum hans."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1960",
-      "texti": "Ungmennafélagið Stjarnan var stofnað í Garðabæ.",
+      "ar": "1918",
+      "text": "Sambandslagasamningur Íslands og Danmerkur gekk í gildi og varð Ísland þá frjálst og fullvalda ríki. Um leið féllu stöðulögin frá 1871 úr gildi. Íslenski fáninn var dreginn að húni í fyrsta sinn sem fullgildur þjóðfáni. Lítið var um hátíðahöld, og olli spánska veikin þar mestu um. Dagurinn er almennt kallaður fullveldisdagurinn.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1918",
+      "text": "Vísindafélag Íslendinga var stofnað.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1965",
-      "texti": "Íslenskir bankar keyptu Skarðsbók á uppboði í London, en hún var þá eina forníslenska handritið í heiminum í einkaeigu.",
-      "landshluti": "Erlendis"
+      "ar": "1878",
+      "text": "Fyrsti viti á Íslandi var tekinn í notkun, Reykjanesviti á Valahnúk.",
+      "landshluti": "Reykjanes"
     },
     {
-      "ar": "1943",
-      "texti": "Hitaveita kom til Reykjavíkur frá Reykjum í Mosfellssveit og var fyrst tengt í Listasafn Einars Jónssonar.",
+      "ar": "1932",
+      "text": "Sjálfvirkar símstöðvar voru teknar í notkun í Reykjavík og Hafnarfirði og misstu þá margir tugir símastúlkna vinnu sína.",
       "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "2007",
-      "texti": "Kárahnjúkavirkjun var gangsett við formlega athöfn.",
-      "landshluti": "Austurland"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Ben Stiller",
-      "starfsgrein": "bandarískur leikari, leikstjóri og framleiðandi",
-      "ar": "1965"
+      "nafn": "Zoë Kravitz",
+      "starfsgrein": "bandarísk leikkona, söngkona og fyrirsæta",
+      "ar": "1988"
     },
     {
-      "nafn": "Winston Churchill",
-      "starfsgrein": "forsætisráðherra Bretlands og Nóbelsverðlaunahafi",
-      "ar": "1874"
+      "nafn": "Bette Midler",
+      "starfsgrein": "bandarísk söngkona, lagahöfundur, leikkona og framleiðandi",
+      "ar": "1945"
     },
     {
-      "nafn": "Woody Allen",
-      "starfsgrein": "bandarískur leikari, leikstjóri og handritshöfundur",
-      "ar": "1935"
+      "nafn": "Sarah Silverman",
+      "starfsgrein": "bandarísk grínisti, leikkona og söngkona",
+      "ar": "1970"
     },
     {
-      "nafn": "Kaley Cuoco",
-      "starfsgrein": "bandarísk leikkona",
-      "ar": "1985"
-    },
-    {
-      "nafn": "Mark Twain",
-      "starfsgrein": "bandarískur rithöfundur og húmoristi",
-      "ar": "1835"
+      "nafn": "Riz Ahmed",
+      "starfsgrein": "enskur leikari og rappari",
+      "ar": "1982"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Friðrik G. Olgeirsson",
-      "starfsgrein": "íslenskur sagnfræðingur",
-      "ar": "1950"
+      "nafn": "Eggert Ólafsson",
+      "starfsgrein": "íslenskt skáld",
+      "ar": "1726"
     },
     {
-      "nafn": "Haraldur Níelsson",
-      "starfsgrein": "íslenskur guðfræðingur",
-      "ar": "1868"
+      "nafn": "Eggert Stefánsson",
+      "starfsgrein": "íslenskur söngvari",
+      "ar": "1890"
     },
     {
-      "nafn": "Ásgeir Jónsson frá Gottorp",
+      "nafn": "Halldór Stefánsson",
       "starfsgrein": "íslenskur rithöfundur",
-      "ar": "1876"
+      "ar": "1892"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða hljómsveit gaf út rokkóperuna „The Wall“ þennan dag árið 1979?",
+      "spurning": "Hvaða merkilega atburður átti sér stað á Íslandi 1. desember 1918?",
       "svor": [
-        "Pink Floyd",
-        "Led Zeppelin",
-        "The Beatles",
-        "Queen"
-      ],
-      "rett": 0,
-      "skyring": "Pink Floyd sendi frá sér þessa frægu plötu árið 1979."
-    },
-    {
-      "spurning": "Hvaða frægi bandaríski leikari og leikstjóri fæddist þennan dag árið 1965?",
-      "svor": [
-        "Adam Sandler",
-        "Ben Stiller",
-        "Will Ferrell",
-        "Jim Carrey"
+        "Fyrsti viti landsins var tekinn í notkun",
+        "Sambandslagasamningurinn gekk í gildi",
+        "Sjálfvirkar símstöðvar voru teknar í notkun",
+        "Vísindafélag Íslendinga var stofnað"
       ],
       "rett": 1,
-      "skyring": "Ben Stiller, sem við þekkjum úr mörgum gamanmyndum, á afmæli í dag."
+      "skyring": "Þann 1. desember 1918 varð Ísland frjálst og fullvalda ríki!"
     },
     {
-      "spurning": "Hvaða íslenska handrit keyptu bankar á uppboði í London árið 1965?",
+      "spurning": "Hvaða tímarit var stofnað af Hugh Hefner þennan dag árið 1953?",
       "svor": [
-        "Flateyjarbók",
-        "Grágás",
-        "Skarðsbók",
-        "Króksfjarðarbók"
+        "Vogue",
+        "Time",
+        "Playboy",
+        "National Geographic"
       ],
       "rett": 2,
-      "skyring": "Skarðsbók var eina forníslenska handritið í einkaeigu á þeim tíma."
+      "skyring": "Playboy tímaritið sá dagsins ljós þennan dag árið 1953."
+    },
+    {
+      "spurning": "Hvaða söngkona, leikkona og grínisti á afmæli í dag?",
+      "svor": [
+        "Zoë Kravitz",
+        "Bette Midler",
+        "Sarah Silverman",
+        "Janelle Monáe"
+      ],
+      "rett": 2,
+      "skyring": "Sarah Silverman, hin fyndna og hæfileikaríka, fagnar afmæli í dag!"
     }
   ],
-  "tonlistUSA": "You've Lost That Lovin' Feelin' – The Righteous Brothers (1964)",
-  "tonlistUK": "I Feel Fine – The Beatles (1964)",
-  "bio": "The Sound of Music (1965)",
+  "tonlistUSA": "Physical – Olivia Newton-John (1981)",
+  "tonlistUK": "Bohemian Rhapsody – Queen (1975)",
+  "bio": "Star Wars: Episode V – The Empire Strikes Back (1980)",
   "ord_dagsins": {
-    "ord": "glæpur",
-    "skyring": "Sjaldgæft orð sem þýðir glæsileiki eða fegurð."
+    "ord": "kyrrþey",
+    "skyring": "Í laumi eða hljóði, án þess að vekja athygli."
   },
-  "vissir_thu": "Fyrsti alþjóðlegi knattspyrnuleikur sögunnar, milli Skotlands og Englands, endaði með markalausu jafntefli.",
-  "stjornuspa": "Bogmaðurinn, í dag gætir þú fundið óvæntar lausnir á gömlum vandamálum – kannski jafnvel með smá geimveruhjálp! Vertu opinn fyrir nýjum hugmyndum og ekki vera hræddur við að skjóta á markið.",
+  "vissir_thu": "Suðurskautssáttmálinn, sem undirritaður var 1. desember 1959, tryggir að Suðurskautslandið verði notað í friðsamlegum tilgangi, aðallega vísindarannsóknum, og bannaði allar hernaðarathafnir á svæðinu.",
+  "stjornuspa": "Bogmaður, í dag gætirðu fundið óvæntar lausnir á gömlum vandamálum, kannski með smá húmor. Mundu að jafnvel í alvarlegustu málum er alltaf pláss fyrir léttleika.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Flag_of_Barbados_%28alternate_construction%29.svg/500px-Flag_of_Barbados_%28alternate_construction%29.svg.png",
-    "ar": "2021",
-    "texti": "Barbados, sem hafði verið sjálfstætt ríki innan Breska samveldisins í 55 ár, varð lýðveldi og Sandra Mason tók við embætti sem fyrsti forseti landsins.",
-    "heimild": "https://en.wikipedia.org/wiki/Barbados",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Miedemavliverpool.jpg/500px-Miedemavliverpool.jpg",
+    "ar": "2019",
+    "texti": "Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.",
+    "heimild": "https://en.wikipedia.org/wiki/Vivianne_Miedema",
     "breidd": 330,
-    "haed": 220
+    "haed": 550
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-11-30",
-  "verdlag": "Árið 1952 kostaði eintak af Morgunblaðinu um 1 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 5721-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-01",
+  "verdlag": "Árið 1979 kostaði eintak af Morgunblaðinu um 180 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 128-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
