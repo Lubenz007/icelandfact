@@ -6,148 +6,138 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "10:47",
   "sunset": "15:45",
-  "kvedja": "Komdu sæll, kæri lesandi! Annar desember hefur bæði séð kjarnorkuöldina vakna, byltingarmenn stíga á land og íslenskt veður slá sérlega óþægilegt met — sagan kann greinilega ekki að sitja auðum höndum. Helltu upp á eitthvað heitt og taktu daginn með dálitlu Bogmannsglotti.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við fagna desemberbyrjuninni með því að kafa ofan í sögubækurnar, þar sem allt frá ritsfrelsi Svía til fyrstu kjarnorkukeðjuverkunarinnar rennur saman í einn fallegan sögulegan kokteil. Njótið dagsins og munið að sagan er aldrei leiðinleg ef maður skoðar hana með rétta glerauganu!",
+  "nafnadagur": "Lilja",
   "atburdir": [
     {
       "ar": "1823",
-      "texti": "James Monroe Bandaríkjaforseti setti fram Monroe-kenninguna og lýsti andstöðu við frekari nýlendustefnu Evrópuríkja í Ameríku. Þar með var dregin býsna ákveðin lína í alþjóðasandinn."
+      "texti": "Bandaríkjaforsetinn James Monroe gaf út hin svokölluðu Monroe-kenningu sem lýsti yfir eindreginni andstöðu Bandaríkjanna við Evrópska nýlendustefnu í Vesturheimi."
     },
     {
       "ar": "1942",
-      "texti": "Vísindamenn Manhattan-verkefnisins undir stjórn Enricos Fermi komu af stað fyrstu sjálfbæru keðjuverkun kjarnaklofnunar í tilraunakjarnakljúfnum Chicago Pile-1. Kjarnorkuöldin hófst þannig undir áhorfendapöllum í Chicago."
+      "texti": "Vísindamenn í Manhattan-verkefninu, leiddir eðlisfræðingnum Enrico Fermi, komu af stað fyrstu sjálfbæru kjarnorkukeðjuverkuninni í tilraunakjarnaofninum Chicago Pile-1."
     },
     {
       "ar": "1956",
-      "texti": "Snekkjan Granma náði ströndum Kúbu með Fidel Castro, Che Guevara og 80 aðra liðsmenn 26. júlí-hreyfingarinnar innanborðs. Ferðin varð einn af upphafsköflum kúbversku byltingarinnar."
+      "texti": "Skútan Granma náði ströndum Kúbu með Fidel Castro, Che Guevara og um 80 félaga úr 26. júlí hreyfingunni um borð, sem markaði upphaf Kúbönsku byltingarinnar."
+    },
+    {
+      "ar": "1971",
+      "texti": "Sameinuðu arabísku furstadæmin voru formlega stofnuð og lýst yfir sjálfstæði, og Sheikh Zayed Al Nahyan tók við embætti sem fyrsti forseti landsins."
     },
     {
       "ar": "1988",
-      "texti": "Benazir Bhutto tók við embætti forsætisráðherra Pakistans og varð fyrst kvenna til að leiða ríkisstjórn ríkis þar sem múslímar voru í meirihluta."
-    },
-    {
-      "ar": "2001",
-      "texti": "Orkurisinn Enron óskaði eftir gjaldþrotavernd, innan við tveimur mánuðum eftir að bókhaldsbrot fyrirtækisins komu upp. Um ellefu milljarðar Bandaríkjadala í verðmæti hluthafa gufuðu upp — dýr lexía í skapandi bókhaldi."
+      "texti": "Benazir Bhutto tók við embætti forsætisráðherra Pakistans og varð þar með fyrsta konan til að stýra ríkisstjórn í múslimaríki."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1914",
-      "texti": "Sigurður Eggerz forsætisráðherra sendi 2.000 orða símskeyti frá Kaupmannahöfn til Íslands um umræður ríkisráðsins um stjórnarskrár- og fánamálið. Þetta var lengsta skeyti sem þá hafði borist til landsins.",
-      "landshluti": "Erlendis"
-    },
-    {
       "ar": "1929",
-      "texti": "Mikið austanveður gekk yfir Ísland og í Vestmannaeyjum mældist loftþrýstingurinn 919,7 millibör, sá lægsti sem mælst hafði á landinu.",
+      "texti": "Mikið austanveður gekk yfir Ísland og mældist lægsti loftþrýstingur sem um getur á landinu, eða 919,7 millibör, í Vestmannaeyjum.",
       "landshluti": "Suðurland"
     },
     {
       "ar": "1941",
-      "texti": "Togarinn Sviði fórst utan við Snæfellsnes og með honum öll 25 manna áhöfnin.",
+      "texti": "Togarinn Sviði fórst með allri 25 manna áhöfn utan við Snæfellsnes.",
       "landshluti": "Vesturland"
     },
     {
-      "ar": "1979",
-      "texti": "Alþingiskosningar voru haldnar á Íslandi og landsmenn gengu að kjörborðinu — þeirri friðsælu en stundum spennuþrungnu miðstöð lýðræðisins.",
-      "landshluti": "Landið allt"
+      "ar": "1953",
+      "texti": "Elsti Íslendingur allra tíma fram að þessu, Helga Brynjólfsdóttir, andaðist í Hafnarfirði 106 ára og 184 daga gömul.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Britney Spears",
+      "starfsgrein": "bandarísk söngkona og dansari",
+      "ar": "1981"
+    },
+    {
+      "nafn": "Lucy Liu",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1968"
+    },
+    {
       "nafn": "Aaron Rodgers",
-      "starfsgrein": "leikmaður í amerískum fótbolta",
+      "starfsgrein": "bandarískur ruðningsmaður",
       "ar": "1983"
     },
     {
-      "nafn": "Alfred Enoch",
-      "starfsgrein": "leikari",
-      "ar": "1988"
-    },
-    {
-      "nafn": "Ann Patchett",
-      "starfsgrein": "rithöfundur",
-      "ar": "1963"
-    },
-    {
-      "nafn": "Antonín Panenka",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "1948"
-    },
-    {
-      "nafn": "Alexander Haig",
-      "starfsgrein": "hershöfðingi og stjórnmálamaður",
-      "ar": "1924"
+      "nafn": "Gianni Versace",
+      "starfsgrein": "ítalskur fatahönnuður",
+      "ar": "1946"
     }
   ],
   "afmaeli_island": [
     {
+      "nafn": "Einar K. Guðfinnsson",
+      "starfsgrein": "íslenskur stjórnmálamaður",
+      "ar": "1955"
+    },
+    {
       "nafn": "Benedikt Sveinsson",
-      "starfsgrein": "stjórnmálamaður",
+      "starfsgrein": "íslenskur stjórnmálamaður og embættismaður",
       "ar": "1877"
     },
     {
-      "nafn": "Anna G. Jónasdóttir",
-      "starfsgrein": "stjórnmálafræðingur og fræðikona",
-      "ar": "1942"
-    },
-    {
-      "nafn": "Þórhallur Bjarnarson",
-      "starfsgrein": "biskup Íslands",
-      "ar": "1855"
+      "nafn": "Soffía Jakobsdóttir",
+      "starfsgrein": "íslensk leikkona",
+      "ar": "1939"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða skip flutti Fidel Castro og Che Guevara til Kúbu árið 1956?",
+      "spurning": "Hvaða ár varð Benazir Bhutto forsætisráðherra Pakistans og fyrsta konan til að stýra múslimaríki?",
       "svor": [
-        "Granma",
-        "Sviði",
-        "Endeavor",
-        "Model A"
-      ],
-      "rett": 0,
-      "skyring": "Granma bar byltingarmennina að ströndum Kúbu — heldur sögulegri ferð en venjulegur sunnudagssigling."
-    },
-    {
-      "spurning": "Hver varð fyrst kvenna til að leiða ríkisstjórn ríkis þar sem múslímar voru í meirihluta?",
-      "svor": [
-        "Ann Patchett",
-        "Anna G. Jónasdóttir",
-        "Benazir Bhutto",
-        "Helga Brynjólfsdóttir"
-      ],
-      "rett": 2,
-      "skyring": "Benazir Bhutto tók við embætti forsætisráðherra Pakistans árið 1988."
-    },
-    {
-      "spurning": "Hvar mældist loftþrýstingurinn 919,7 millibör í óveðrinu árið 1929?",
-      "svor": [
-        "Á Akureyri",
-        "Í Vestmannaeyjum",
-        "Í Reykjavík",
-        "Á Ísafirði"
+        "1978",
+        "1988",
+        "1995",
+        "2001"
       ],
       "rett": 1,
-      "skyring": "Metið mældist í Vestmannaeyjum, þar sem veðrið hafði greinilega ákveðið að fara alla leið."
+      "skyring": "Benazir Bhutto tók við embætti forsætisráðherra árið 1988."
+    },
+    {
+      "spurning": "Hver stýrði þeim vísindamönnum sem komu af stað fyrstu sjálfbæru kjarnorkukeðjuverkuninni árið 1942?",
+      "svor": [
+        "Albert Einstein",
+        "Robert Oppenheimer",
+        "Enrico Fermi",
+        "Nikola Tesla"
+      ],
+      "rett": 2,
+      "skyring": "Hópurinn var leiddur af ítalska eðlisfræðingnum Enrico Fermi."
+    },
+    {
+      "spurning": "Hvar mældist lægsti loftþrýstingur sem um getur á Íslandi, eða 919,7 millibör, í hinu mikla austanveðri árið 1929?",
+      "svor": [
+        "Í Reykjavík",
+        "Á Akureyri",
+        "Í Vestmannaeyjum",
+        "Á Ísafirði"
+      ],
+      "rett": 2,
+      "skyring": "Lægsti loftþrýstingur Íslandssögunnar mældist í Vestmannaeyjum árið 1929."
     }
   ],
-  "tonlistUSA": "You Light Up My Life – Debby Boone (1977)",
-  "tonlistUK": "Mull of Kintyre – Wings (1977)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Don't You Want Me – The Human League (1981)",
+  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "hestakorn",
-    "skyring": "Hestakorn er forn niðrandi mannlýsing og merkir lítilfjörlegur eða vesæll maður."
+    "ord": "Hafmeyja",
+    "skyring": "Goðsagnakenndvera sem er kona að ofan en fiskur að neðan."
   },
-  "vissir_thu": "Fyrsta sjálfbæra keðjuverkun kjarnaklofnunar fór fram í Chicago Pile-1 undir áhorfendapöllum íþróttavallar við Háskólann í Chicago.",
-  "stjornuspa": "Bogmaður, í dag berst þér hugmynd með hraða símskeytis frá 1914, en lestu smáa letrið áður en þú sendir hana áfram. Ævintýraþráin er sterk, svo miðaðu hátt — en kannski ekki alveg upp í Chicago Pile-1.",
+  "vissir_thu": "Svíþjóð var fyrsta ríki heims til að taka upp lög um prentfrelsi og upplýsingafrelsi, en það gerðist árið 1766.",
+  "stjornuspa": "Í dag skaltu láta til þín taka í ævintýrum dagsins, Bogmaður minn, því stjörnurnar lofa miklum árangri ef þú heldur húmornum í fyrirrúmi. Óvænt símtal gæti breytt helgiáætlununum þínum til hins betra!",
   "mynd": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg/500px-James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg",
     "ar": "1823",
-    "texti": "James Monroe Bandaríkjaforseti setti fram Monroe-kenninguna og lýsti andstöðu við frekari nýlendustefnu Evrópuríkja í Ameríku. Þar með var dregin býsna ákveðin lína í alþjóðasandinn.",
+    "texti": "Bandaríkjaforsetinn James Monroe gaf út hin svokölluðu Monroe-kenningu sem lýsti yfir eindreginni andstöðu Bandaríkjanna við Evrópska nýlendustefnu í Vesturheimi.",
     "heimild": "https://en.wikipedia.org/wiki/James_Monroe",
     "breidd": 330,
     "haed": 410
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-02"
 }

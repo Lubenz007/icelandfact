@@ -1,152 +1,147 @@
 {
-  "date": "2026-12-01",
-  "dagur": 1,
+  "date": "2026-12-02",
+  "dagur": 2,
   "manudur": "desember",
-  "vikudagur": "Þriðjudagur",
-  "dagurArsins": 335,
-  "sunrise": "10:45",
-  "sunset": "15:47",
-  "mmdd": "12-01",
+  "vikudagur": "Miðvikudagur",
+  "dagurArsins": 336,
+  "sunrise": "10:48",
+  "sunset": "15:45",
+  "mmdd": "12-02",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan daginn, kæru lesendur! Í dag, 1. desember, fögnum við fullveldi Íslands – dagur sem minnir okkur á sjálfstæði og sjálfsákvörðunarrétt. En þessi dagur er líka fullur af óvæntum atburðum víðsvegar um heiminn, allt frá fótboltavöllum til pólitískra sviða. Leyfum okkur að kafa ofan í söguna!",
-  "nafnadagur": "Blær",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við fagna desemberbyrjuninni með því að kafa ofan í sögubækurnar, þar sem allt frá ritsfrelsi Svía til fyrstu kjarnorkukeðjuverkunarinnar rennur saman í einn fallegan sögulegan kokteil. Njótið dagsins og munið að sagan er aldrei leiðinleg ef maður skoðar hana með rétta glerauganu!",
+  "nafnadagur": "Lilja",
   "atburdir": [
     {
-      "ar": "2019",
-      "text": "Vivianne Miedema skoraði sex mörk og átti fjórar stoðsendingar fyrir Arsenal W.F.C. í 11–1 sigri þeirra á Bristol City W.F.C., sem sló met yfir flest mörk skoruð í einum leik í FA Women's Super League."
+      "ar": "1823",
+      "texti": "Bandaríkjaforsetinn James Monroe gaf út hin svokölluðu Monroe-kenningu sem lýsti yfir eindreginni andstöðu Bandaríkjanna við Evrópska nýlendustefnu í Vesturheimi."
     },
     {
-      "ar": "1991",
-      "text": "Þjóðaratkvæðagreiðsla sem haldin var til að staðfesta sjálfstæðisyfirlýsingu Úkraínu var samþykkt með yfir 92 prósentum atkvæða."
+      "ar": "1942",
+      "texti": "Vísindamenn í Manhattan-verkefninu, leiddir eðlisfræðingnum Enrico Fermi, komu af stað fyrstu sjálfbæru kjarnorkukeðjuverkuninni í tilraunakjarnaofninum Chicago Pile-1."
     },
     {
-      "ar": "1959",
-      "text": "Tólf lönd undirrituðu Suðurskautssáttmálann, fyrsta vopnaeftirlitssamninginn sem gerður var í Kalda stríðinu, sem bannaði hernaðarstarfsemi á Suðurskautslandinu og gerði það að vísindarannsóknarsvæði."
+      "ar": "1956",
+      "texti": "Skútan Granma náði ströndum Kúbu með Fidel Castro, Che Guevara og um 80 félaga úr 26. júlí hreyfingunni um borð, sem markaði upphaf Kúbönsku byltingarinnar."
     },
     {
-      "ar": "1955",
-      "text": "Rosa Parks var handtekin fyrir að neita að gefa eftir sæti sitt í almenningsvagni fyrir hvítum manni í Montgomery, Alabama, Bandaríkjunum, sem kveikti Montgomery strætisvagnaboycottinn."
+      "ar": "1971",
+      "texti": "Sameinuðu arabísku furstadæmin voru formlega stofnuð og lýst yfir sjálfstæði, og Sheikh Zayed Al Nahyan tók við embætti sem fyrsti forseti landsins."
     },
     {
-      "ar": "1953",
-      "text": "Bandaríska karlatímaritið Playboy var stofnað í Chicago af Hugh Hefner og félögum hans."
+      "ar": "1988",
+      "texti": "Benazir Bhutto tók við embætti forsætisráðherra Pakistans og varð þar með fyrsta konan til að stýra ríkisstjórn í múslimaríki."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1918",
-      "text": "Sambandslagasamningur Íslands og Danmerkur gekk í gildi og varð Ísland þá frjálst og fullvalda ríki. Um leið féllu stöðulögin frá 1871 úr gildi. Íslenski fáninn var dreginn að húni í fyrsta sinn sem fullgildur þjóðfáni. Lítið var um hátíðahöld, og olli spánska veikin þar mestu um. Dagurinn er almennt kallaður fullveldisdagurinn.",
-      "landshluti": "Landið allt"
+      "ar": "1929",
+      "texti": "Mikið austanveður gekk yfir Ísland og mældist lægsti loftþrýstingur sem um getur á landinu, eða 919,7 millibör, í Vestmannaeyjum.",
+      "landshluti": "Suðurland"
     },
     {
-      "ar": "1918",
-      "text": "Vísindafélag Íslendinga var stofnað.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1941",
+      "texti": "Togarinn Sviði fórst með allri 25 manna áhöfn utan við Snæfellsnes.",
+      "landshluti": "Vesturland"
     },
     {
-      "ar": "1878",
-      "text": "Fyrsti viti á Íslandi var tekinn í notkun, Reykjanesviti á Valahnúk.",
-      "landshluti": "Reykjanes"
-    },
-    {
-      "ar": "1932",
-      "text": "Sjálfvirkar símstöðvar voru teknar í notkun í Reykjavík og Hafnarfirði og misstu þá margir tugir símastúlkna vinnu sína.",
+      "ar": "1953",
+      "texti": "Elsti Íslendingur allra tíma fram að þessu, Helga Brynjólfsdóttir, andaðist í Hafnarfirði 106 ára og 184 daga gömul.",
       "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Zoë Kravitz",
-      "starfsgrein": "bandarísk leikkona, söngkona og fyrirsæta",
-      "ar": "1988"
+      "nafn": "Britney Spears",
+      "starfsgrein": "bandarísk söngkona og dansari",
+      "ar": "1981"
     },
     {
-      "nafn": "Bette Midler",
-      "starfsgrein": "bandarísk söngkona, lagahöfundur, leikkona og framleiðandi",
-      "ar": "1945"
+      "nafn": "Lucy Liu",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1968"
     },
     {
-      "nafn": "Sarah Silverman",
-      "starfsgrein": "bandarísk grínisti, leikkona og söngkona",
-      "ar": "1970"
+      "nafn": "Aaron Rodgers",
+      "starfsgrein": "bandarískur ruðningsmaður",
+      "ar": "1983"
     },
     {
-      "nafn": "Riz Ahmed",
-      "starfsgrein": "enskur leikari og rappari",
-      "ar": "1982"
+      "nafn": "Gianni Versace",
+      "starfsgrein": "ítalskur fatahönnuður",
+      "ar": "1946"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Eggert Ólafsson",
-      "starfsgrein": "íslenskt skáld",
-      "ar": "1726"
+      "nafn": "Einar K. Guðfinnsson",
+      "starfsgrein": "íslenskur stjórnmálamaður",
+      "ar": "1955"
     },
     {
-      "nafn": "Eggert Stefánsson",
-      "starfsgrein": "íslenskur söngvari",
-      "ar": "1890"
+      "nafn": "Benedikt Sveinsson",
+      "starfsgrein": "íslenskur stjórnmálamaður og embættismaður",
+      "ar": "1877"
     },
     {
-      "nafn": "Halldór Stefánsson",
-      "starfsgrein": "íslenskur rithöfundur",
-      "ar": "1892"
+      "nafn": "Soffía Jakobsdóttir",
+      "starfsgrein": "íslensk leikkona",
+      "ar": "1939"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða merkilega atburður átti sér stað á Íslandi 1. desember 1918?",
+      "spurning": "Hvaða ár varð Benazir Bhutto forsætisráðherra Pakistans og fyrsta konan til að stýra múslimaríki?",
       "svor": [
-        "Fyrsti viti landsins var tekinn í notkun",
-        "Sambandslagasamningurinn gekk í gildi",
-        "Sjálfvirkar símstöðvar voru teknar í notkun",
-        "Vísindafélag Íslendinga var stofnað"
+        "1978",
+        "1988",
+        "1995",
+        "2001"
       ],
       "rett": 1,
-      "skyring": "Þann 1. desember 1918 varð Ísland frjálst og fullvalda ríki!"
+      "skyring": "Benazir Bhutto tók við embætti forsætisráðherra árið 1988."
     },
     {
-      "spurning": "Hvaða tímarit var stofnað af Hugh Hefner þennan dag árið 1953?",
+      "spurning": "Hver stýrði þeim vísindamönnum sem komu af stað fyrstu sjálfbæru kjarnorkukeðjuverkuninni árið 1942?",
       "svor": [
-        "Vogue",
-        "Time",
-        "Playboy",
-        "National Geographic"
+        "Albert Einstein",
+        "Robert Oppenheimer",
+        "Enrico Fermi",
+        "Nikola Tesla"
       ],
       "rett": 2,
-      "skyring": "Playboy tímaritið sá dagsins ljós þennan dag árið 1953."
+      "skyring": "Hópurinn var leiddur af ítalska eðlisfræðingnum Enrico Fermi."
     },
     {
-      "spurning": "Hvaða söngkona, leikkona og grínisti á afmæli í dag?",
+      "spurning": "Hvar mældist lægsti loftþrýstingur sem um getur á Íslandi, eða 919,7 millibör, í hinu mikla austanveðri árið 1929?",
       "svor": [
-        "Zoë Kravitz",
-        "Bette Midler",
-        "Sarah Silverman",
-        "Janelle Monáe"
+        "Í Reykjavík",
+        "Á Akureyri",
+        "Í Vestmannaeyjum",
+        "Á Ísafirði"
       ],
       "rett": 2,
-      "skyring": "Sarah Silverman, hin fyndna og hæfileikaríka, fagnar afmæli í dag!"
+      "skyring": "Lægsti loftþrýstingur Íslandssögunnar mældist í Vestmannaeyjum árið 1929."
     }
   ],
-  "tonlistUSA": "Physical – Olivia Newton-John (1981)",
-  "tonlistUK": "Bohemian Rhapsody – Queen (1975)",
-  "bio": "Star Wars: Episode V – The Empire Strikes Back (1980)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Don't You Want Me – The Human League (1981)",
+  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "kyrrþey",
-    "skyring": "Í laumi eða hljóði, án þess að vekja athygli."
+    "ord": "Hafmeyja",
+    "skyring": "Goðsagnakenndvera sem er kona að ofan en fiskur að neðan."
   },
-  "vissir_thu": "Suðurskautssáttmálinn, sem undirritaður var 1. desember 1959, tryggir að Suðurskautslandið verði notað í friðsamlegum tilgangi, aðallega vísindarannsóknum, og bannaði allar hernaðarathafnir á svæðinu.",
-  "stjornuspa": "Bogmaður, í dag gætirðu fundið óvæntar lausnir á gömlum vandamálum, kannski með smá húmor. Mundu að jafnvel í alvarlegustu málum er alltaf pláss fyrir léttleika.",
+  "vissir_thu": "Svíþjóð var fyrsta ríki heims til að taka upp lög um prentfrelsi og upplýsingafrelsi, en það gerðist árið 1766.",
+  "stjornuspa": "Í dag skaltu láta til þín taka í ævintýrum dagsins, Bogmaður minn, því stjörnurnar lofa miklum árangri ef þú heldur húmornum í fyrirrúmi. Óvænt símtal gæti breytt helgiáætlununum þínum til hins betra!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Miedemavliverpool.jpg/500px-Miedemavliverpool.jpg",
-    "ar": "2019",
-    "texti": "Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women's Super League match.",
-    "heimild": "https://en.wikipedia.org/wiki/Vivianne_Miedema",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg/500px-James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg",
+    "ar": "1823",
+    "texti": "Bandaríkjaforsetinn James Monroe gaf út hin svokölluðu Monroe-kenningu sem lýsti yfir eindreginni andstöðu Bandaríkjanna við Evrópska nýlendustefnu í Vesturheimi.",
+    "heimild": "https://en.wikipedia.org/wiki/James_Monroe",
     "breidd": 330,
-    "haed": 550
+    "haed": 410
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-01",
-  "verdlag": "Árið 1979 kostaði eintak af Morgunblaðinu um 180 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 128-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-02",
+  "verdlag": ""
 }
