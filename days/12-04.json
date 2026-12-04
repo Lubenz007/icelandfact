@@ -6,83 +6,78 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "10:52",
   "sunset": "15:41",
-  "kvedja": "Góðan 4. desember! Í dag skyggnumst við frá orrustuvöllum miðalda og sjaldséðri göngu Venusar alla leið að golfvelli í Vestmannaeyjum og reykvísku skemmtanalífi. Sagan ferðast víða, en gleymir sem betur fer aldrei að taka með sér nesti og örlítið glott.",
-  "nafnadagur": "Barbara",
+  "kvedja": "Góðan daginn, kæru sagnfræðingar og gleðilegan 4. desember! Í dag er tilvalið að kveikja á kertum, fletta í gegnum sögubækurnar og muna að Bogmaðurinn lætur aldrei deig síga í skammdeginu.",
+  "nafnadagur": "Hrafnhildur",
   "atburdir": [
     {
-      "ar": "1370",
-      "texti": "Í orrustunni við Pontvallain unnu Frakkar tvo afgerandi sigra á enskum her sem hafði klofnað vegna ósættis meðal foringjanna. Í stríði, líkt og í hópverkefnum, getur slæm samvinna reynst dýr."
+      "ar": "2017",
+      "texti": "Hin föðurlendinga ættjarðarsöngbáran „Il Canto degli Italiani“, sem samin var árið 1847, var formlega gerð að þjóðsöng Ítalíu."
     },
     {
-      "ar": "1639",
-      "texti": "Jeremiah Horrocks og William Crabtree urðu fyrstir manna til að fylgjast með Venus ganga fyrir sólina. Þetta var fágæt himnasýning, löngu áður en hægt var að horfa á hana í beinni útsendingu."
+      "ar": "1992",
+      "texti": "Bandaríkjaforseti skipaði bandarískum hersveitum að fara til Sómalíu til að veita mannúðaraðstoð og koma á friði í borgarastyrjöldinni."
     },
     {
-      "ar": "1829",
-      "texti": "Bresk yfirvöld bönnuðu satí, þann sið að ekkja væri brennd á bálkesti eiginmanns síns, í hlutum Breska Indlands. Bannið kom eftir áralanga baráttu umbótamannsins Ram Mohan Roy."
+      "ar": "1980",
+      "texti": "Hin goðsagnakennda breska hljómsveit Led Zeppelin tilkynnti formlega um upplausn sína í kjölfar láts trommarans John Bonham."
     },
     {
       "ar": "1872",
-      "texti": "Seglskipið Mary Celeste fannst mannlaust á hafi úti við aðstæður sem aldrei hafa verið skýrðar til fulls. Skipið varð þar með ein frægasta ráðgáta siglingasögunnar."
+      "texti": "Bandaríska skútan Mary Celeste fannst reka mannlaus á hafi úti við dularfullar og aldrei fullskýrðar aðstæður."
     },
     {
-      "ar": "1978",
-      "texti": "Dianne Feinstein tók við embætti borgarstjóra San Francisco eftir morðið á George Moscone og varð fyrsta konan til að gegna embættinu. Hún tók við borginni á afar dimmum og erfiðum tíma."
+      "ar": "1639",
+      "texti": "Jeremiah Horrocks og William Crabtree gerðu fyrstu skráðu athugun mannkyns á Venusargangni frá jörðu niðri."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1938",
-      "texti": "Golfklúbbur Vestmannaeyja var stofnaður. Þar hefur síðan verið hægt að glíma við vind, landslag og golfkúlu í einu og sama högginu.",
-      "landshluti": "Suðurland"
-    },
-    {
       "ar": "1954",
-      "texti": "Kvikmyndin Salka Valka, gerð eftir sögu Halldórs Laxness, var frumsýnd í Nýja bíói og Austurbæjarbíói í Reykjavík.",
+      "texti": "Kvikmyndin Salka Valka eftir samnefndri skáldsögu Halldórs Laxness var frumsýnd við hátíðlega athöfn í Reykjavík.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1971",
-      "texti": "Veitingahúsið Glaumbær, einn vinsælasti skemmtistaður Reykjavíkur um árabil, gjöreyðilagðist í eldsvoða.",
+      "texti": "Hið vinsæla veitinga- og skemmtihús Glaumbær í Reykjavík gjöreyðilagðist í svædnum eldsvoða.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1993",
+      "texti": "Ingólfstorg í miðborg Reykjavíkur var formlega vígt sem nýtulegt torg fyrir borgarbúa.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "2021",
-      "texti": "Íslenska landsliðið vann gull í hópfimleikum kvenna og silfur í hópfimleikum karla á Evrópumótinu í TeamGym í Portúgal.",
+      "texti": "Íslenska landsliðið í hópfimleikum vann glæsileg gullverðlaun kvenna og silfurverðlaun karla á Evrópumótinu í Portúgal.",
       "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Cassandra Wilson",
-      "starfsgrein": "djasssöngkona og lagahöfundur",
-      "ar": "1955"
+      "nafn": "Jay-Z",
+      "starfsgrein": "bandarískur rappari og trammaframleiðandi",
+      "ar": "1969"
     },
     {
-      "nafn": "Albert Bandura",
-      "starfsgrein": "sálfræðingur og fræðimaður",
-      "ar": "1925"
+      "nafn": "Jeff Bridges",
+      "starfsgrein": "bandarískur leikari",
+      "ar": "1949"
     },
     {
-      "nafn": "Alex North",
-      "starfsgrein": "kvikmyndatónskáld og hljómsveitarstjóri",
-      "ar": "1910"
+      "nafn": "Marisa Tomei",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1964"
     },
     {
-      "nafn": "Bernard King",
-      "starfsgrein": "körfuknattleiksmaður og íþróttalýsandi",
-      "ar": "1956"
-    },
-    {
-      "nafn": "Anna McGarrigle",
-      "starfsgrein": "tónlistarkona og lagahöfundur",
-      "ar": "1944"
+      "nafn": "Francisco Franco",
+      "starfsgrein": "spænskur hershöfðingi og einræðisherra",
+      "ar": "1892"
     }
   ],
   "afmaeli_island": [
     {
       "nafn": "Hannes Hafstein",
-      "starfsgrein": "skáld og ráðherra Íslands",
+      "starfsgrein": "skáld og fyrsti ráðherra Íslands",
       "ar": "1861"
     },
     {
@@ -91,63 +86,63 @@
       "ar": "1920"
     },
     {
-      "nafn": "Eva Dögg Davíðsdóttir",
-      "starfsgrein": "stjórnmálakona",
-      "ar": "1988"
+      "nafn": "Sigurður Ólafsson",
+      "starfsgrein": "söngvari",
+      "ar": "1916"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða dularfulla skip fannst mannlaust árið 1872?",
+      "spurning": "Hvaða heimsfræga rokkband tilkynnti um upplausn sína þennan dag árið 1980?",
       "svor": [
-        "Mary Celeste",
-        "Titanic",
-        "Santa María",
-        "Beagle"
-      ],
-      "rett": 0,
-      "skyring": "Mary Celeste fannst yfirgefið og varð ein lífseigasta ráðgáta sjósögunnar."
-    },
-    {
-      "spurning": "Hvaða íslenska kvikmynd var frumsýnd í Reykjavík 4. desember 1954?",
-      "svor": [
-        "Börn náttúrunnar",
-        "Salka Valka",
-        "Land og synir",
-        "Rauða skikkjan"
+        "The Beatles",
+        "Led Zeppelin",
+        "Pink Floyd",
+        "Queen"
       ],
       "rett": 1,
-      "skyring": "Salka Valka rataði þá af bókarsíðunum og upp á hvíta tjaldið."
+      "skyring": "Led Zeppelin leystist upp eftir lát trommarans John Bonham."
     },
     {
-      "spurning": "Hvað fylgdust Horrocks og Crabtree með árið 1639?",
+      "spurning": "Hvaða ár var kvikmyndin Salka Valka frumsýnd í Reykjavík?",
       "svor": [
-        "Halastjörnu rekast á Júpíter",
-        "Almyrkva á tungli",
-        "Venusi ganga fyrir sólina",
-        "Nýju tungli birtast við Satúrnus"
+        "1944",
+        "1954",
+        "1964",
+        "1974"
       ],
-      "rett": 2,
-      "skyring": "Þeir sáu Venus ganga fyrir sólina, fágætan og afar glæsilegan himinviðburð."
+      "rett": 1,
+      "skyring": "Salka Valka var frumsýnd í Nýja bíói og Austurbæjarbíói þann 4. desember 1954."
+    },
+    {
+      "spurning": "Undir hvaða dularfullu kringumstæðum fannst skipið Mary Celeste árið 1872?",
+      "svor": [
+        "Það fannst brennandi á miðju Atlantshafi",
+        "Það fannst reka mannlaus á hafi úti",
+        "Það strandaði á Íslandi",
+        "Það fannst á botni Kyrrahafsins"
+      ],
+      "rett": 1,
+      "skyring": "Skipið fannst mannlaust við óþekktar aðstæður og hvarf áhafnarinnar er ein stærsta ráðgáta sjóminnasögunnar."
     }
   ],
-  "tonlistUSA": "Physical – Olivia Newton-John (1981)",
-  "tonlistUK": "Under Pressure – Queen og David Bowie (1981)",
-  "bio": "Raiders of the Lost Ark (1981)",
+  "tonlistUSA": "Another One Bites the Dust – Queen (1980)",
+  "tonlistUK": "The Reflex – Duran Duran (1984)",
+  "bio": "Salka Valka (1954)",
   "ord_dagsins": {
-    "ord": "árla",
-    "skyring": "Orðið merkir snemma morguns eða snemma dags."
+    "ord": "Skammdegi",
+    "skyring": "Tímabil ársins þegar dagurinn er stuttur og dimmur á norðurslóðum."
   },
-  "vissir_thu": "Mary Celeste fannst á reki án áhafnar, en örlög fólksins um borð hafa aldrei verið skýrð með fullri vissu.",
-  "stjornuspa": "Bogmaður, í dag liggur leiðin fram á við, jafnvel þótt áttavitinn sé eilítið skakkur og kortið frá síðustu öld. Segðu já við ævintýrinu, en athugaðu fyrst hvort þú sért í réttum skóm.",
+  "vissir_thu": "Íslenska landsliðið í hópfimleikum hefur náð mögnuðum árangri á alþjóðlegum vettvangi, þar á meðal á EM í Portúgal árið 2021 þar sem þau unnu bæði gull og silfur.",
+  "stjornuspa": "Bogmaðurinn fær aldeilis vind í seglin í dag og ætti að nýta orkuna í stórverkefni. Farðu þó varlega í nammiskálina, jólaundirbúningurinn þolir smáhugsun!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Schlacht_von_Azincourt.jpg/500px-Schlacht_von_Azincourt.jpg",
-    "ar": "1370",
-    "texti": "Í orrustunni við Pontvallain unnu Frakkar tvo afgerandi sigra á enskum her sem hafði klofnað vegna ósættis meðal foringjanna. Í stríði, líkt og í hópverkefnum, getur slæm samvinna reynst dýr.",
-    "heimild": "https://en.wikipedia.org/wiki/Hundred_Years'_War",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Image-Inno_di_Mameli_2.jpg/500px-Image-Inno_di_Mameli_2.jpg",
+    "ar": "2017",
+    "texti": "Hin föðurlendinga ættjarðarsöngbáran „Il Canto degli Italiani“, sem samin var árið 1847, var formlega gerð að þjóðsöng Ítalíu.",
+    "heimild": "https://en.wikipedia.org/wiki/Canto_degli_italiani",
     "breidd": 330,
-    "haed": 220
+    "haed": 245
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-04"
 }

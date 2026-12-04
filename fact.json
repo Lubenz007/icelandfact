@@ -1,147 +1,152 @@
 {
-  "date": "2026-12-02",
-  "dagur": 2,
+  "date": "2026-12-04",
+  "dagur": 4,
   "manudur": "desember",
-  "vikudagur": "Miðvikudagur",
-  "dagurArsins": 336,
-  "sunrise": "10:48",
-  "sunset": "15:45",
-  "mmdd": "12-02",
+  "vikudagur": "Föstudagur",
+  "dagurArsins": 338,
+  "sunrise": "10:53",
+  "sunset": "15:41",
+  "mmdd": "12-04",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við fagna desemberbyrjuninni með því að kafa ofan í sögubækurnar, þar sem allt frá ritsfrelsi Svía til fyrstu kjarnorkukeðjuverkunarinnar rennur saman í einn fallegan sögulegan kokteil. Njótið dagsins og munið að sagan er aldrei leiðinleg ef maður skoðar hana með rétta glerauganu!",
-  "nafnadagur": "Lilja",
+  "kvedja": "Góðan daginn, kæru sagnfræðingar og gleðilegan 4. desember! Í dag er tilvalið að kveikja á kertum, fletta í gegnum sögubækurnar og muna að Bogmaðurinn lætur aldrei deig síga í skammdeginu.",
+  "nafnadagur": "Hrafnhildur",
   "atburdir": [
     {
-      "ar": "1823",
-      "texti": "Bandaríkjaforsetinn James Monroe gaf út hin svokölluðu Monroe-kenningu sem lýsti yfir eindreginni andstöðu Bandaríkjanna við Evrópska nýlendustefnu í Vesturheimi."
+      "ar": "2017",
+      "texti": "Hin föðurlendinga ættjarðarsöngbáran „Il Canto degli Italiani“, sem samin var árið 1847, var formlega gerð að þjóðsöng Ítalíu."
     },
     {
-      "ar": "1942",
-      "texti": "Vísindamenn í Manhattan-verkefninu, leiddir eðlisfræðingnum Enrico Fermi, komu af stað fyrstu sjálfbæru kjarnorkukeðjuverkuninni í tilraunakjarnaofninum Chicago Pile-1."
+      "ar": "1992",
+      "texti": "Bandaríkjaforseti skipaði bandarískum hersveitum að fara til Sómalíu til að veita mannúðaraðstoð og koma á friði í borgarastyrjöldinni."
     },
     {
-      "ar": "1956",
-      "texti": "Skútan Granma náði ströndum Kúbu með Fidel Castro, Che Guevara og um 80 félaga úr 26. júlí hreyfingunni um borð, sem markaði upphaf Kúbönsku byltingarinnar."
+      "ar": "1980",
+      "texti": "Hin goðsagnakennda breska hljómsveit Led Zeppelin tilkynnti formlega um upplausn sína í kjölfar láts trommarans John Bonham."
     },
     {
-      "ar": "1971",
-      "texti": "Sameinuðu arabísku furstadæmin voru formlega stofnuð og lýst yfir sjálfstæði, og Sheikh Zayed Al Nahyan tók við embætti sem fyrsti forseti landsins."
+      "ar": "1872",
+      "texti": "Bandaríska skútan Mary Celeste fannst reka mannlaus á hafi úti við dularfullar og aldrei fullskýrðar aðstæður."
     },
     {
-      "ar": "1988",
-      "texti": "Benazir Bhutto tók við embætti forsætisráðherra Pakistans og varð þar með fyrsta konan til að stýra ríkisstjórn í múslimaríki."
+      "ar": "1639",
+      "texti": "Jeremiah Horrocks og William Crabtree gerðu fyrstu skráðu athugun mannkyns á Venusargangni frá jörðu niðri."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1929",
-      "texti": "Mikið austanveður gekk yfir Ísland og mældist lægsti loftþrýstingur sem um getur á landinu, eða 919,7 millibör, í Vestmannaeyjum.",
-      "landshluti": "Suðurland"
-    },
-    {
-      "ar": "1941",
-      "texti": "Togarinn Sviði fórst með allri 25 manna áhöfn utan við Snæfellsnes.",
-      "landshluti": "Vesturland"
-    },
-    {
-      "ar": "1953",
-      "texti": "Elsti Íslendingur allra tíma fram að þessu, Helga Brynjólfsdóttir, andaðist í Hafnarfirði 106 ára og 184 daga gömul.",
+      "ar": "1954",
+      "texti": "Kvikmyndin Salka Valka eftir samnefndri skáldsögu Halldórs Laxness var frumsýnd við hátíðlega athöfn í Reykjavík.",
       "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1971",
+      "texti": "Hið vinsæla veitinga- og skemmtihús Glaumbær í Reykjavík gjöreyðilagðist í svædnum eldsvoða.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1993",
+      "texti": "Ingólfstorg í miðborg Reykjavíkur var formlega vígt sem nýtulegt torg fyrir borgarbúa.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "2021",
+      "texti": "Íslenska landsliðið í hópfimleikum vann glæsileg gullverðlaun kvenna og silfurverðlaun karla á Evrópumótinu í Portúgal.",
+      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Britney Spears",
-      "starfsgrein": "bandarísk söngkona og dansari",
-      "ar": "1981"
+      "nafn": "Jay-Z",
+      "starfsgrein": "bandarískur rappari og trammaframleiðandi",
+      "ar": "1969"
     },
     {
-      "nafn": "Lucy Liu",
+      "nafn": "Jeff Bridges",
+      "starfsgrein": "bandarískur leikari",
+      "ar": "1949"
+    },
+    {
+      "nafn": "Marisa Tomei",
       "starfsgrein": "bandarísk leikkona",
-      "ar": "1968"
+      "ar": "1964"
     },
     {
-      "nafn": "Aaron Rodgers",
-      "starfsgrein": "bandarískur ruðningsmaður",
-      "ar": "1983"
-    },
-    {
-      "nafn": "Gianni Versace",
-      "starfsgrein": "ítalskur fatahönnuður",
-      "ar": "1946"
+      "nafn": "Francisco Franco",
+      "starfsgrein": "spænskur hershöfðingi og einræðisherra",
+      "ar": "1892"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Einar K. Guðfinnsson",
-      "starfsgrein": "íslenskur stjórnmálamaður",
-      "ar": "1955"
+      "nafn": "Hannes Hafstein",
+      "starfsgrein": "skáld og fyrsti ráðherra Íslands",
+      "ar": "1861"
     },
     {
-      "nafn": "Benedikt Sveinsson",
-      "starfsgrein": "íslenskur stjórnmálamaður og embættismaður",
-      "ar": "1877"
+      "nafn": "Ásgerður Búadóttir",
+      "starfsgrein": "myndlistarkona",
+      "ar": "1920"
     },
     {
-      "nafn": "Soffía Jakobsdóttir",
-      "starfsgrein": "íslensk leikkona",
-      "ar": "1939"
+      "nafn": "Sigurður Ólafsson",
+      "starfsgrein": "söngvari",
+      "ar": "1916"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða ár varð Benazir Bhutto forsætisráðherra Pakistans og fyrsta konan til að stýra múslimaríki?",
+      "spurning": "Hvaða heimsfræga rokkband tilkynnti um upplausn sína þennan dag árið 1980?",
       "svor": [
-        "1978",
-        "1988",
-        "1995",
-        "2001"
+        "The Beatles",
+        "Led Zeppelin",
+        "Pink Floyd",
+        "Queen"
       ],
       "rett": 1,
-      "skyring": "Benazir Bhutto tók við embætti forsætisráðherra árið 1988."
+      "skyring": "Led Zeppelin leystist upp eftir lát trommarans John Bonham."
     },
     {
-      "spurning": "Hver stýrði þeim vísindamönnum sem komu af stað fyrstu sjálfbæru kjarnorkukeðjuverkuninni árið 1942?",
+      "spurning": "Hvaða ár var kvikmyndin Salka Valka frumsýnd í Reykjavík?",
       "svor": [
-        "Albert Einstein",
-        "Robert Oppenheimer",
-        "Enrico Fermi",
-        "Nikola Tesla"
+        "1944",
+        "1954",
+        "1964",
+        "1974"
       ],
-      "rett": 2,
-      "skyring": "Hópurinn var leiddur af ítalska eðlisfræðingnum Enrico Fermi."
+      "rett": 1,
+      "skyring": "Salka Valka var frumsýnd í Nýja bíói og Austurbæjarbíói þann 4. desember 1954."
     },
     {
-      "spurning": "Hvar mældist lægsti loftþrýstingur sem um getur á Íslandi, eða 919,7 millibör, í hinu mikla austanveðri árið 1929?",
+      "spurning": "Undir hvaða dularfullu kringumstæðum fannst skipið Mary Celeste árið 1872?",
       "svor": [
-        "Í Reykjavík",
-        "Á Akureyri",
-        "Í Vestmannaeyjum",
-        "Á Ísafirði"
+        "Það fannst brennandi á miðju Atlantshafi",
+        "Það fannst reka mannlaus á hafi úti",
+        "Það strandaði á Íslandi",
+        "Það fannst á botni Kyrrahafsins"
       ],
-      "rett": 2,
-      "skyring": "Lægsti loftþrýstingur Íslandssögunnar mældist í Vestmannaeyjum árið 1929."
+      "rett": 1,
+      "skyring": "Skipið fannst mannlaust við óþekktar aðstæður og hvarf áhafnarinnar er ein stærsta ráðgáta sjóminnasögunnar."
     }
   ],
-  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Don't You Want Me – The Human League (1981)",
-  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+  "tonlistUSA": "Another One Bites the Dust – Queen (1980)",
+  "tonlistUK": "The Reflex – Duran Duran (1984)",
+  "bio": "Salka Valka (1954)",
   "ord_dagsins": {
-    "ord": "Hafmeyja",
-    "skyring": "Goðsagnakenndvera sem er kona að ofan en fiskur að neðan."
+    "ord": "Skammdegi",
+    "skyring": "Tímabil ársins þegar dagurinn er stuttur og dimmur á norðurslóðum."
   },
-  "vissir_thu": "Svíþjóð var fyrsta ríki heims til að taka upp lög um prentfrelsi og upplýsingafrelsi, en það gerðist árið 1766.",
-  "stjornuspa": "Í dag skaltu láta til þín taka í ævintýrum dagsins, Bogmaður minn, því stjörnurnar lofa miklum árangri ef þú heldur húmornum í fyrirrúmi. Óvænt símtal gæti breytt helgiáætlununum þínum til hins betra!",
+  "vissir_thu": "Íslenska landsliðið í hópfimleikum hefur náð mögnuðum árangri á alþjóðlegum vettvangi, þar á meðal á EM í Portúgal árið 2021 þar sem þau unnu bæði gull og silfur.",
+  "stjornuspa": "Bogmaðurinn fær aldeilis vind í seglin í dag og ætti að nýta orkuna í stórverkefni. Farðu þó varlega í nammiskálina, jólaundirbúningurinn þolir smáhugsun!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg/500px-James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg",
-    "ar": "1823",
-    "texti": "Bandaríkjaforsetinn James Monroe gaf út hin svokölluðu Monroe-kenningu sem lýsti yfir eindreginni andstöðu Bandaríkjanna við Evrópska nýlendustefnu í Vesturheimi.",
-    "heimild": "https://en.wikipedia.org/wiki/James_Monroe",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Image-Inno_di_Mameli_2.jpg/500px-Image-Inno_di_Mameli_2.jpg",
+    "ar": "2017",
+    "texti": "Hin föðurlendinga ættjarðarsöngbáran „Il Canto degli Italiani“, sem samin var árið 1847, var formlega gerð að þjóðsöng Ítalíu.",
+    "heimild": "https://en.wikipedia.org/wiki/Canto_degli_italiani",
     "breidd": 330,
-    "haed": 410
+    "haed": 245
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-02",
-  "verdlag": ""
+  "uppfaert": "2026-12-04",
+  "verdlag": "Árið 1991 kostaði eintak af Morgunblaðinu um 100 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 4.2-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
