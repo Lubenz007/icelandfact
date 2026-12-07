@@ -1,152 +1,147 @@
 {
-  "date": "2026-12-04",
-  "dagur": 4,
+  "date": "2026-12-07",
+  "dagur": 7,
   "manudur": "desember",
-  "vikudagur": "Föstudagur",
-  "dagurArsins": 338,
-  "sunrise": "10:53",
-  "sunset": "15:41",
-  "mmdd": "12-04",
+  "vikudagur": "Mánudagur",
+  "dagurArsins": 341,
+  "sunrise": "11:00",
+  "sunset": "15:36",
+  "mmdd": "12-07",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan daginn, kæru sagnfræðingar og gleðilegan 4. desember! Í dag er tilvalið að kveikja á kertum, fletta í gegnum sögubækurnar og muna að Bogmaðurinn lætur aldrei deig síga í skammdeginu.",
-  "nafnadagur": "Hrafnhildur",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við leggja land undir fót og kíkja bæði í heimsókn til Júpíters og á sögulegar slóðir hér heima í hinu fallega desemberbyrjunarveðri. Munið að njóta dagsins, því sagan gerist ekki á hverjum degi – jú, í raun gerist hún náttúrulega á hverjum degi!",
+  "nafnadagur": "Ambrósíus",
   "atburdir": [
     {
-      "ar": "2017",
-      "texti": "Hin föðurlendinga ættjarðarsöngbáran „Il Canto degli Italiani“, sem samin var árið 1847, var formlega gerð að þjóðsöng Ítalíu."
+      "ar": "2015",
+      "texti": "Geimfarið Akatsuki frá Japan náði loks að komast á braut um Venus til að rannsaka lofthjúp plánetunnar, fimm árum eftir að fyrstu tilraun mistókst."
     },
     {
-      "ar": "1992",
-      "texti": "Bandaríkjaforseti skipaði bandarískum hersveitum að fara til Sómalíu til að veita mannúðaraðstoð og koma á friði í borgarastyrjöldinni."
+      "ar": "1995",
+      "texti": "Geimkönnunarfar Galileo komst á leiðarenda við Júpíter, rúmum sex árum eftir að því var skotið á loft af geimferjunni Atlantis."
     },
     {
-      "ar": "1980",
-      "texti": "Hin goðsagnakennda breska hljómsveit Led Zeppelin tilkynnti formlega um upplausn sína í kjölfar láts trommarans John Bonham."
+      "ar": "1988",
+      "texti": "Eftirminnilegur og hrikalegur jarðskjálfti, 6,8 að stærð, reið yfir Spitak-hérað í Armeníu með þeim afleiðingum að að minnsta kosti 25.000 manns biðu bana."
     },
     {
-      "ar": "1872",
-      "texti": "Bandaríska skútan Mary Celeste fannst reka mannlaus á hafi úti við dularfullar og aldrei fullskýrðar aðstæður."
+      "ar": "1972",
+      "texti": "Byggingarverkamenn í Berlín fundu líkamsleifar hins alræmda nasista Martins Bormann nálægt Lehrter-lestarstöðinni."
     },
     {
-      "ar": "1639",
-      "texti": "Jeremiah Horrocks og William Crabtree gerðu fyrstu skráðu athugun mannkyns á Venusargangni frá jörðu niðri."
+      "ar": "43 f.Kr.",
+      "texti": "Rómverski ræðuskörungurinn og rithöfundurinn Cicero var veginn eftir að hafa verið lýstur óvinur ríkisins."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1954",
-      "texti": "Kvikmyndin Salka Valka eftir samnefndri skáldsögu Halldórs Laxness var frumsýnd við hátíðlega athöfn í Reykjavík.",
+      "ar": "1881",
+      "texti": "Veglegur minnisvarði um Jón Sigurðsson forseta var afhjúpaður á gröf hans í Hólavallakirkjugarði í Reykjavík að viðstöddu miklu fjölmenni.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1971",
-      "texti": "Hið vinsæla veitinga- og skemmtihús Glaumbær í Reykjavík gjöreyðilagðist í svædnum eldsvoða.",
+      "ar": "1933",
+      "texti": "Í fyrsta sinn var útvarpað miðilsfundi í Ríkisútvarpinu þar sem Lára miðill mælti fyrir munn margra framliðinna.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1993",
-      "texti": "Ingólfstorg í miðborg Reykjavíkur var formlega vígt sem nýtulegt torg fyrir borgarbúa.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "2021",
-      "texti": "Íslenska landsliðið í hópfimleikum vann glæsileg gullverðlaun kvenna og silfurverðlaun karla á Evrópumótinu í Portúgal.",
-      "landshluti": "Erlendis"
+      "ar": "1936",
+      "texti": "Einstakur atburður átti sér stað í Bjarneyjum á Breiðafirði er skyndilega rigndi þar síld eftir að skýstrókur sogaði hana upp úr sjónum.",
+      "landshluti": "Vesturland"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Jay-Z",
-      "starfsgrein": "bandarískur rappari og trammaframleiðandi",
-      "ar": "1969"
+      "nafn": "John Terry",
+      "starfsgrein": "Enskur knattspyrnumaður",
+      "ar": "1980"
     },
     {
-      "nafn": "Jeff Bridges",
-      "starfsgrein": "bandarískur leikari",
-      "ar": "1949"
+      "nafn": "Aaron Carter",
+      "starfsgrein": "Bandarískur tónlistarmaður",
+      "ar": "1987"
     },
     {
-      "nafn": "Marisa Tomei",
-      "starfsgrein": "bandarísk leikkona",
-      "ar": "1964"
+      "nafn": "Gian Lorenzo Bernini",
+      "starfsgrein": "Ítalskur myndhöggvari",
+      "ar": "1598"
     },
     {
-      "nafn": "Francisco Franco",
-      "starfsgrein": "spænskur hershöfðingi og einræðisherra",
-      "ar": "1892"
+      "nafn": "Susan Collins",
+      "starfsgrein": "Bandarísk stjórnmálakona",
+      "ar": "1952"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Hannes Hafstein",
-      "starfsgrein": "skáld og fyrsti ráðherra Íslands",
-      "ar": "1861"
+      "nafn": "Jórunn Viðar",
+      "starfsgrein": "Íslenskt tónskáld",
+      "ar": "1918"
     },
     {
-      "nafn": "Ásgerður Búadóttir",
-      "starfsgrein": "myndlistarkona",
-      "ar": "1920"
+      "nafn": "Sigríður Hagalín",
+      "starfsgrein": "Íslensk leikkona",
+      "ar": "1926"
     },
     {
-      "nafn": "Sigurður Ólafsson",
-      "starfsgrein": "söngvari",
-      "ar": "1916"
+      "nafn": "Gísli Sveinsson",
+      "starfsgrein": "Íslenskur stjórnmálamaður",
+      "ar": "1880"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða heimsfræga rokkband tilkynnti um upplausn sína þennan dag árið 1980?",
+      "spurning": "Hvaða plánetu náði japanska geimfarið Akatsuki að komast á braut um árið 2015?",
       "svor": [
-        "The Beatles",
-        "Led Zeppelin",
-        "Pink Floyd",
-        "Queen"
+        "Mars",
+        "Venus",
+        "Satúrnus",
+        "Júpíter"
       ],
       "rett": 1,
-      "skyring": "Led Zeppelin leystist upp eftir lát trommarans John Bonham."
+      "skyring": "Akatsuki fór á braut um Venus eftir fimm ára bið og basl."
     },
     {
-      "spurning": "Hvaða ár var kvikmyndin Salka Valka frumsýnd í Reykjavík?",
+      "spurning": "Hvað rigndi skyndilega í Bjarneyjum á Breiðafirði þennan dag árið 1936?",
       "svor": [
-        "1944",
-        "1954",
-        "1964",
-        "1974"
+        "Síld",
+        "Hagli",
+        "Froskum",
+        "Gullpeningum"
       ],
-      "rett": 1,
-      "skyring": "Salka Valka var frumsýnd í Nýja bíói og Austurbæjarbíói þann 4. desember 1954."
+      "rett": 0,
+      "skyring": "Skýstrókur náði að sjúga upp síld úr sjónum og láta rigna henni yfir eyjarnar."
     },
     {
-      "spurning": "Undir hvaða dularfullu kringumstæðum fannst skipið Mary Celeste árið 1872?",
+      "spurning": "Hvaða ár var minnisvarði um Jón Sigurðsson forseta afhjúpaður í Hólavallakirkjugarði?",
       "svor": [
-        "Það fannst brennandi á miðju Atlantshafi",
-        "Það fannst reka mannlaus á hafi úti",
-        "Það strandaði á Íslandi",
-        "Það fannst á botni Kyrrahafsins"
+        "1787",
+        "1881",
+        "1933",
+        "1944"
       ],
       "rett": 1,
-      "skyring": "Skipið fannst mannlaust við óþekktar aðstæður og hvarf áhafnarinnar er ein stærsta ráðgáta sjóminnasögunnar."
+      "skyring": "Minnisvarðinn var afhjúpaður árið 1881 við mikla viðstöðu."
     }
   ],
-  "tonlistUSA": "Another One Bites the Dust – Queen (1980)",
-  "tonlistUK": "The Reflex – Duran Duran (1984)",
-  "bio": "Salka Valka (1954)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "Titanic (1997)",
   "ord_dagsins": {
-    "ord": "Skammdegi",
-    "skyring": "Tímabil ársins þegar dagurinn er stuttur og dimmur á norðurslóðum."
+    "ord": "Flónska",
+    "skyring": "Heimskulegt athæfi eða billeg vitleysa."
   },
-  "vissir_thu": "Íslenska landsliðið í hópfimleikum hefur náð mögnuðum árangri á alþjóðlegum vettvangi, þar á meðal á EM í Portúgal árið 2021 þar sem þau unnu bæði gull og silfur.",
-  "stjornuspa": "Bogmaðurinn fær aldeilis vind í seglin í dag og ætti að nýta orkuna í stórverkefni. Farðu þó varlega í nammiskálina, jólaundirbúningurinn þolir smáhugsun!",
+  "vissir_thu": "Að geimfarið Galileo var fyrst til að fara inn í lofthjúp Júpíters og senda þaðan gögn til jarðar á þessum degi árið 1995.",
+  "stjornuspa": "Bogmaðurinn, nú er lag til að láta stóru draumana rætast enda brennur eldmóðurinn í þér sem aldrig fyrr. Passaðu þó að reyna ekki að fljúga til Júpíters á eigin spýtur í dag!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Image-Inno_di_Mameli_2.jpg/500px-Image-Inno_di_Mameli_2.jpg",
-    "ar": "2017",
-    "texti": "Hin föðurlendinga ættjarðarsöngbáran „Il Canto degli Italiani“, sem samin var árið 1847, var formlega gerð að þjóðsöng Ítalíu.",
-    "heimild": "https://en.wikipedia.org/wiki/Canto_degli_italiani",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Jaxa_logo.svg/330px-Jaxa_logo.svg.png",
+    "ar": "2015",
+    "texti": "Geimfarið Akatsuki frá Japan náði loks að komast á braut um Venus til að rannsaka lofthjúp plánetunnar, fimm árum eftir að fyrstu tilraun mistókst.",
+    "heimild": "https://en.wikipedia.org/wiki/JAXA",
     "breidd": 330,
-    "haed": 245
+    "haed": 205
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-04",
-  "verdlag": "Árið 1991 kostaði eintak af Morgunblaðinu um 100 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 4.2-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-07",
+  "verdlag": "Árið 2000 kostaði eintak af Morgunblaðinu um 150 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.3-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

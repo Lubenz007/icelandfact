@@ -6,148 +6,138 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "10:59",
   "sunset": "15:37",
-  "kvedja": "Sæll, kæri lesandi! Sjöundi desember spannar sannarlega vítt svið: frá rómverskum ræðumanni til könnunarferða við Júpíter og Venus — og svo rigndi meira að segja síld í Breiðafirði. Sagan kann greinilega bæði harmleik, himingeim og dálítið fiskilegt glott.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við leggja land undir fót og kíkja bæði í heimsókn til Júpíters og á sögulegar slóðir hér heima í hinu fallega desemberbyrjunarveðri. Munið að njóta dagsins, því sagan gerist ekki á hverjum degi – jú, í raun gerist hún náttúrulega á hverjum degi!",
+  "nafnadagur": "Ambrósíus",
   "atburdir": [
     {
-      "ar": "43 f.Kr.",
-      "texti": "Cicero, einn dáðasti ræðumaður og prósahöfundur Rómaveldis, var veginn eftir að hafa verið lýstur óvinur ríkisins. Mælskan dugði honum langt, en ekki alla leið út úr pólitískum hildarleik Rómar."
-    },
-    {
-      "ar": "574",
-      "texti": "Jústínus 2. keisari, sem glímdi við geðræn veikindi, lét Tíberíus hershöfðingja útnefna keisaraefni og ættleiddi hann sem son sinn. Þannig var reynt að tryggja framhald stjórnar Austurrómverska ríkisins."
-    },
-    {
-      "ar": "1942",
-      "texti": "Lítill flokkur breskra landgönguliða hóf Frankton-aðgerðina og skemmdi sex skip í höfninni í Bordeaux í hernumdu Frakklandi. Aðgerðin var smá í sniðum en djörf með afbrigðum."
-    },
-    {
-      "ar": "1988",
-      "texti": "Jarðskjálfti af stærðinni 6,8 reið yfir Spitak-hérað í Armeníu og varð að minnsta kosti 25.000 manns að bana. Hamfarirnar lögðu byggðarlög í rúst og skildu eftir sig gríðarlegt mannfall."
+      "ar": "2015",
+      "texti": "Geimfarið Akatsuki frá Japan náði loks að komast á braut um Venus til að rannsaka lofthjúp plánetunnar, fimm árum eftir að fyrstu tilraun mistókst."
     },
     {
       "ar": "1995",
-      "texti": "Geimfarið Galileo kom til Júpíters rúmum sex árum eftir að Atlantis-geimskutlan skaut því á loft. Þar hófst nýr kafli í rannsóknum á risareikistjörnunni og tunglum hennar."
+      "texti": "Geimkönnunarfar Galileo komst á leiðarenda við Júpíter, rúmum sex árum eftir að því var skotið á loft af geimferjunni Atlantis."
+    },
+    {
+      "ar": "1988",
+      "texti": "Eftirminnilegur og hrikalegur jarðskjálfti, 6,8 að stærð, reið yfir Spitak-hérað í Armeníu með þeim afleiðingum að að minnsta kosti 25.000 manns biðu bana."
+    },
+    {
+      "ar": "1972",
+      "texti": "Byggingarverkamenn í Berlín fundu líkamsleifar hins alræmda nasista Martins Bormann nálægt Lehrter-lestarstöðinni."
+    },
+    {
+      "ar": "43 f.Kr.",
+      "texti": "Rómverski ræðuskörungurinn og rithöfundurinn Cicero var veginn eftir að hafa verið lýstur óvinur ríkisins."
     }
   ],
   "atburdir_island": [
     {
       "ar": "1881",
-      "texti": "Minnisvarði um Jón Sigurðsson forseta var afhjúpaður á gröf hans í Hólavallakirkjugarði í Reykjavík að viðstöddu miklu fjölmenni.",
+      "texti": "Veglegur minnisvarði um Jón Sigurðsson forseta var afhjúpaður á gröf hans í Hólavallakirkjugarði í Reykjavík að viðstöddu miklu fjölmenni.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1933",
-      "texti": "Í fyrsta sinn var miðilsfundi útvarpað í Ríkisútvarpinu; Lára miðill kom fram og mælti fyrir munn margra framliðinna. Útvarpsdagskráin hefur sjaldan verið jafn bókstaflega handanheimsleg.",
+      "texti": "Í fyrsta sinn var útvarpað miðilsfundi í Ríkisútvarpinu þar sem Lára miðill mælti fyrir munn margra framliðinna.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1936",
-      "texti": "Í Bjarneyjum á Breiðafirði rigndi skyndilega síld, og var talið að skýstrókur hefði sogið fiskinn upp úr sjónum. Veðurspáin hefur líklega ekki gert ráð fyrir úrkomu með hreistri.",
+      "texti": "Einstakur atburður átti sér stað í Bjarneyjum á Breiðafirði er skyndilega rigndi þar síld eftir að skýstrókur sogaði hana upp úr sjónum.",
       "landshluti": "Vesturland"
-    },
-    {
-      "ar": "1980",
-      "texti": "Golfklúbburinn Kjölur var stofnaður í Mosfellsbæ.",
-      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "John Terry",
+      "starfsgrein": "Enskur knattspyrnumaður",
+      "ar": "1980"
+    },
+    {
       "nafn": "Aaron Carter",
-      "starfsgrein": "söngvari, lagahöfundur og leikari",
+      "starfsgrein": "Bandarískur tónlistarmaður",
       "ar": "1987"
     },
     {
-      "nafn": "Anne Fine",
-      "starfsgrein": "rithöfundur",
-      "ar": "1947"
+      "nafn": "Gian Lorenzo Bernini",
+      "starfsgrein": "Ítalskur myndhöggvari",
+      "ar": "1598"
     },
     {
-      "nafn": "Armando Manzanero",
-      "starfsgrein": "tónlistarmaður, söngvari og tónskáld",
-      "ar": "1935"
-    },
-    {
-      "nafn": "Abd al-Rahman al-Sufi",
-      "starfsgrein": "stjörnufræðingur og rithöfundur",
-      "ar": "903"
-    },
-    {
-      "nafn": "Allan B. Calhamer",
-      "starfsgrein": "spilahönnuður",
-      "ar": "1931"
+      "nafn": "Susan Collins",
+      "starfsgrein": "Bandarísk stjórnmálakona",
+      "ar": "1952"
     }
   ],
   "afmaeli_island": [
     {
       "nafn": "Jórunn Viðar",
-      "starfsgrein": "tónskáld",
+      "starfsgrein": "Íslenskt tónskáld",
       "ar": "1918"
     },
     {
       "nafn": "Sigríður Hagalín",
-      "starfsgrein": "leikkona",
+      "starfsgrein": "Íslensk leikkona",
       "ar": "1926"
     },
     {
       "nafn": "Gísli Sveinsson",
-      "starfsgrein": "stjórnmálamaður",
+      "starfsgrein": "Íslenskur stjórnmálamaður",
       "ar": "1880"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða reikistjörnu náði geimfarið Galileo til 7. desember 1995?",
+      "spurning": "Hvaða plánetu náði japanska geimfarið Akatsuki að komast á braut um árið 2015?",
       "svor": [
         "Mars",
-        "Satúrnusar",
-        "Júpíters",
-        "Venusar"
-      ],
-      "rett": 2,
-      "skyring": "Galileo kom til Júpíters eftir rúmlega sex ára ferðalag — engin stutt sunnudagsbíltúr þar."
-    },
-    {
-      "spurning": "Hvað rigndi í Bjarneyjum á Breiðafirði árið 1936?",
-      "svor": [
-        "Síld",
-        "Ösku",
-        "Froskum",
-        "Hagléljum"
-      ],
-      "rett": 0,
-      "skyring": "Síldin féll af himni og skýstrókur var talinn líklegasti fiskútflytjandinn."
-    },
-    {
-      "spurning": "Hvaða fornfrægi ræðumaður var veginn árið 43 f.Kr.?",
-      "svor": [
-        "Seneca",
-        "Cicero",
-        "Virgil",
-        "Tacitus"
+        "Venus",
+        "Satúrnus",
+        "Júpíter"
       ],
       "rett": 1,
-      "skyring": "Cicero féll í pólitískum átökum Rómar eftir að hafa verið lýstur óvinur ríkisins."
+      "skyring": "Akatsuki fór á braut um Venus eftir fimm ára bið og basl."
+    },
+    {
+      "spurning": "Hvað rigndi skyndilega í Bjarneyjum á Breiðafirði þennan dag árið 1936?",
+      "svor": [
+        "Síld",
+        "Hagli",
+        "Froskum",
+        "Gullpeningum"
+      ],
+      "rett": 0,
+      "skyring": "Skýstrókur náði að sjúga upp síld úr sjónum og láta rigna henni yfir eyjarnar."
+    },
+    {
+      "spurning": "Hvaða ár var minnisvarði um Jón Sigurðsson forseta afhjúpaður í Hólavallakirkjugarði?",
+      "svor": [
+        "1787",
+        "1881",
+        "1933",
+        "1944"
+      ],
+      "rett": 1,
+      "skyring": "Minnisvarðinn var afhjúpaður árið 1881 við mikla viðstöðu."
     }
   ],
-  "tonlistUSA": "One Sweet Day – Mariah Carey og Boyz II Men (1995)",
-  "tonlistUK": "Earth Song – Michael Jackson (1995)",
-  "bio": "Toy Story (1995)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "Titanic (1997)",
   "ord_dagsins": {
-    "ord": "skýstrókur",
-    "skyring": "Skýstrókur er kröftugur, snúandi loftsúla sem teygir sig úr skýi niður að yfirborði jarðar eða sjávar."
+    "ord": "Flónska",
+    "skyring": "Heimskulegt athæfi eða billeg vitleysa."
   },
-  "vissir_thu": "Galileo-geimfarið var skotið á loft úr geimskutlunni Atlantis árið 1989 og náði til Júpíters árið 1995.",
-  "stjornuspa": "Bogmaður, í dag stefnir hugurinn lengra en Galileo, en veskið biður þig vinsamlega að halda þig nær jörðu. Segðu já við ævintýri, en athugaðu fyrst hvort úr skýjunum rigni vatni eða síld.",
+  "vissir_thu": "Að geimfarið Galileo var fyrst til að fara inn í lofthjúp Júpíters og senda þaðan gögn til jarðar á þessum degi árið 1995.",
+  "stjornuspa": "Bogmaðurinn, nú er lag til að láta stóru draumana rætast enda brennur eldmóðurinn í þér sem aldrig fyrr. Passaðu þó að reyna ekki að fljúga til Júpíters á eigin spýtur í dag!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/500px-Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg",
-    "ar": "43 f.Kr.",
-    "texti": "Cicero, einn dáðasti ræðumaður og prósahöfundur Rómaveldis, var veginn eftir að hafa verið lýstur óvinur ríkisins. Mælskan dugði honum langt, en ekki alla leið út úr pólitískum hildarleik Rómar.",
-    "heimild": "https://en.wikipedia.org/wiki/Cicero",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Jaxa_logo.svg/330px-Jaxa_logo.svg.png",
+    "ar": "2015",
+    "texti": "Geimfarið Akatsuki frá Japan náði loks að komast á braut um Venus til að rannsaka lofthjúp plánetunnar, fimm árum eftir að fyrstu tilraun mistókst.",
+    "heimild": "https://en.wikipedia.org/wiki/JAXA",
     "breidd": 330,
-    "haed": 495
+    "haed": 205
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-07"
 }
