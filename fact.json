@@ -1,147 +1,147 @@
 {
-  "date": "2026-12-07",
-  "dagur": 7,
+  "date": "2026-12-08",
+  "dagur": 8,
   "manudur": "desember",
-  "vikudagur": "Mánudagur",
-  "dagurArsins": 341,
-  "sunrise": "11:00",
-  "sunset": "15:36",
-  "mmdd": "12-07",
+  "vikudagur": "Þriðjudagur",
+  "dagurArsins": 342,
+  "sunrise": "11:02",
+  "sunset": "15:35",
+  "mmdd": "12-08",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við leggja land undir fót og kíkja bæði í heimsókn til Júpíters og á sögulegar slóðir hér heima í hinu fallega desemberbyrjunarveðri. Munið að njóta dagsins, því sagan gerist ekki á hverjum degi – jú, í raun gerist hún náttúrulega á hverjum degi!",
-  "nafnadagur": "Ambrósíus",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í tímavélina þar sem við hefjum ferðina í hinu sígilda stjörnumerki Bogmannsins, þar sem ævintýraþráin er í algleymingi. Takið því vel á móti dagsins skammti af sögulegu gúmmelaði!",
+  "nafnadagur": "Steingrímur",
   "atburdir": [
     {
-      "ar": "2015",
-      "texti": "Geimfarið Akatsuki frá Japan náði loks að komast á braut um Venus til að rannsaka lofthjúp plánetunnar, fimm árum eftir að fyrstu tilraun mistókst."
+      "ar": "2024",
+      "texti": "Sýrlenska borgarastyrjöldin lauk þegar Ba'ath-flokkur Bashar al-Assad gafst upp fyrir stjórnarandstæðingum."
     },
     {
-      "ar": "1995",
-      "texti": "Geimkönnunarfar Galileo komst á leiðarenda við Júpíter, rúmum sex árum eftir að því var skotið á loft af geimferjunni Atlantis."
+      "ar": "2013",
+      "texti": "Hljómsveitin Metallica hélt tónleika á Suðurskautslandinu og varð þar með fyrsta hljómsveitin til að spila á öllum sjö heimsálfunum."
     },
     {
-      "ar": "1988",
-      "texti": "Eftirminnilegur og hrikalegur jarðskjálfti, 6,8 að stærð, reið yfir Spitak-hérað í Armeníu með þeim afleiðingum að að minnsta kosti 25.000 manns biðu bana."
+      "ar": "1991",
+      "texti": "Leiðtogar Hvíta-Rússlands, Rússlands og Úkraínu undirrituðu Belovezha-samkomulagið þar sem samþykkt var að leysa Sovétríkin upp."
     },
     {
-      "ar": "1972",
-      "texti": "Byggingarverkamenn í Berlín fundu líkamsleifar hins alræmda nasista Martins Bormann nálægt Lehrter-lestarstöðinni."
+      "ar": "1980",
+      "texti": "Enski tónlistarmaðurinn John Lennon var skotinn til bana fyrir utan íbúðarhús sitt, The Dakota, í New York-borg."
     },
     {
-      "ar": "43 f.Kr.",
-      "texti": "Rómverski ræðuskörungurinn og rithöfundurinn Cicero var veginn eftir að hafa verið lýstur óvinur ríkisins."
+      "ar": "1941",
+      "texti": "Helförin hófst með því að Chełmno-útrýmingarbúðirnar í hlutdrægu Póllandi tóku til starfa sem fyrstu útrýmingarbúðir nasista fyrir gyðinga."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1881",
-      "texti": "Veglegur minnisvarði um Jón Sigurðsson forseta var afhjúpaður á gröf hans í Hólavallakirkjugarði í Reykjavík að viðstöddu miklu fjölmenni.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1933",
-      "texti": "Í fyrsta sinn var útvarpað miðilsfundi í Ríkisútvarpinu þar sem Lára miðill mælti fyrir munn margra framliðinna.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
       "ar": "1936",
-      "texti": "Einstakur atburður átti sér stað í Bjarneyjum á Breiðafirði er skyndilega rigndi þar síld eftir að skýstrókur sogaði hana upp úr sjónum.",
-      "landshluti": "Vesturland"
+      "texti": "Listaverkabúð var opnuð í Reykjavík með verkum eftir marga af þekktustu listamönnum landsins.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1971",
+      "texti": "Samkomulag um stjórnmálasamband milli Íslands og Kína var undirritað.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "2008",
+      "texti": "Hópur mótmælenda, Nímenningarnir, reynði að komast á palla Alþingis en var handtekinn.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "2009",
+      "texti": "Framtakssjóður Íslands var stofnaður til fjárfestinga í íslensku atvinnulífi.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "John Terry",
-      "starfsgrein": "Enskur knattspyrnumaður",
-      "ar": "1980"
+      "nafn": "Mary, Queen of Scots",
+      "starfsgrein": "Skotadrottning",
+      "ar": "1542"
     },
     {
-      "nafn": "Aaron Carter",
-      "starfsgrein": "Bandarískur tónlistarmaður",
-      "ar": "1987"
+      "nafn": "Jim Morrison",
+      "starfsgrein": "Söngvari og ljóðskáld",
+      "ar": "1943"
     },
     {
-      "nafn": "Gian Lorenzo Bernini",
-      "starfsgrein": "Ítalskur myndhöggvari",
-      "ar": "1598"
+      "nafn": "Kim Basinger",
+      "starfsgrein": "Leikkona",
+      "ar": "1953"
     },
     {
-      "nafn": "Susan Collins",
-      "starfsgrein": "Bandarísk stjórnmálakona",
-      "ar": "1952"
+      "nafn": "Nicki Minaj",
+      "starfsgrein": "Rappari og leikkona",
+      "ar": "1982"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Jórunn Viðar",
-      "starfsgrein": "Íslenskt tónskáld",
-      "ar": "1918"
+      "nafn": "Baldur Guðlaugsson",
+      "starfsgrein": "Hæstaréttarlögmaður",
+      "ar": "1946"
     },
     {
-      "nafn": "Sigríður Hagalín",
-      "starfsgrein": "Íslensk leikkona",
-      "ar": "1926"
-    },
-    {
-      "nafn": "Gísli Sveinsson",
-      "starfsgrein": "Íslenskur stjórnmálamaður",
-      "ar": "1880"
+      "nafn": "Björn Hlynur Haraldsson",
+      "starfsgrein": "Leikari",
+      "ar": "1974"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða plánetu náði japanska geimfarið Akatsuki að komast á braut um árið 2015?",
+      "spurning": "Hvaða heimsálfu bætti hljómsveitin Metallica við árangurslista sinn með tónleikum þennan dag árið 2013?",
       "svor": [
-        "Mars",
-        "Venus",
-        "Satúrnus",
-        "Júpíter"
+        "Afríka",
+        "Suðurskautslandið",
+        "Ástralía",
+        "Asía"
       ],
       "rett": 1,
-      "skyring": "Akatsuki fór á braut um Venus eftir fimm ára bið og basl."
+      "skyring": "Metallica varð fyrsta hljómsveitin til að spila á öllum sjö heimsálfunum eftir tónleika á Suðurskautslandinu."
     },
     {
-      "spurning": "Hvað rigndi skyndilega í Bjarneyjum á Breiðafirði þennan dag árið 1936?",
+      "spurning": "Hvaða stóratburður í heimssögunni átti sér stað með undirritun Belovezha-samkomulagsins 8. desember 1991?",
       "svor": [
-        "Síld",
-        "Hagli",
-        "Froskum",
-        "Gullpeningum"
+        "Sovétríkin voru leyst upp",
+        "Evrópusambandið var stofnað",
+        "Berlínarmúrinn féll",
+        "Kalde stríðinu lauk formlega"
       ],
       "rett": 0,
-      "skyring": "Skýstrókur náði að sjúga upp síld úr sjónum og láta rigna henni yfir eyjarnar."
+      "skyring": "Leiðtogar Rússlands, Hvíta-Rússlands og Úkraínu undirrituðu samkomulagið um að leysa Sovétríkin upp."
     },
     {
-      "spurning": "Hvaða ár var minnisvarði um Jón Sigurðsson forseta afhjúpaður í Hólavallakirkjugarði?",
+      "spurning": "Hvaða þekkta leikskáld og tónlistarmaður fæddist 8. desember 1943 og var framhadssöngvari The Doors?",
       "svor": [
-        "1787",
-        "1881",
-        "1933",
-        "1944"
+        "Mick Jagger",
+        "John Lennon",
+        "Jim Morrison",
+        "David Bowie"
       ],
-      "rett": 1,
-      "skyring": "Minnisvarðinn var afhjúpaður árið 1881 við mikla viðstöðu."
+      "rett": 2,
+      "skyring": "Hin goðsagnakenndi Jim Morrison fæddist á þessum degi árið 1943."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Careless Whisper – George Michael (1984)",
-  "bio": "Titanic (1997)",
+  "tonlistUK": "Killing Me Softly with His Song – Fugees (1996)",
+  "bio": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005)",
   "ord_dagsins": {
-    "ord": "Flónska",
-    "skyring": "Heimskulegt athæfi eða billeg vitleysa."
+    "ord": "Vísdómur",
+    "skyring": "Djúpstæður skilningur á lífinu og hlutunum, byggður á reynslu og þekkingu."
   },
-  "vissir_thu": "Að geimfarið Galileo var fyrst til að fara inn í lofthjúp Júpíters og senda þaðan gögn til jarðar á þessum degi árið 1995.",
-  "stjornuspa": "Bogmaðurinn, nú er lag til að láta stóru draumana rætast enda brennur eldmóðurinn í þér sem aldrig fyrr. Passaðu þó að reyna ekki að fljúga til Júpíters á eigin spýtur í dag!",
+  "vissir_thu": "Að sólarsegilsskip Japana, IKAROS, flaug framhjá Venus á þessum degi árið 2010 og sannaði ágæti sólarsegiltækni!",
+  "stjornuspa": "Bogmaðurinn finnur fyrir svakalegri útþrá í dag, svo vertu tilbúinn í að kanna nýjar lendur – eða að minnsta kosti nýjan kaffibolla. Heppnin er með þér í öllum ævintýrum!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Jaxa_logo.svg/330px-Jaxa_logo.svg.png",
-    "ar": "2015",
-    "texti": "Geimfarið Akatsuki frá Japan náði loks að komast á braut um Venus til að rannsaka lofthjúp plánetunnar, fimm árum eftir að fyrstu tilraun mistókst.",
-    "heimild": "https://en.wikipedia.org/wiki/JAXA",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Bombed_out_vehicles_Aleppo.jpg/500px-Bombed_out_vehicles_Aleppo.jpg",
+    "ar": "2024",
+    "texti": "Sýrlenska borgarastyrjöldin lauk þegar Ba'ath-flokkur Bashar al-Assad gafst upp fyrir stjórnarandstæðingum.",
+    "heimild": "https://en.wikipedia.org/wiki/Syrian_civil_war",
     "breidd": 330,
-    "haed": 205
+    "haed": 179
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-07",
-  "verdlag": "Árið 2000 kostaði eintak af Morgunblaðinu um 150 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.3-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-08",
+  "verdlag": "Árið 2006 kostaði eintak af Morgunblaðinu um 220 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 2.5-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
