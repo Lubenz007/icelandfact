@@ -1,147 +1,147 @@
 {
-  "date": "2026-12-08",
-  "dagur": 8,
+  "date": "2026-12-09",
+  "dagur": 9,
   "manudur": "desember",
-  "vikudagur": "Þriðjudagur",
-  "dagurArsins": 342,
-  "sunrise": "11:02",
-  "sunset": "15:35",
-  "mmdd": "12-08",
+  "vikudagur": "Miðvikudagur",
+  "dagurArsins": 343,
+  "sunrise": "11:05",
+  "sunset": "15:34",
+  "mmdd": "12-09",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í tímavélina þar sem við hefjum ferðina í hinu sígilda stjörnumerki Bogmannsins, þar sem ævintýraþráin er í algleymingi. Takið því vel á móti dagsins skammti af sögulegu gúmmelaði!",
-  "nafnadagur": "Steingrímur",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í tímavélina þar sem við fögnum stóratburðum eins og útrýmingu bólusóttar og tölvumúsinni, en munum samt að það er algjör óþarfi að mæta með grafískt notendaviðmót í jólaboðið. Njótið dagsins í botn, elskulegir Bogmenn!",
+  "nafnadagur": "Leifur",
   "atburdir": [
     {
-      "ar": "2024",
-      "texti": "Sýrlenska borgarastyrjöldin lauk þegar Ba'ath-flokkur Bashar al-Assad gafst upp fyrir stjórnarandstæðingum."
+      "ar": "1979",
+      "texti": "Alþjóðaheilbrigðismálastofnunin staðfesti að bólusótt hefði verið fullkomlega útrýmt úr heiminum, sem er enn í dag ein stærsta sigurganga mannkynsins í baráttu við sjúkdóma."
     },
     {
-      "ar": "2013",
-      "texti": "Hljómsveitin Metallica hélt tónleika á Suðurskautslandinu og varð þar með fyrsta hljómsveitin til að spila á öllum sjö heimsálfunum."
+      "ar": "1968",
+      "texti": "Douglas Engelbart hélt hina sögulegu kynningu sem kölluð hefur „móðir allra kynninga“, þar sem tölvumúsin, textatengsl og grafískt notendaviðmót sáu dagsins ljós í fyrsta sinn."
     },
     {
-      "ar": "1991",
-      "texti": "Leiðtogar Hvíta-Rússlands, Rússlands og Úkraínu undirrituðu Belovezha-samkomulagið þar sem samþykkt var að leysa Sovétríkin upp."
+      "ar": "1948",
+      "texti": "Allsherjarþing Sameinuðu þjóðanna samþykkti þjóðmorðssáttmálann sem skilgreinir þjóðmorð í lagalegu tilliti og bannaði það alfarið."
     },
     {
-      "ar": "1980",
-      "texti": "Enski tónlistarmaðurinn John Lennon var skotinn til bana fyrir utan íbúðarhús sitt, The Dakota, í New York-borg."
+      "ar": "1917",
+      "texti": "Osmanstjórnarstjórinn í Jerúsalem gaf borgina upp í hendur breskra hersveita í fyrri heimsstyrjöldinni."
     },
     {
-      "ar": "1941",
-      "texti": "Helförin hófst með því að Chełmno-útrýmingarbúðirnar í hlutdrægu Póllandi tóku til starfa sem fyrstu útrýmingarbúðir nasista fyrir gyðinga."
+      "ar": "1822",
+      "texti": "Vísindamaðurinn Augustin-Jean Fresnel kynnti ný hugtök og gerði tilraunir sem sönnuðu kenningar hans um ljósbrot fyrir frönsku vísindaakademíunni."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1936",
-      "texti": "Listaverkabúð var opnuð í Reykjavík með verkum eftir marga af þekktustu listamönnum landsins.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1971",
-      "texti": "Samkomulag um stjórnmálasamband milli Íslands og Kína var undirritað.",
+      "ar": "1749",
+      "texti": "Skúli Magnússon var skipaður landfógeti á Íslandi fyrstur manna.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "2008",
-      "texti": "Hópur mótmælenda, Nímenningarnir, reynði að komast á palla Alþingis en var handtekinn.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1926",
+      "texti": "Mikill eldsvoði varð á Stokkseyri þar sem sjö hús brunnu til grunna, þó blessunarlega án manntjóns.",
+      "landshluti": "Suðurland"
     },
     {
-      "ar": "2009",
-      "texti": "Framtakssjóður Íslands var stofnaður til fjárfestinga í íslensku atvinnulífi.",
-      "landshluti": "Landið allt"
+      "ar": "1956",
+      "texti": "Stærsta skip sem Íslendingar höfðu þá eignast, Hamrafell, kom til landsins en það var svo stórt að það gat aðeins lagst að bryggju í Hafnarfirði.",
+      "landshluti": "Reykjanes"
+    },
+    {
+      "ar": "1982",
+      "texti": "Hinn sívinsæli kvikmyndagestur E.T. var frumsýndur í Evrópu í Laugarásbíói í Reykjavík.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Mary, Queen of Scots",
-      "starfsgrein": "Skotadrottning",
-      "ar": "1542"
-    },
-    {
-      "nafn": "Jim Morrison",
-      "starfsgrein": "Söngvari og ljóðskáld",
-      "ar": "1943"
-    },
-    {
-      "nafn": "Kim Basinger",
-      "starfsgrein": "Leikkona",
+      "nafn": "John Malkovich",
+      "starfsgrein": "Bandarískur leikari",
       "ar": "1953"
     },
     {
-      "nafn": "Nicki Minaj",
-      "starfsgrein": "Rappari og leikkona",
-      "ar": "1982"
+      "nafn": "Judi Dench",
+      "starfsgrein": "Ensk leikkona",
+      "ar": "1934"
+    },
+    {
+      "nafn": "Kirk Douglas",
+      "starfsgrein": "Bandarískur leikari",
+      "ar": "1916"
+    },
+    {
+      "nafn": "John Milton",
+      "starfsgrein": "Enskt skáld",
+      "ar": "1608"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Baldur Guðlaugsson",
-      "starfsgrein": "Hæstaréttarlögmaður",
-      "ar": "1946"
+      "nafn": "Björgvin Franz Gíslason",
+      "starfsgrein": "Leikari",
+      "ar": "1977"
     },
     {
-      "nafn": "Björn Hlynur Haraldsson",
-      "starfsgrein": "Leikari",
-      "ar": "1974"
+      "nafn": "Hermann Gunnarsson",
+      "starfsgrein": "Knattspyrnumaður og skemmtikraftur",
+      "ar": "1946"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða heimsálfu bætti hljómsveitin Metallica við árangurslista sinn með tónleikum þennan dag árið 2013?",
+      "spurning": "Hvaða sjúkdómi var formlega lýst sem útrýmdum á þessum degi árið 1979?",
       "svor": [
-        "Afríka",
-        "Suðurskautslandið",
-        "Ástralía",
-        "Asía"
-      ],
-      "rett": 1,
-      "skyring": "Metallica varð fyrsta hljómsveitin til að spila á öllum sjö heimsálfunum eftir tónleika á Suðurskautslandinu."
-    },
-    {
-      "spurning": "Hvaða stóratburður í heimssögunni átti sér stað með undirritun Belovezha-samkomulagsins 8. desember 1991?",
-      "svor": [
-        "Sovétríkin voru leyst upp",
-        "Evrópusambandið var stofnað",
-        "Berlínarmúrinn féll",
-        "Kalde stríðinu lauk formlega"
+        "Bólusótt",
+        "Mænusótt",
+        "Kólera",
+        "Spita"
       ],
       "rett": 0,
-      "skyring": "Leiðtogar Rússlands, Hvíta-Rússlands og Úkraínu undirrituðu samkomulagið um að leysa Sovétríkin upp."
+      "skyring": "Alþjóðaheilbrigðismálastofnunin staðfesti útrýmingu bólusóttar þennan dag."
     },
     {
-      "spurning": "Hvaða þekkta leikskáld og tónlistarmaður fæddist 8. desember 1943 og var framhadssöngvari The Doors?",
+      "spurning": "Hvaða tímamóta tæki var frumsýnt á hinu svokallaða „móðir allra kynninga“ árið 1968?",
       "svor": [
-        "Mick Jagger",
-        "John Lennon",
-        "Jim Morrison",
-        "David Bowie"
+        "Snjallsíminn",
+        "Tölvumúsin",
+        "Stafræna myndavélin",
+        "Fartölvan"
+      ],
+      "rett": 1,
+      "skyring": "Douglas Engelbart kynnti tölvumúsina til sögunnar."
+    },
+    {
+      "spurning": "Hvaða íslenski sjóður eða skip kom til landsins á þessum degi árið 1956 og gat vegna stærðar sinnar aðeins lagst að bryggju í Hafnarfirði?",
+      "svor": [
+        "Gullfoss",
+        "Herðubreið",
+        "Hamrafell",
+        "Esja"
       ],
       "rett": 2,
-      "skyring": "Hin goðsagnakenndi Jim Morrison fæddist á þessum degi árið 1943."
+      "skyring": "Hamrafell var stærsta skip Íslendinga á sínum tíma og þurfti hafnaraðstöðu í Hafnarfirði."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Killing Me Softly with His Song – Fugees (1996)",
-  "bio": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005)",
+  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
+  "bio": "E.T. the Extra-Terrestrial (1982)",
   "ord_dagsins": {
-    "ord": "Vísdómur",
-    "skyring": "Djúpstæður skilningur á lífinu og hlutunum, byggður á reynslu og þekkingu."
+    "ord": "Flensusótt",
+    "skyring": "Gamalt heiti yfir slæma flensu eða farsótt."
   },
-  "vissir_thu": "Að sólarsegilsskip Japana, IKAROS, flaug framhjá Venus á þessum degi árið 2010 og sannaði ágæti sólarsegiltækni!",
-  "stjornuspa": "Bogmaðurinn finnur fyrir svakalegri útþrá í dag, svo vertu tilbúinn í að kanna nýjar lendur – eða að minnsta kosti nýjan kaffibolla. Heppnin er með þér í öllum ævintýrum!",
+  "vissir_thu": "Bólusótt er eini smitsjúkdómur mannkynsins sem hefur verið fullkomlega útrýmdur með bólusetningum og alþjóðlegu átaki.",
+  "stjornuspa": "Þú munt finna fyrir óvenjulegum hvötum til að skipuleggja næsta ævintýri, Bogmaður minn, en passaðu þig þó að týna ekki lyklunum í ferðatöskunni.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Bombed_out_vehicles_Aleppo.jpg/500px-Bombed_out_vehicles_Aleppo.jpg",
-    "ar": "2024",
-    "texti": "Sýrlenska borgarastyrjöldin lauk þegar Ba'ath-flokkur Bashar al-Assad gafst upp fyrir stjórnarandstæðingum.",
-    "heimild": "https://en.wikipedia.org/wiki/Syrian_civil_war",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/500px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg",
+    "ar": "1979",
+    "texti": "Alþjóðaheilbrigðismálastofnunin staðfesti að bólusótt hefði verið fullkomlega útrýmt úr heiminum, sem er enn í dag ein stærsta sigurganga mannkynsins í baráttu við sjúkdóma.",
+    "heimild": "https://en.wikipedia.org/wiki/World_Health_Organization",
     "breidd": 330,
-    "haed": 179
+    "haed": 220
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-08",
-  "verdlag": "Árið 2006 kostaði eintak af Morgunblaðinu um 220 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 2.5-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-09",
+  "verdlag": "Árið 1994 kostaði eintak af Morgunblaðinu um 125 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.8-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

@@ -6,143 +6,138 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:04",
   "sunset": "15:34",
-  "kvedja": "Komdu sæll, kæri lesandi, á þessum fjöruga 9. desember! Í dag sveiflast sagan frá kvenréttindablaði og tölvumús yfir í risavaxið olíuskip og geimveru í Laugarásbíói — enda kann fortíðin vel að blanda saman alvöru og ævintýrum.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í tímavélina þar sem við fögnum stóratburðum eins og útrýmingu bólusóttar og tölvumúsinni, en munum samt að það er algjör óþarfi að mæta með grafískt notendaviðmót í jólaboðið. Njótið dagsins í botn, elskulegir Bogmenn!",
+  "nafnadagur": "Leifur",
   "atburdir": [
     {
-      "ar": "1775",
-      "texti": "Eftir ósigur í orrustunni við Great Bridge neyddust bresk yfirvöld til að yfirgefa Virginíunýlenduna. Sjálfstæðisbaráttan var farin að bíta hraustlega frá sér."
-    },
-    {
-      "ar": "1897",
-      "texti": "Franska leikkonan, blaðakonan og kvenréttindakonan Marguerite Durand stofnaði dagblaðið La Fronde. Blaðið var skrifað, ritstýrt og rekið af konum — bylting með prentsvertu á fingrum."
-    },
-    {
-      "ar": "1948",
-      "texti": "Allsherjarþing Sameinuðu þjóðanna samþykkti þjóðarmorðssáttmálann, sem skilgreindi þjóðarmorð í alþjóðalögum og skuldbatt aðildarríki til að vinna gegn því."
+      "ar": "1979",
+      "texti": "Alþjóðaheilbrigðismálastofnunin staðfesti að bólusótt hefði verið fullkomlega útrýmt úr heiminum, sem er enn í dag ein stærsta sigurganga mannkynsins í baráttu við sjúkdóma."
     },
     {
       "ar": "1968",
-      "texti": "Douglas Engelbart flutti sýningu sem síðar var kölluð „móðir allra sýninga“ og kynnti meðal annars tölvumúsina, stiklutexta og myndrænt notendaviðmót. Skrifstofuborð framtíðarinnar fékk þar með sinn frægasta nagdýrabúa."
+      "texti": "Douglas Engelbart hélt hina sögulegu kynningu sem kölluð hefur „móðir allra kynninga“, þar sem tölvumúsin, textatengsl og grafískt notendaviðmót sáu dagsins ljós í fyrsta sinn."
     },
     {
-      "ar": "1979",
-      "texti": "Vísindanefnd Alþjóðaheilbrigðismálastofnunarinnar staðfesti að bólusótt hefði verið útrýmt um allan heim. Hún er enn eini smitsjúkdómur manna sem hefur verið upprættur að fullu."
+      "ar": "1948",
+      "texti": "Allsherjarþing Sameinuðu þjóðanna samþykkti þjóðmorðssáttmálann sem skilgreinir þjóðmorð í lagalegu tilliti og bannaði það alfarið."
+    },
+    {
+      "ar": "1917",
+      "texti": "Osmanstjórnarstjórinn í Jerúsalem gaf borgina upp í hendur breskra hersveita í fyrri heimsstyrjöldinni."
+    },
+    {
+      "ar": "1822",
+      "texti": "Vísindamaðurinn Augustin-Jean Fresnel kynnti ný hugtök og gerði tilraunir sem sönnuðu kenningar hans um ljósbrot fyrir frönsku vísindaakademíunni."
     }
   ],
   "atburdir_island": [
     {
       "ar": "1749",
-      "texti": "Skúli Magnússon varð fyrstur Íslendinga til að vera skipaður landfógeti, áhrifamikið embætti í íslenskri stjórnsýslu.",
+      "texti": "Skúli Magnússon var skipaður landfógeti á Íslandi fyrstur manna.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "1892",
-      "texti": "Sauðárkrókskirkja var vígð og fékk vaxandi byggð við Skagafjörð þar með sitt kirkjulega kennileiti.",
-      "landshluti": "Norðurland"
-    },
-    {
       "ar": "1926",
-      "texti": "Mikill eldsvoði varð á Stokkseyri og sjö hús brunnu. Sem betur fer varð ekkert manntjón.",
+      "texti": "Mikill eldsvoði varð á Stokkseyri þar sem sjö hús brunnu til grunna, þó blessunarlega án manntjóns.",
       "landshluti": "Suðurland"
     },
     {
+      "ar": "1956",
+      "texti": "Stærsta skip sem Íslendingar höfðu þá eignast, Hamrafell, kom til landsins en það var svo stórt að það gat aðeins lagst að bryggju í Hafnarfirði.",
+      "landshluti": "Reykjanes"
+    },
+    {
       "ar": "1982",
-      "texti": "Kvikmyndin E.T. var frumsýnd í Evrópu í Laugarásbíói í Reykjavík. Litla geimveran þurfti sem sagt að hringja heim úr Laugardalnum.",
+      "texti": "Hinn sívinsæli kvikmyndagestur E.T. var frumsýndur í Evrópu í Laugarásbíói í Reykjavík.",
       "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Beau Bridges",
-      "starfsgrein": "leikari, leikstjóri og framleiðandi",
-      "ar": "1941"
+      "nafn": "John Malkovich",
+      "starfsgrein": "Bandarískur leikari",
+      "ar": "1953"
     },
     {
-      "nafn": "Billy Bremner",
-      "starfsgrein": "knattspyrnumaður og knattspyrnustjóri",
-      "ar": "1942"
+      "nafn": "Judi Dench",
+      "starfsgrein": "Ensk leikkona",
+      "ar": "1934"
     },
     {
-      "nafn": "Bixente Lizarazu",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "1969"
+      "nafn": "Kirk Douglas",
+      "starfsgrein": "Bandarískur leikari",
+      "ar": "1916"
     },
     {
-      "nafn": "Caroline Lucas",
-      "starfsgrein": "aðgerðasinni og stjórnmálakona",
-      "ar": "1960"
-    },
-    {
-      "nafn": "AleXa",
-      "starfsgrein": "söngkona",
-      "ar": "1996"
+      "nafn": "John Milton",
+      "starfsgrein": "Enskt skáld",
+      "ar": "1608"
     }
   ],
   "afmaeli_island": [
     {
       "nafn": "Björgvin Franz Gíslason",
-      "starfsgrein": "leikari",
+      "starfsgrein": "Leikari",
       "ar": "1977"
     },
     {
       "nafn": "Hermann Gunnarsson",
-      "starfsgrein": "knattspyrnumaður og skemmtikraftur",
+      "starfsgrein": "Knattspyrnumaður og skemmtikraftur",
       "ar": "1946"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða fyrirbæri kynnti Douglas Engelbart opinberlega árið 1968?",
+      "spurning": "Hvaða sjúkdómi var formlega lýst sem útrýmdum á þessum degi árið 1979?",
       "svor": [
-        "Tölvumúsina",
-        "Farsímann",
-        "Geisladiskinn",
-        "Vasareikninn"
+        "Bólusótt",
+        "Mænusótt",
+        "Kólera",
+        "Spita"
       ],
       "rett": 0,
-      "skyring": "Tölvumúsin skaust fram á sjónarsviðið í sýningu sem síðar fékk stórbrotið viðurnefni."
+      "skyring": "Alþjóðaheilbrigðismálastofnunin staðfesti útrýmingu bólusóttar þennan dag."
     },
     {
-      "spurning": "Hvar fór Evrópufrumsýning E.T. fram árið 1982?",
+      "spurning": "Hvaða tímamóta tæki var frumsýnt á hinu svokallaða „móðir allra kynninga“ árið 1968?",
       "svor": [
-        "Háskólabíói",
-        "Laugarásbíói",
-        "Bæjarbíói",
-        "Nýja bíói"
+        "Snjallsíminn",
+        "Tölvumúsin",
+        "Stafræna myndavélin",
+        "Fartölvan"
       ],
       "rett": 1,
-      "skyring": "Laugarásbíó tók á móti E.T. og Evrópu allri — engin smáræðis gestakoma."
+      "skyring": "Douglas Engelbart kynnti tölvumúsina til sögunnar."
     },
     {
-      "spurning": "Hver varð fyrstur Íslendinga skipaður landfógeti?",
+      "spurning": "Hvaða íslenski sjóður eða skip kom til landsins á þessum degi árið 1956 og gat vegna stærðar sinnar aðeins lagst að bryggju í Hafnarfirði?",
       "svor": [
-        "Jón Sigurðsson",
-        "Skúli Magnússon",
-        "Hannes Hafstein",
-        "Magnús Stephensen"
+        "Gullfoss",
+        "Herðubreið",
+        "Hamrafell",
+        "Esja"
       ],
-      "rett": 1,
-      "skyring": "Skúli Magnússon hlaut embættið árið 1749 og varð þar með sögulegur brautryðjandi."
+      "rett": 2,
+      "skyring": "Hamrafell var stærsta skip Íslendinga á sínum tíma og þurfti hafnaraðstöðu í Hafnarfirði."
     }
   ],
-  "tonlistUSA": "We Didn't Start the Fire – Billy Joel (1989)",
-  "tonlistUK": "Mary's Boy Child – Oh My Lord – Boney M. (1978)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
   "bio": "E.T. the Extra-Terrestrial (1982)",
   "ord_dagsins": {
-    "ord": "gluggagægir",
-    "skyring": "Gluggagægir er sá sem gægist inn um glugga, yfirleitt án þess að hafa verið boðið til stofu."
+    "ord": "Flensusótt",
+    "skyring": "Gamalt heiti yfir slæma flensu eða farsótt."
   },
-  "vissir_thu": "Bólusótt er eini smitsjúkdómur manna sem hefur verið útrýmt að fullu á heimsvísu.",
-  "stjornuspa": "Bogmaður, í dag skaltu miða hátt en muna að jafnvel tölvumúsin byrjaði með snúru. Óvænt hugmynd gæti reynst snjöll, svo lengi sem þú reynir ekki að selja hana sem „móður allra sýninga“ fyrir hádegi.",
+  "vissir_thu": "Bólusótt er eini smitsjúkdómur mannkynsins sem hefur verið fullkomlega útrýmdur með bólusetningum og alþjóðlegu átaki.",
+  "stjornuspa": "Þú munt finna fyrir óvenjulegum hvötum til að skipuleggja næsta ævintýri, Bogmaður minn, en passaðu þig þó að týna ekki lyklunum í ferðatöskunni.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/500px-Surrender_of_Lord_Cornwallis.jpg",
-    "ar": "1775",
-    "texti": "Eftir ósigur í orrustunni við Great Bridge neyddust bresk yfirvöld til að yfirgefa Virginíunýlenduna. Sjálfstæðisbaráttan var farin að bíta hraustlega frá sér.",
-    "heimild": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/500px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg",
+    "ar": "1979",
+    "texti": "Alþjóðaheilbrigðismálastofnunin staðfesti að bólusótt hefði verið fullkomlega útrýmt úr heiminum, sem er enn í dag ein stærsta sigurganga mannkynsins í baráttu við sjúkdóma.",
+    "heimild": "https://en.wikipedia.org/wiki/World_Health_Organization",
     "breidd": 330,
-    "haed": 218
+    "haed": 220
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-09"
 }
