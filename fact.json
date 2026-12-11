@@ -1,147 +1,157 @@
 {
-  "date": "2026-12-09",
-  "dagur": 9,
+  "date": "2026-12-11",
+  "dagur": 11,
   "manudur": "desember",
-  "vikudagur": "Miðvikudagur",
-  "dagurArsins": 343,
-  "sunrise": "11:05",
-  "sunset": "15:34",
-  "mmdd": "12-09",
+  "vikudagur": "Föstudagur",
+  "dagurArsins": 345,
+  "sunrise": "11:08",
+  "sunset": "15:32",
+  "mmdd": "12-11",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í tímavélina þar sem við fögnum stóratburðum eins og útrýmingu bólusóttar og tölvumúsinni, en munum samt að það er algjör óþarfi að mæta með grafískt notendaviðmót í jólaboðið. Njótið dagsins í botn, elskulegir Bogmenn!",
-  "nafnadagur": "Leifur",
+  "kvedja": "Góðan daginn, kæru sagnfræðingar góðir! Hér er Sagnfræðingurinn mættur með kaffibollann á lofti, rétt í því að skima yfir tímahjólið þann 11. desember þar sem allt frá tunglendingum til peningapramma skiptast á að skemmta okkur. Munið að njóta dagsins, því sagan kennir okkur að allt getur gerst – og gerist gjarnan!",
+  "nafnadagur": "Falgeir",
   "atburdir": [
     {
-      "ar": "1979",
-      "texti": "Alþjóðaheilbrigðismálastofnunin staðfesti að bólusótt hefði verið fullkomlega útrýmt úr heiminum, sem er enn í dag ein stærsta sigurganga mannkynsins í baráttu við sjúkdóma."
+      "ar": "1972",
+      "texti": "Apollo 17, sem var síðasta geimferð Apollo-áætlunarinnar, lenti á tunglinu."
     },
     {
-      "ar": "1968",
-      "texti": "Douglas Engelbart hélt hina sögulegu kynningu sem kölluð hefur „móðir allra kynninga“, þar sem tölvumúsin, textatengsl og grafískt notendaviðmót sáu dagsins ljós í fyrsta sinn."
+      "ar": "2008",
+      "texti": "Bandaríski verðbréfamiðlarinn Bernie Madoff var handtekinn og ákærður fyrir fjársvik í stærsta Prammablöffi sögunnar."
     },
     {
-      "ar": "1948",
-      "texti": "Allsherjarþing Sameinuðu þjóðanna samþykkti þjóðmorðssáttmálann sem skilgreinir þjóðmorð í lagalegu tilliti og bannaði það alfarið."
+      "ar": "1899",
+      "texti": "Í seinni Búastríðinu biðu Bretar lægri hlut fyrir Búum í bardaganum við Magersfontein."
     },
     {
-      "ar": "1917",
-      "texti": "Osmanstjórnarstjórinn í Jerúsalem gaf borgina upp í hendur breskra hersveita í fyrri heimsstyrjöldinni."
+      "ar": "1886",
+      "texti": "Knattspyrnufélagið Arsenal, sem þá gekk undir nafninu Dial Square, lék sinn fyrsta leik á Isle of Dogs í London."
     },
     {
-      "ar": "1822",
-      "texti": "Vísindamaðurinn Augustin-Jean Fresnel kynnti ný hugtök og gerði tilraunir sem sönnuðu kenningar hans um ljósbrot fyrir frönsku vísindaakademíunni."
+      "ar": "1789",
+      "texti": "Norður-Karólínuháskóli í Chapel Hill, einn elsti opinberi háskóli Bandaríkjanna, var stofnaður með konungsbréfi."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1749",
-      "texti": "Skúli Magnússon var skipaður landfógeti á Íslandi fyrstur manna.",
-      "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1926",
-      "texti": "Mikill eldsvoði varð á Stokkseyri þar sem sjö hús brunnu til grunna, þó blessunarlega án manntjóns.",
-      "landshluti": "Suðurland"
-    },
-    {
-      "ar": "1956",
-      "texti": "Stærsta skip sem Íslendingar höfðu þá eignast, Hamrafell, kom til landsins en það var svo stórt að það gat aðeins lagst að bryggju í Hafnarfirði.",
-      "landshluti": "Reykjanes"
-    },
-    {
-      "ar": "1982",
-      "texti": "Hinn sívinsæli kvikmyndagestur E.T. var frumsýndur í Evrópu í Laugarásbíói í Reykjavík.",
+      "ar": "1930",
+      "texti": "Til átaka kom í Reykjavík vegna verkfalls í Garnastöð Sambandsins sem voru kölluð Garnaslagurinn.",
       "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1948",
+      "texti": "Rithöfundurinn Gunnar Gunnarsson og kona hans Franzisca gáfu íslenska ríkinu Skriðuklaustur á Fljótsdalshéraði.",
+      "landshluti": "Austurland"
+    },
+    {
+      "ar": "1975",
+      "texti": "Breski dráttarbáturinn Lloydsman sigldi tvisvar á varðskipið Þór í mynni Seyðisfjarðar.",
+      "landshluti": "Austurland"
+    },
+    {
+      "ar": "2007",
+      "texti": "Mænuskaðastofnun Íslands var formlega stofnuð til að vinna að rannsóknum og stuðningi.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "John Malkovich",
-      "starfsgrein": "Bandarískur leikari",
-      "ar": "1953"
+      "nafn": "Hailee Steinfeld",
+      "starfsgrein": "Leikkona og söngkona",
+      "ar": "1996"
     },
     {
-      "nafn": "Judi Dench",
-      "starfsgrein": "Ensk leikkona",
-      "ar": "1934"
+      "nafn": "Rey Mysterio",
+      "starfsgrein": "Glímumaður",
+      "ar": "1974"
     },
     {
-      "nafn": "Kirk Douglas",
-      "starfsgrein": "Bandarískur leikari",
-      "ar": "1916"
+      "nafn": "Brenda Lee",
+      "starfsgrein": "Söngkona",
+      "ar": "1944"
     },
     {
-      "nafn": "John Milton",
-      "starfsgrein": "Enskt skáld",
-      "ar": "1608"
+      "nafn": "Nikki Sixx",
+      "starfsgrein": "Bassaleikari",
+      "ar": "1958"
+    },
+    {
+      "nafn": "Aleksandr Solzhenitsyn",
+      "starfsgrein": "Rithöfundur",
+      "ar": "1918"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Björgvin Franz Gíslason",
-      "starfsgrein": "Leikari",
-      "ar": "1977"
+      "nafn": "Skúli Magnússon",
+      "starfsgrein": "Landfógeti",
+      "ar": "1711"
     },
     {
-      "nafn": "Hermann Gunnarsson",
-      "starfsgrein": "Knattspyrnumaður og skemmtikraftur",
-      "ar": "1946"
+      "nafn": "Fríða Á. Sigurðardóttir",
+      "starfsgrein": "Rithöfundur",
+      "ar": "1940"
+    },
+    {
+      "nafn": "Guðlaugur Kristinn Óttarsson",
+      "starfsgrein": "Tónlistarmaður og stærðfræðingur",
+      "ar": "1954"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða sjúkdómi var formlega lýst sem útrýmdum á þessum degi árið 1979?",
+      "spurning": "Hvaða ár lenti síðasta Apollo-geimferðin, Apollo 17, á tunglinu?",
       "svor": [
-        "Bólusótt",
-        "Mænusótt",
-        "Kólera",
-        "Spita"
-      ],
-      "rett": 0,
-      "skyring": "Alþjóðaheilbrigðismálastofnunin staðfesti útrýmingu bólusóttar þennan dag."
-    },
-    {
-      "spurning": "Hvaða tímamóta tæki var frumsýnt á hinu svokallaða „móðir allra kynninga“ árið 1968?",
-      "svor": [
-        "Snjallsíminn",
-        "Tölvumúsin",
-        "Stafræna myndavélin",
-        "Fartölvan"
+        "1969",
+        "1972",
+        "1975",
+        "1980"
       ],
       "rett": 1,
-      "skyring": "Douglas Engelbart kynnti tölvumúsina til sögunnar."
+      "skyring": "Apollo 17 lenti á tunglinu þann 11. desember 1972."
     },
     {
-      "spurning": "Hvaða íslenski sjóður eða skip kom til landsins á þessum degi árið 1956 og gat vegna stærðar sinnar aðeins lagst að bryggju í Hafnarfirði?",
+      "spurning": "Hvaða ár gaf rithöfundurinn Gunnar Gunnarsson íslenska ríkinu Skriðuklaustur?",
       "svor": [
-        "Gullfoss",
-        "Herðubreið",
-        "Hamrafell",
-        "Esja"
+        "1930",
+        "1948",
+        "1955",
+        "1962"
+      ],
+      "rett": 1,
+      "skyring": "Gunnar og kona hans gáfu ríkinu Skriðuklaustur árið 1948."
+    },
+    {
+      "spurning": "Við hvaða fræga fótboltafélagi í London er kenndur upphaflegur leikur félagsins sem hét Dial Square árið 1886?",
+      "svor": [
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Arsenal",
+        "West Ham United"
       ],
       "rett": 2,
-      "skyring": "Hamrafell var stærsta skip Íslendinga á sínum tíma og þurfti hafnaraðstöðu í Hafnarfirði."
+      "skyring": "Arsenal bar nafnið Dial Square í sínum fyrsta leik á Isle of Dogs."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "E.T. the Extra-Terrestrial (1982)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "Flensusótt",
-    "skyring": "Gamalt heiti yfir slæma flensu eða farsótt."
+    "ord": "Vindbelgur",
+    "skyring": "Maður sem er mikill í sér, hégómlegur eða montinn en lítils megandi í raun."
   },
-  "vissir_thu": "Bólusótt er eini smitsjúkdómur mannkynsins sem hefur verið fullkomlega útrýmdur með bólusetningum og alþjóðlegu átaki.",
-  "stjornuspa": "Þú munt finna fyrir óvenjulegum hvötum til að skipuleggja næsta ævintýri, Bogmaður minn, en passaðu þig þó að týna ekki lyklunum í ferðatöskunni.",
+  "vissir_thu": "Að knattspyrnufélagið Arsenal var stofnað af verkamönnum í vopnaverksmiðju í Woolwich í London og hét upphaflega Dial Square áður en nafnið var breytt.",
+  "stjornuspa": "Bogmaðurinn þarf að passa sig á að skjóta ekki yfir markið í dag, hvorki í jólagjafakaupum né heimspeki. Mundu að minni orð eru stundum betri en stórir ritningar!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg/500px-World_Health_Organization_%40_Pregny-Chamb%C3%A9sy_%2850636746028%29.jpg",
-    "ar": "1979",
-    "texti": "Alþjóðaheilbrigðismálastofnunin staðfesti að bólusótt hefði verið fullkomlega útrýmt úr heiminum, sem er enn í dag ein stærsta sigurganga mannkynsins í baráttu við sjúkdóma.",
-    "heimild": "https://en.wikipedia.org/wiki/World_Health_Organization",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg/500px-Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg",
+    "ar": "1972",
+    "texti": "Apollo 17, sem var síðasta geimferð Apollo-áætlunarinnar, lenti á tunglinu.",
+    "heimild": "https://en.wikipedia.org/wiki/Apollo_17",
     "breidd": 330,
-    "haed": 220
+    "haed": 314
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-09",
-  "verdlag": "Árið 1994 kostaði eintak af Morgunblaðinu um 125 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.8-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-11",
+  "verdlag": "Árið 1988 kostaði eintak af Morgunblaðinu um 70 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 6.2-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

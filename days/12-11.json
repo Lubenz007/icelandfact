@@ -6,148 +6,148 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:08",
   "sunset": "15:32",
-  "kvedja": "Komdu sæll, kæri lesandi! Á þessum desemberdegi förum við frá hirðintrigum í Samarra yfir á tunglið, með viðkomu á knattspyrnuvelli og í íslensku kvikmyndahúsi. Sagan kann sannarlega að raða saman furðulegri dagskrá — og hún þarf ekki einu sinni fjarstýringu.",
-  "nafnadagur": "",
+  "kvedja": "Góðan daginn, kæru sagnfræðingar góðir! Hér er Sagnfræðingurinn mættur með kaffibollann á lofti, rétt í því að skima yfir tímahjólið þann 11. desember þar sem allt frá tunglendingum til peningapramma skiptast á að skemmta okkur. Munið að njóta dagsins, því sagan kennir okkur að allt getur gerst – og gerist gjarnan!",
+  "nafnadagur": "Falgeir",
   "atburdir": [
     {
-      "ar": "861",
-      "texti": "Abbasídakalífinn al-Mutawakkil var myrtur af eigin lífvörðum. Morðið markaði upphaf ólgutímabilsins sem kennt er við stjórnleysi í Samarra — heldur verri vinnustaðastemning en gengur og gerist."
+      "ar": "1972",
+      "texti": "Apollo 17, sem var síðasta geimferð Apollo-áætlunarinnar, lenti á tunglinu."
     },
     {
-      "ar": "1640",
-      "texti": "Um 1.500 manns afhentu Langa þinginu svonefnda Root and Branch-bænaskrá og kröfðust þess að biskupakerfi ensku kirkjunnar yrði afnumið með öllu."
+      "ar": "2008",
+      "texti": "Bandaríski verðbréfamiðlarinn Bernie Madoff var handtekinn og ákærður fyrir fjársvik í stærsta Prammablöffi sögunnar."
     },
     {
-      "ar": "1789",
-      "texti": "Norður-Karólínuháskóli í Chapel Hill fékk stofnskrá sína. Hann telst meðal elstu opinberu háskóla Bandaríkjanna og varð sá eini þeirra sem veitti prófgráður á 18. öld."
+      "ar": "1899",
+      "texti": "Í seinni Búastríðinu biðu Bretar lægri hlut fyrir Búum í bardaganum við Magersfontein."
     },
     {
       "ar": "1886",
-      "texti": "Knattspyrnufélagið sem síðar varð Arsenal lék sinn fyrsta leik, þá undir nafninu Dial Square, á Isle of Dogs í Lundúnum. Fallbyssumerkið og heimsfrægðin komu síðar."
+      "texti": "Knattspyrnufélagið Arsenal, sem þá gekk undir nafninu Dial Square, lék sinn fyrsta leik á Isle of Dogs í London."
     },
     {
-      "ar": "1972",
-      "texti": "Apollo 17, síðasta tunglferð Apollo-áætlunarinnar, lenti á tunglinu. Þar með hófst lokakafli þeirrar sögu þegar menn óku um annan hnött eins og um sérlega rykugan sunnudagsrúnt væri að ræða."
+      "ar": "1789",
+      "texti": "Norður-Karólínuháskóli í Chapel Hill, einn elsti opinberi háskóli Bandaríkjanna, var stofnaður með konungsbréfi."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1917",
-      "texti": "Nýja bíó í Reykjavík frumsýndi kvikmyndina Voðastökk og vakti sérstaka athygli að textar hennar höfðu verið þýddir á íslensku.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
       "ar": "1930",
-      "texti": "Til átaka kom í Reykjavík vegna verkfalls í Garnastöð Sambandsins. Atburðirnir fengu hið safaríka heiti Garnaslagurinn, en samningar náðust síðar í mánuðinum.",
+      "texti": "Til átaka kom í Reykjavík vegna verkfalls í Garnastöð Sambandsins sem voru kölluð Garnaslagurinn.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1948",
-      "texti": "Rithöfundurinn Gunnar Gunnarsson og eiginkona hans, Franzisca Antonia Josephine Jörgensen, gáfu íslenska ríkinu Skriðuklaustur á Fljótsdalshéraði.",
+      "texti": "Rithöfundurinn Gunnar Gunnarsson og kona hans Franzisca gáfu íslenska ríkinu Skriðuklaustur á Fljótsdalshéraði.",
       "landshluti": "Austurland"
     },
     {
       "ar": "1975",
-      "texti": "Breski dráttarbáturinn Lloydsman sigldi tvisvar á varðskipið Þór við mynni Seyðisfjarðar. Íslendingar kærðu Breta til Öryggisráðs Sameinuðu þjóðanna vegna atviksins.",
+      "texti": "Breski dráttarbáturinn Lloydsman sigldi tvisvar á varðskipið Þór í mynni Seyðisfjarðar.",
       "landshluti": "Austurland"
+    },
+    {
+      "ar": "2007",
+      "texti": "Mænuskaðastofnun Íslands var formlega stofnuð til að vinna að rannsóknum og stuðningi.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Alexa Demie",
-      "starfsgrein": "leikkona og söngkona",
-      "ar": "1990"
+      "nafn": "Hailee Steinfeld",
+      "starfsgrein": "Leikkona og söngkona",
+      "ar": "1996"
+    },
+    {
+      "nafn": "Rey Mysterio",
+      "starfsgrein": "Glímumaður",
+      "ar": "1974"
+    },
+    {
+      "nafn": "Brenda Lee",
+      "starfsgrein": "Söngkona",
+      "ar": "1944"
+    },
+    {
+      "nafn": "Nikki Sixx",
+      "starfsgrein": "Bassaleikari",
+      "ar": "1958"
     },
     {
       "nafn": "Aleksandr Solzhenitsyn",
-      "starfsgrein": "rithöfundur, sagnfræðingur og nóbelsverðlaunahafi",
+      "starfsgrein": "Rithöfundur",
       "ar": "1918"
-    },
-    {
-      "nafn": "Carlo Ponti",
-      "starfsgrein": "kvikmyndaframleiðandi",
-      "ar": "1912"
-    },
-    {
-      "nafn": "Big Mama Thornton",
-      "starfsgrein": "söngkona og lagahöfundur",
-      "ar": "1926"
-    },
-    {
-      "nafn": "Annie Jump Cannon",
-      "starfsgrein": "stjörnufræðingur",
-      "ar": "1863"
     }
   ],
   "afmaeli_island": [
     {
       "nafn": "Skúli Magnússon",
-      "starfsgrein": "landfógeti",
+      "starfsgrein": "Landfógeti",
       "ar": "1711"
     },
     {
       "nafn": "Fríða Á. Sigurðardóttir",
-      "starfsgrein": "rithöfundur",
+      "starfsgrein": "Rithöfundur",
       "ar": "1940"
     },
     {
       "nafn": "Guðlaugur Kristinn Óttarsson",
-      "starfsgrein": "gítarleikari, stærðfræðingur og verkfræðingur",
+      "starfsgrein": "Tónlistarmaður og stærðfræðingur",
       "ar": "1954"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða geimferð lenti á tunglinu 11. desember 1972?",
+      "spurning": "Hvaða ár lenti síðasta Apollo-geimferðin, Apollo 17, á tunglinu?",
       "svor": [
-        "Apollo 17",
-        "Apollo 11",
-        "Gemini 7",
-        "Voyager 1"
-      ],
-      "rett": 0,
-      "skyring": "Apollo 17 var síðasta tunglferð Apollo-áætlunarinnar."
-    },
-    {
-      "spurning": "Undir hvaða nafni lék Arsenal sinn fyrsta leik?",
-      "svor": [
-        "Royal Cannon",
-        "Dial Square",
-        "North London Athletic",
-        "Woolwich Wanderers"
+        "1969",
+        "1972",
+        "1975",
+        "1980"
       ],
       "rett": 1,
-      "skyring": "Félagið hét Dial Square þegar boltinn fór fyrst að rúlla árið 1886."
+      "skyring": "Apollo 17 lenti á tunglinu þann 11. desember 1972."
     },
     {
-      "spurning": "Hvaða íslenska höfuðból gáfu Gunnar Gunnarsson og eiginkona hans ríkinu árið 1948?",
+      "spurning": "Hvaða ár gaf rithöfundurinn Gunnar Gunnarsson íslenska ríkinu Skriðuklaustur?",
       "svor": [
-        "Bessastaði",
-        "Hóla",
-        "Skriðuklaustur",
-        "Reykholt"
+        "1930",
+        "1948",
+        "1955",
+        "1962"
+      ],
+      "rett": 1,
+      "skyring": "Gunnar og kona hans gáfu ríkinu Skriðuklaustur árið 1948."
+    },
+    {
+      "spurning": "Við hvaða fræga fótboltafélagi í London er kenndur upphaflegur leikur félagsins sem hét Dial Square árið 1886?",
+      "svor": [
+        "Chelsea",
+        "Tottenham Hotspur",
+        "Arsenal",
+        "West Ham United"
       ],
       "rett": 2,
-      "skyring": "Skriðuklaustur á Fljótsdalshéraði varð gjöf þeirra til íslenska ríkisins."
+      "skyring": "Arsenal bar nafnið Dial Square í sínum fyrsta leik á Isle of Dogs."
     }
   ],
-  "tonlistUSA": "I Will Always Love You – Whitney Houston (1992)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "tunglfari",
-    "skyring": "Tunglfari er geimfar sem ferðast til tunglsins eða maður sem þangað fer."
+    "ord": "Vindbelgur",
+    "skyring": "Maður sem er mikill í sér, hégómlegur eða montinn en lítils megandi í raun."
   },
-  "vissir_thu": "Apollo 17 var síðasta mannaða ferð Apollo-áætlunarinnar til tunglsins.",
-  "stjornuspa": "Bogmaður, í dag blása stjörnurnar í lúður og hvetja þig til ævintýra, helst með vasakort og nesti eins og árið sé 1972. Varastu þó að lofa tunglinu áður en þú hefur lokið erindunum niðri í bæ.",
+  "vissir_thu": "Að knattspyrnufélagið Arsenal var stofnað af verkamönnum í vopnaverksmiðju í Woolwich í London og hét upphaflega Dial Square áður en nafnið var breytt.",
+  "stjornuspa": "Bogmaðurinn þarf að passa sig á að skjóta ekki yfir markið í dag, hvorki í jólagjafakaupum né heimspeki. Mundu að minni orð eru stundum betri en stórir ritningar!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Abbasid_banner.svg/500px-Abbasid_banner.svg.png",
-    "ar": "861",
-    "texti": "Abbasídakalífinn al-Mutawakkil var myrtur af eigin lífvörðum. Morðið markaði upphaf ólgutímabilsins sem kennt er við stjórnleysi í Samarra — heldur verri vinnustaðastemning en gengur og gerist.",
-    "heimild": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg/500px-Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg",
+    "ar": "1972",
+    "texti": "Apollo 17, sem var síðasta geimferð Apollo-áætlunarinnar, lenti á tunglinu.",
+    "heimild": "https://en.wikipedia.org/wiki/Apollo_17",
     "breidd": 330,
-    "haed": 198
+    "haed": 314
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-11"
 }
