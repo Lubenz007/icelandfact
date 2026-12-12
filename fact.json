@@ -1,157 +1,147 @@
 {
-  "date": "2026-12-11",
-  "dagur": 11,
+  "date": "2026-12-12",
+  "dagur": 12,
   "manudur": "desember",
-  "vikudagur": "Föstudagur",
-  "dagurArsins": 345,
-  "sunrise": "11:08",
-  "sunset": "15:32",
-  "mmdd": "12-11",
+  "vikudagur": "Laugardagur",
+  "dagurArsins": 346,
+  "sunrise": "11:10",
+  "sunset": "15:31",
+  "mmdd": "12-12",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan daginn, kæru sagnfræðingar góðir! Hér er Sagnfræðingurinn mættur með kaffibollann á lofti, rétt í því að skima yfir tímahjólið þann 11. desember þar sem allt frá tunglendingum til peningapramma skiptast á að skemmta okkur. Munið að njóta dagsins, því sagan kennir okkur að allt getur gerst – og gerist gjarnan!",
-  "nafnadagur": "Falgeir",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Þann 12. desember eigum við Bogmenn okkar fyllsta leyfi til að stækka heiminn í huganum, enda nóg um að vera í sögubókunum frá Norður-Kóreu til Héraðsdóms Reykjavíkur. Njótið dagsins af alúð og munið að sagan er aldrei þurrari en við leyfum henni að vera!",
+  "nafnadagur": "Gestur",
   "atburdir": [
     {
-      "ar": "1972",
-      "texti": "Apollo 17, sem var síðasta geimferð Apollo-áætlunarinnar, lenti á tunglinu."
+      "ar": "2012",
+      "texti": "Norður-Kórea náði sínum fyrsta árangursríka gervihnattaskoti á braut um jörðu þegar geimfarið Kwangmyŏngsŏng-3 Unit 2 komst á loft."
     },
     {
-      "ar": "2008",
-      "texti": "Bandaríski verðbréfamiðlarinn Bernie Madoff var handtekinn og ákærður fyrir fjársvik í stærsta Prammablöffi sögunnar."
+      "ar": "2000",
+      "texti": "Hæstiréttur Bandaríkjanna stöðvaði endurtalningu atkvæða í Flórída, sem varð til þess að George W. Bush fór með sigur af hólmi í sögulegum forsetakosningum."
     },
     {
-      "ar": "1899",
-      "texti": "Í seinni Búastríðinu biðu Bretar lægri hlut fyrir Búum í bardaganum við Magersfontein."
+      "ar": "1988",
+      "texti": "Þrjár lestar rákust saman nálægt Clapham Junction-lestarstöðinni í London með þeim afleiðingum að 35 manns létu lífið."
     },
     {
-      "ar": "1886",
-      "texti": "Knattspyrnufélagið Arsenal, sem þá gekk undir nafninu Dial Square, lék sinn fyrsta leik á Isle of Dogs í London."
+      "ar": "1941",
+      "texti": "Á leynilegum fundi nasistaflokksins í ríkiskanslaranum lýsti Adolf Hitler yfir yfirvofandi tortímingu gyðingaþjóðarinnar."
     },
     {
-      "ar": "1789",
-      "texti": "Norður-Karólínuháskóli í Chapel Hill, einn elsti opinberi háskóli Bandaríkjanna, var stofnaður með konungsbréfi."
+      "ar": "627",
+      "texti": "Býsanska herliðið undir stjórn Heraklíusar keisara vann mikinn sigur á Sasanídum í orrustunni við Nineveh."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1930",
-      "texti": "Til átaka kom í Reykjavík vegna verkfalls í Garnastöð Sambandsins sem voru kölluð Garnaslagurinn.",
+      "ar": "1904",
+      "texti": "Fyrsta almenningsrafveitan var sett upp á Íslandi í Hafnarfirði af Jóhannesi Reykdal.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1948",
-      "texti": "Rithöfundurinn Gunnar Gunnarsson og kona hans Franzisca gáfu íslenska ríkinu Skriðuklaustur á Fljótsdalshéraði.",
-      "landshluti": "Austurland"
+      "ar": "1947",
+      "texti": "Hinu stórkostlega björgunarafreki við Látrabjarg var hrundið af stað til að bjarga skipverjum af togaranum Dhoon.",
+      "landshluti": "Vestfirðir"
     },
     {
-      "ar": "1975",
-      "texti": "Breski dráttarbáturinn Lloydsman sigldi tvisvar á varðskipið Þór í mynni Seyðisfjarðar.",
-      "landshluti": "Austurland"
-    },
-    {
-      "ar": "2007",
-      "texti": "Mænuskaðastofnun Íslands var formlega stofnuð til að vinna að rannsóknum og stuðningi.",
-      "landshluti": "Landið allt"
+      "ar": "2013",
+      "texti": "Dómar féllu í Héraðsdómi Reykjavíkur í svonefndu Al Thani-máli þar sem nokkrir helstu bankamenn landsins voru dæmdir í fangelsi.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Hailee Steinfeld",
-      "starfsgrein": "Leikkona og söngkona",
-      "ar": "1996"
+      "nafn": "Frank Sinatra",
+      "starfsgrein": "bandarískur söngvari og leikari",
+      "ar": "1915"
     },
     {
-      "nafn": "Rey Mysterio",
-      "starfsgrein": "Glímumaður",
-      "ar": "1974"
+      "nafn": "Jennifer Connelly",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1970"
     },
     {
-      "nafn": "Brenda Lee",
-      "starfsgrein": "Söngkona",
-      "ar": "1944"
+      "nafn": "Bill Nighy",
+      "starfsgrein": "enskur leikari",
+      "ar": "1949"
     },
     {
-      "nafn": "Nikki Sixx",
-      "starfsgrein": "Bassaleikari",
-      "ar": "1958"
-    },
-    {
-      "nafn": "Aleksandr Solzhenitsyn",
-      "starfsgrein": "Rithöfundur",
-      "ar": "1918"
+      "nafn": "Edvard Munch",
+      "starfsgrein": "norskur listmálari",
+      "ar": "1863"
     }
   ],
   "afmaeli_island": [
     {
+      "nafn": "Dagur Kári",
+      "starfsgrein": "kvikmyndaleikstjóri",
+      "ar": "1973"
+    },
+    {
+      "nafn": "Eygló Harðardóttir",
+      "starfsgrein": "stjórnmálamaður",
+      "ar": "1972"
+    },
+    {
       "nafn": "Skúli Magnússon",
-      "starfsgrein": "Landfógeti",
+      "starfsgrein": "landfógeti",
       "ar": "1711"
-    },
-    {
-      "nafn": "Fríða Á. Sigurðardóttir",
-      "starfsgrein": "Rithöfundur",
-      "ar": "1940"
-    },
-    {
-      "nafn": "Guðlaugur Kristinn Óttarsson",
-      "starfsgrein": "Tónlistarmaður og stærðfræðingur",
-      "ar": "1954"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða ár lenti síðasta Apollo-geimferðin, Apollo 17, á tunglinu?",
+      "spurning": "Hvaða ár tókst Norður-Kóreu að koma sínum fyrsta gervihnetti á braut um jörðu?",
       "svor": [
-        "1969",
-        "1972",
-        "1975",
-        "1980"
-      ],
-      "rett": 1,
-      "skyring": "Apollo 17 lenti á tunglinu þann 11. desember 1972."
-    },
-    {
-      "spurning": "Hvaða ár gaf rithöfundurinn Gunnar Gunnarsson íslenska ríkinu Skriðuklaustur?",
-      "svor": [
-        "1930",
-        "1948",
-        "1955",
-        "1962"
-      ],
-      "rett": 1,
-      "skyring": "Gunnar og kona hans gáfu ríkinu Skriðuklaustur árið 1948."
-    },
-    {
-      "spurning": "Við hvaða fræga fótboltafélagi í London er kenndur upphaflegur leikur félagsins sem hét Dial Square árið 1886?",
-      "svor": [
-        "Chelsea",
-        "Tottenham Hotspur",
-        "Arsenal",
-        "West Ham United"
+        "1998",
+        "2005",
+        "2012",
+        "2018"
       ],
       "rett": 2,
-      "skyring": "Arsenal bar nafnið Dial Square í sínum fyrsta leik á Isle of Dogs."
+      "skyring": "Gervihnötturinn Kwangmyŏngsŏng-3 Unit 2 komst á loft árið 2012."
+    },
+    {
+      "spurning": "Hvaða landshluta prýddi fyrsta almenningsrafveita landsins sem Jóhannes Reykdal reisti í Hafnarfirði?",
+      "svor": [
+        "Höfuðborgarsvæðið",
+        "Norðurland",
+        "Austurland",
+        "Vestfirðir"
+      ],
+      "rett": 0,
+      "skyring": "Hafnarfjörður er á höfuðborgarsvæðinu og var vagga rafvæðingarinnar."
+    },
+    {
+      "spurning": "Hvaða heimsfrægi listmálari, þekktur fyrir málverkið „Kvíði“ eða „Ópið“, átti afmæli 12. desember?",
+      "svor": [
+        "Vincent van Gogh",
+        "Claude Monet",
+        "Edvard Munch",
+        "Pablo Picasso"
+      ],
+      "rett": 2,
+      "skyring": "Norski listmálarinn Edvard Munch fæddist þennan dag árið 1863."
     }
   ],
-  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUSA": "Locked Out of Heaven – Bruno Mars (2012)",
   "tonlistUK": "Careless Whisper – George Michael (1984)",
   "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "Vindbelgur",
-    "skyring": "Maður sem er mikill í sér, hégómlegur eða montinn en lítils megandi í raun."
+    "ord": "Vökull",
+    "skyring": "Svefnlaus, vakandi eða alveg á verði."
   },
-  "vissir_thu": "Að knattspyrnufélagið Arsenal var stofnað af verkamönnum í vopnaverksmiðju í Woolwich í London og hét upphaflega Dial Square áður en nafnið var breytt.",
-  "stjornuspa": "Bogmaðurinn þarf að passa sig á að skjóta ekki yfir markið í dag, hvorki í jólagjafakaupum né heimspeki. Mundu að minni orð eru stundum betri en stórir ritningar!",
+  "vissir_thu": "Að þann 12. desember 1901 tókst ítalska eðlisfræðingnum Guglielmo Marconi að senda fyrsta þráðlausa útvarpsskeytið yfir Atlantshafið.",
+  "stjornuspa": "Bogmaðurinn gæti fundið fyrir óvenjulegum ævintýraþrá í dag, svo vertu viðbúinn því að reka nefið niður í nýjar sögubækur eða leita að týndum gersemum. Mundu þó að passa upp á stefnuna, ekki villast í torfufarvegi fortíðarinnar!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg/500px-Eugene_Cernan_at_the_LM%2C_Apollo_17%2C_AS17-134-20378.jpg",
-    "ar": "1972",
-    "texti": "Apollo 17, sem var síðasta geimferð Apollo-áætlunarinnar, lenti á tunglinu.",
-    "heimild": "https://en.wikipedia.org/wiki/Apollo_17",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/500px-Seal_of_the_United_States_Supreme_Court.svg.png",
+    "ar": "2000",
+    "texti": "Hæstiréttur Bandaríkjanna stöðvaði endurtalningu atkvæða í Flórída, sem varð til þess að George W. Bush fór með sigur af hólmi í sögulegum forsetakosningum.",
+    "heimild": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
     "breidd": 330,
-    "haed": 314
+    "haed": 330
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-11",
-  "verdlag": "Árið 1988 kostaði eintak af Morgunblaðinu um 70 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 6.2-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-12",
+  "verdlag": "Árið 2000 kostaði eintak af Morgunblaðinu um 150 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.3-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

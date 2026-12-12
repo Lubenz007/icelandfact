@@ -6,77 +6,67 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:10",
   "sunset": "15:31",
-  "kvedja": "Komdu sæll, kæri lesandi! Þennan 12. desember mætast Býsanskeisari, fyrsta íslenska almenningsrafveitan og æsispennandi lokahringur í Formúlu 1 — sagan kann svo sannarlega að halda mörgum boltum á lofti. Kveiktu ljósin, spenntu beltin og njóttu dagsins með glotti.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Þann 12. desember eigum við Bogmenn okkar fyllsta leyfi til að stækka heiminn í huganum, enda nóg um að vera í sögubókunum frá Norður-Kóreu til Héraðsdóms Reykjavíkur. Njótið dagsins af alúð og munið að sagan er aldrei þurrari en við leyfum henni að vera!",
+  "nafnadagur": "Gestur",
   "atburdir": [
     {
-      "ar": "627",
-      "texti": "Her Býsants undir stjórn Heraklíusar keisara sigraði hersveitir Sasanída í orrustunni við Nineveh, nærri Mosul í núverandi Írak. Þetta var einn af úrslitaáföngum langvinnra átaka stórveldanna tveggja."
-    },
-    {
-      "ar": "1866",
-      "texti": "Versta námuslys í sögu Englands varð þegar eldfimar lofttegundir ollu röð sprenginga í Oaks-kolnámunni. Alls fórust 361 maður."
-    },
-    {
-      "ar": "1964",
-      "texti": "Jomo Kenyatta varð fyrsti forseti lýðveldisins Kenýa. Þar með tók hann við æðsta embætti hins unga ríkis."
+      "ar": "2012",
+      "texti": "Norður-Kórea náði sínum fyrsta árangursríka gervihnattaskoti á braut um jörðu þegar geimfarið Kwangmyŏngsŏng-3 Unit 2 komst á loft."
     },
     {
       "ar": "2000",
-      "texti": "Hæstiréttur Bandaríkjanna stöðvaði endurtalningu atkvæða í Flórída í málinu Bush gegn Gore. Úrskurðurinn tryggði George W. Bush í reynd sigur í forsetakosningunum."
+      "texti": "Hæstiréttur Bandaríkjanna stöðvaði endurtalningu atkvæða í Flórída, sem varð til þess að George W. Bush fór með sigur af hólmi í sögulegum forsetakosningum."
     },
     {
-      "ar": "2021",
-      "texti": "Max Verstappen tók fram úr Lewis Hamilton á síðasta hring lokakappaksturs Formúlu 1 í Abu Dhabi og varð heimsmeistari ökumanna. Það verður vart dramatískara nema sagnfræðingur fái sjálfur að skrifa handritið."
+      "ar": "1988",
+      "texti": "Þrjár lestar rákust saman nálægt Clapham Junction-lestarstöðinni í London með þeim afleiðingum að 35 manns létu lífið."
+    },
+    {
+      "ar": "1941",
+      "texti": "Á leynilegum fundi nasistaflokksins í ríkiskanslaranum lýsti Adolf Hitler yfir yfirvofandi tortímingu gyðingaþjóðarinnar."
+    },
+    {
+      "ar": "627",
+      "texti": "Býsanska herliðið undir stjórn Heraklíusar keisara vann mikinn sigur á Sasanídum í orrustunni við Nineveh."
     }
   ],
   "atburdir_island": [
     {
       "ar": "1904",
-      "texti": "Jóhannes Reykdal setti upp fyrstu almenningsrafveitu Íslands í Hafnarfirði. Þar kviknaði því meira en bara áhugi á nýrri tækni.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1911",
-      "texti": "Tveggja alda afmælis Skúla Magnússonar landfógeta var minnst með samsæti í Reykjavík.",
+      "texti": "Fyrsta almenningsrafveitan var sett upp á Íslandi í Hafnarfirði af Jóhannesi Reykdal.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1947",
-      "texti": "Björgunarafrekið við Látrabjarg hófst þegar björgunarmenn lögðu af stað til að bjarga tólf skipverjum af togaranum Dhoon.",
+      "texti": "Hinu stórkostlega björgunarafreki við Látrabjarg var hrundið af stað til að bjarga skipverjum af togaranum Dhoon.",
       "landshluti": "Vestfirðir"
     },
     {
-      "ar": "1948",
-      "texti": "Sex manns fórust þegar snjóflóð féll á bæinn Goðdal í Strandasýslu. Húsbóndanum var bjargað úr flóðinu fjórum dögum síðar.",
-      "landshluti": "Vestfirðir"
+      "ar": "2013",
+      "texti": "Dómar féllu í Héraðsdómi Reykjavíkur í svonefndu Al Thani-máli þar sem nokkrir helstu bankamenn landsins voru dæmdir í fangelsi.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Frank Sinatra",
+      "starfsgrein": "bandarískur söngvari og leikari",
+      "ar": "1915"
+    },
+    {
+      "nafn": "Jennifer Connelly",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1970"
+    },
+    {
       "nafn": "Bill Nighy",
-      "starfsgrein": "leikari",
+      "starfsgrein": "enskur leikari",
       "ar": "1949"
     },
     {
-      "nafn": "Bob Barker",
-      "starfsgrein": "sjónvarpsmaður og þáttastjórnandi",
-      "ar": "1923"
-    },
-    {
-      "nafn": "Michael Olise",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "2001"
-    },
-    {
-      "nafn": "Lucas Hedges",
-      "starfsgrein": "leikari",
-      "ar": "1996"
-    },
-    {
-      "nafn": "Alfred Werner",
-      "starfsgrein": "efnafræðingur og Nóbelsverðlaunahafi",
-      "ar": "1866"
+      "nafn": "Edvard Munch",
+      "starfsgrein": "norskur listmálari",
+      "ar": "1863"
     }
   ],
   "afmaeli_island": [
@@ -86,68 +76,68 @@
       "ar": "1973"
     },
     {
+      "nafn": "Eygló Harðardóttir",
+      "starfsgrein": "stjórnmálamaður",
+      "ar": "1972"
+    },
+    {
       "nafn": "Skúli Magnússon",
       "starfsgrein": "landfógeti",
       "ar": "1711"
-    },
-    {
-      "nafn": "Vésteinn Hafsteinsson",
-      "starfsgrein": "frjálsíþróttamaður og þjálfari",
-      "ar": "1960"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvar var fyrsta almenningsrafveita Íslands sett upp?",
+      "spurning": "Hvaða ár tókst Norður-Kóreu að koma sínum fyrsta gervihnetti á braut um jörðu?",
       "svor": [
-        "Hafnarfirði",
-        "Akureyri",
-        "Ísafirði",
-        "Selfossi"
-      ],
-      "rett": 0,
-      "skyring": "Jóhannes Reykdal lét ljós sitt skína í Hafnarfirði árið 1904."
-    },
-    {
-      "spurning": "Hvern tók Max Verstappen fram úr á síðasta hring í Abu Dhabi árið 2021?",
-      "svor": [
-        "Sebastian Vettel",
-        "Fernando Alonso",
-        "Lewis Hamilton",
-        "Kimi Räikkönen"
+        "1998",
+        "2005",
+        "2012",
+        "2018"
       ],
       "rett": 2,
-      "skyring": "Lewis Hamilton var maðurinn sem Verstappen fór fram úr í þessum sögufræga lokaspretti."
+      "skyring": "Gervihnötturinn Kwangmyŏngsŏng-3 Unit 2 komst á loft árið 2012."
     },
     {
-      "spurning": "Hvaða embætti tók Jomo Kenyatta við árið 1964?",
+      "spurning": "Hvaða landshluta prýddi fyrsta almenningsrafveita landsins sem Jóhannes Reykdal reisti í Hafnarfirði?",
       "svor": [
-        "Forseta Kenýa",
-        "Forsætisráðherra Indlands",
-        "Konungs Úganda",
-        "Framkvæmdastjóra Sameinuðu þjóðanna"
+        "Höfuðborgarsvæðið",
+        "Norðurland",
+        "Austurland",
+        "Vestfirðir"
       ],
       "rett": 0,
-      "skyring": "Kenyatta varð fyrsti forseti lýðveldisins Kenýa."
+      "skyring": "Hafnarfjörður er á höfuðborgarsvæðinu og var vagga rafvæðingarinnar."
+    },
+    {
+      "spurning": "Hvaða heimsfrægi listmálari, þekktur fyrir málverkið „Kvíði“ eða „Ópið“, átti afmæli 12. desember?",
+      "svor": [
+        "Vincent van Gogh",
+        "Claude Monet",
+        "Edvard Munch",
+        "Pablo Picasso"
+      ],
+      "rett": 2,
+      "skyring": "Norski listmálarinn Edvard Munch fæddist þennan dag árið 1863."
     }
   ],
-  "tonlistUSA": "Faith – George Michael (1987)",
-  "tonlistUK": "Don't You Want Me – The Human League (1981)",
-  "bio": "Ocean's Eleven (2001)",
+  "tonlistUSA": "Locked Out of Heaven – Bruno Mars (2012)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "hret",
-    "skyring": "Hret er skammvinn hrina kulda og illviðris, gjarnan með snjókomu."
+    "ord": "Vökull",
+    "skyring": "Svefnlaus, vakandi eða alveg á verði."
   },
-  "vissir_thu": "Alfred Werner, sem fæddist þennan dag árið 1866, hlaut Nóbelsverðlaunin í efnafræði.",
-  "stjornuspa": "Bogmaður, í dag skaltu stefna ótrauður á markið, en gættu þess að endurtalning verði ekki nauðsynleg eins og í Flórída árið 2000. Gamalt mixtape, glansandi jakki eða önnur retróhugmynd gæti reynst óvænt lukkuör.",
+  "vissir_thu": "Að þann 12. desember 1901 tókst ítalska eðlisfræðingnum Guglielmo Marconi að senda fyrsta þráðlausa útvarpsskeytið yfir Atlantshafið.",
+  "stjornuspa": "Bogmaðurinn gæti fundið fyrir óvenjulegum ævintýraþrá í dag, svo vertu viðbúinn því að reka nefið niður í nýjar sögubækur eða leita að týndum gersemum. Mundu þó að passa upp á stefnuna, ekki villast í torfufarvegi fortíðarinnar!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Piero_della_Francesca_021.jpg/500px-Piero_della_Francesca_021.jpg",
-    "ar": "627",
-    "texti": "Her Býsants undir stjórn Heraklíusar keisara sigraði hersveitir Sasanída í orrustunni við Nineveh, nærri Mosul í núverandi Írak. Þetta var einn af úrslitaáföngum langvinnra átaka stórveldanna tveggja.",
-    "heimild": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/500px-Seal_of_the_United_States_Supreme_Court.svg.png",
+    "ar": "2000",
+    "texti": "Hæstiréttur Bandaríkjanna stöðvaði endurtalningu atkvæða í Flórída, sem varð til þess að George W. Bush fór með sigur af hólmi í sögulegum forsetakosningum.",
+    "heimild": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
     "breidd": 330,
-    "haed": 153
+    "haed": 330
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-12"
 }
