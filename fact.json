@@ -1,147 +1,137 @@
 {
-  "date": "2026-12-12",
-  "dagur": 12,
+  "date": "2026-12-13",
+  "dagur": 13,
   "manudur": "desember",
-  "vikudagur": "Laugardagur",
-  "dagurArsins": 346,
-  "sunrise": "11:10",
-  "sunset": "15:31",
-  "mmdd": "12-12",
+  "vikudagur": "Sunnudagur",
+  "dagurArsins": 347,
+  "sunrise": "11:12",
+  "sunset": "15:30",
+  "mmdd": "12-13",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Þann 12. desember eigum við Bogmenn okkar fyllsta leyfi til að stækka heiminn í huganum, enda nóg um að vera í sögubókunum frá Norður-Kóreu til Héraðsdóms Reykjavíkur. Njótið dagsins af alúð og munið að sagan er aldrei þurrari en við leyfum henni að vera!",
-  "nafnadagur": "Gestur",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Þann 13. desember rennur skammdegið ljúflega yfir okkur, en sem betur fer er nóg af sögulegu fjöri til að hita okkur upp – allt frá leynilegum plötuútgáfum til stórfelldra uppgötvana. Njótið dagsins og munið að kveikja á kerti eða tveimur!",
+  "nafnadagur": "Lúðvík",
   "atburdir": [
     {
-      "ar": "2012",
-      "texti": "Norður-Kórea náði sínum fyrsta árangursríka gervihnattaskoti á braut um jörðu þegar geimfarið Kwangmyŏngsŏng-3 Unit 2 komst á loft."
+      "ar": "2013",
+      "texti": "Beyoncé kom öllum í opna skjöldu með því að gefa út fimmtu breiðskífu sína þannig alveg að óvörum án neinna kynninga eða auglýsinga."
     },
     {
-      "ar": "2000",
-      "texti": "Hæstiréttur Bandaríkjanna stöðvaði endurtalningu atkvæða í Flórída, sem varð til þess að George W. Bush fór með sigur af hólmi í sögulegum forsetakosningum."
+      "ar": "1928",
+      "texti": "Hin djass-innblásna hljómsveitarverk George Gershwin, 'An American in Paris', var frumflutt í Carnegie Hall í New York."
     },
     {
-      "ar": "1988",
-      "texti": "Þrjár lestar rákust saman nálægt Clapham Junction-lestarstöðinni í London með þeim afleiðingum að 35 manns létu lífið."
+      "ar": "1577",
+      "texti": "Sir Francis Drake lét í hafi frá Plymouth á Englandi og hóf fræga hnattferð sína."
     },
     {
-      "ar": "1941",
-      "texti": "Á leynilegum fundi nasistaflokksins í ríkiskanslaranum lýsti Adolf Hitler yfir yfirvofandi tortímingu gyðingaþjóðarinnar."
+      "ar": "1294",
+      "texti": "Páfinn Selestínus 5. sagði af sér embætti eftir aðeins fimm mánuði til að snúa aftur að einsetulífi."
     },
     {
-      "ar": "627",
-      "texti": "Býsanska herliðið undir stjórn Heraklíusar keisara vann mikinn sigur á Sasanídum í orrustunni við Nineveh."
+      "ar": "1862",
+      "texti": "Bandaríska borgarastyrjöldin: Hersveitir Sambandsins biðu mikið afhroð gegn víggirtum hersveitum Suðurfylkjanna í bardaganum við Fredericksburg."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1904",
-      "texti": "Fyrsta almenningsrafveitan var sett upp á Íslandi í Hafnarfirði af Jóhannesi Reykdal.",
+      "ar": "1992",
+      "texti": "Nýtt og glæsilegt orgel var vígt í Hallgrímskirkju í Reykjavík, en það er stærsta hljóðfæri á Íslandi, um 25 tonn að þyngd og með 5200 pípum.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1947",
-      "texti": "Hinu stórkostlega björgunarafreki við Látrabjarg var hrundið af stað til að bjarga skipverjum af togaranum Dhoon.",
-      "landshluti": "Vestfirðir"
-    },
-    {
-      "ar": "2013",
-      "texti": "Dómar féllu í Héraðsdómi Reykjavíkur í svonefndu Al Thani-máli þar sem nokkrir helstu bankamenn landsins voru dæmdir í fangelsi.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "2003",
+      "texti": "Saddam Hussein fannst falinn í byrgi nálægt Tikrit í Írak og var tekinn höndum af Bandaríkjaher.",
+      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Frank Sinatra",
-      "starfsgrein": "bandarískur söngvari og leikari",
-      "ar": "1915"
+      "nafn": "Taylor Swift",
+      "starfsgrein": "söllkur og lagahöfundur",
+      "ar": "1989"
     },
     {
-      "nafn": "Jennifer Connelly",
-      "starfsgrein": "bandarísk leikkona",
-      "ar": "1970"
+      "nafn": "Dick Van Dyke",
+      "starfsgrein": "leikari og dansari",
+      "ar": "1925"
     },
     {
-      "nafn": "Bill Nighy",
-      "starfsgrein": "enskur leikari",
-      "ar": "1949"
+      "nafn": "Steve Buscemi",
+      "starfsgrein": "leikari og leikstjóri",
+      "ar": "1957"
     },
     {
-      "nafn": "Edvard Munch",
-      "starfsgrein": "norskur listmálari",
-      "ar": "1863"
+      "nafn": "Emma Corrin",
+      "starfsgrein": "leikari",
+      "ar": "1995"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Dagur Kári",
-      "starfsgrein": "kvikmyndaleikstjóri",
-      "ar": "1973"
+      "nafn": "Séra Jón Þorláksson",
+      "starfsgrein": "skáld og þýðandi",
+      "ar": "1744"
     },
     {
-      "nafn": "Eygló Harðardóttir",
-      "starfsgrein": "stjórnmálamaður",
-      "ar": "1972"
-    },
-    {
-      "nafn": "Skúli Magnússon",
-      "starfsgrein": "landfógeti",
-      "ar": "1711"
+      "nafn": "Ingibjörg Skaptadóttir",
+      "starfsgrein": "ritstjóri",
+      "ar": "1867"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða ár tókst Norður-Kóreu að koma sínum fyrsta gervihnetti á braut um jörðu?",
+      "spurning": "Hvaða ár gaf söngkonan Beyoncé út samnefnda plötu sína án nokkurs fyrirvara?",
       "svor": [
-        "1998",
-        "2005",
-        "2012",
-        "2018"
+        "2009",
+        "2011",
+        "2013",
+        "2015"
       ],
       "rett": 2,
-      "skyring": "Gervihnötturinn Kwangmyŏngsŏng-3 Unit 2 komst á loft árið 2012."
+      "skyring": "Hún kom heiminum á óvart árið 2013 með þessari djarfri útgáfuaðferð."
     },
     {
-      "spurning": "Hvaða landshluta prýddi fyrsta almenningsrafveita landsins sem Jóhannes Reykdal reisti í Hafnarfirði?",
+      "spurning": "Hvað vegur stóra orgelið í Hallgrímskirkju sem vígt var 13. desember 1992?",
       "svor": [
-        "Höfuðborgarsvæðið",
-        "Norðurland",
-        "Austurland",
-        "Vestfirðir"
+        "Um 10 tonn",
+        "Um 25 tonn",
+        "Um 50 tonn",
+        "Um 100 tonn"
       ],
-      "rett": 0,
-      "skyring": "Hafnarfjörður er á höfuðborgarsvæðinu og var vagga rafvæðingarinnar."
+      "rett": 1,
+      "skyring": "Orgelið stóra er um 25 tonn að þyngd með yfir fimm þúsund pípum."
     },
     {
-      "spurning": "Hvaða heimsfrægi listmálari, þekktur fyrir málverkið „Kvíði“ eða „Ópið“, átti afmæli 12. desember?",
+      "spurning": "Hvaða frægi landkönnuður lagði af stað í hnattferð sína 13. desember 1577?",
       "svor": [
-        "Vincent van Gogh",
-        "Claude Monet",
-        "Edvard Munch",
-        "Pablo Picasso"
+        "Vasco da Gama",
+        "Kristófer Kólumbus",
+        "Francis Drake",
+        "Ferdinand Magellan"
       ],
       "rett": 2,
-      "skyring": "Norski listmálarinn Edvard Munch fæddist þennan dag árið 1863."
+      "skyring": "Sir Francis Drake sigldi frá Englandi þennan dag árið 1577."
     }
   ],
-  "tonlistUSA": "Locked Out of Heaven – Bruno Mars (2012)",
-  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Merry Xmas Everybody – Slade (1973)",
   "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "Vökull",
-    "skyring": "Svefnlaus, vakandi eða alveg á verði."
+    "ord": "Jólatré",
+    "skyring": "Tré sem prýtt er ljósum og skrauti til hátíðarbrigða í skammdeginu."
   },
-  "vissir_thu": "Að þann 12. desember 1901 tókst ítalska eðlisfræðingnum Guglielmo Marconi að senda fyrsta þráðlausa útvarpsskeytið yfir Atlantshafið.",
-  "stjornuspa": "Bogmaðurinn gæti fundið fyrir óvenjulegum ævintýraþrá í dag, svo vertu viðbúinn því að reka nefið niður í nýjar sögubækur eða leita að týndum gersemum. Mundu þó að passa upp á stefnuna, ekki villast í torfufarvegi fortíðarinnar!",
+  "vissir_thu": "Orgelið í Hallgrímskirkju er ekki aðeins það stærsta á Íslandi heldur einnig eitt glæsilegasta kennileiti Reykjavíkurturnsins frá síðari hluta 20. aldar.",
+  "stjornuspa": "Bogmaðurinn lendir í ævintýralegum uppákomum í dag þar sem húmorinn bjargar öllu. Vertu tilbúinn að taka óvæntar beygjur á lífsins þjóðbraut!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/500px-Seal_of_the_United_States_Supreme_Court.svg.png",
-    "ar": "2000",
-    "texti": "Hæstiréttur Bandaríkjanna stöðvaði endurtalningu atkvæða í Flórída, sem varð til þess að George W. Bush fór með sigur af hólmi í sögulegum forsetakosningum.",
-    "heimild": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/500px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
+    "ar": "2013",
+    "texti": "Beyoncé kom öllum í opna skjöldu með því að gefa út fimmtu breiðskífu sína þannig alveg að óvörum án neinna kynninga eða auglýsinga.",
+    "heimild": "https://en.wikipedia.org/wiki/Beyoncé",
     "breidd": 330,
-    "haed": 330
+    "haed": 440
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-12",
+  "uppfaert": "2026-12-13",
   "verdlag": "Árið 2000 kostaði eintak af Morgunblaðinu um 150 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.3-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
