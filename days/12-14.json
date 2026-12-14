@@ -6,77 +6,72 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:13",
   "sunset": "15:29",
-  "kvedja": "Góðan 14. desember, kæri lesandi! Í dag förum við frá keisarahöll Tang-ættarinnar alla leið á Suðurpólinn og tunglið, með viðkomu á Eyrarbakka — ferðalag sem krefst bæði hlýrra sokka og góðs ímyndunarafls.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar! Í dag, hinn 14. desember, skulum við vaða í gegnum tíðina með skónum sem stundum er hent í höfuðið á þjóðhöfðingjum og staldra við þar sem menn náðu suðurpólnum eða flugu hringinn í kringum hnöttinn. Munið nú að halda á ykkur hita í Bogmannskuldanum og njóta dagsins í botn!",
+  "nafnadagur": "Dagrún",
   "atburdir": [
     {
-      "ar": "835",
-      "texti": "Í svonefndu Sætdöggvaratviki reyndi Wenzong, keisari Tang-ættarinnar, að ráða niðurlögum valdamikilla hirðgeldingja. Samsærið fór út um þúfur, eins og hallarsamsæri eiga óþægilega oft til."
-    },
-    {
-      "ar": "1650",
-      "texti": "Enska þjónustustúlkan Anne Greene lifði af hengingu eftir að hafa verið dæmd fyrir barnsmorð. Saga hennar varð eitt undarlegasta og áhrifamesta læknisfræðilega furðuverk aldarinnar."
-    },
-    {
       "ar": "1911",
-      "texti": "Norski landkönnuðurinn Roald Amundsen og félagar hans urðu fyrstir manna til að komast á Suðurpólinn. Þar beið hvorki rauður dregill né heitt kakó."
+      "texti": "Norski landkönnuðurinn Roald Amundsen og fylgismenn hans náðu fyrstir manna á Suðurpólinn eftir langa og strangra göngu."
     },
     {
-      "ar": "1948",
-      "texti": "Bandarísku eðlisfræðingarnir Thomas T. Goldsmith yngri og Estle Ray Mann fengu einkaleyfi á leiktæki með bakskautsgeislaröri, fyrsta gagnvirka raftölvuleiknum. Tölvuleikjasagan hófst sem sagt löngu áður en nokkur eltist við sveppi á skjá."
+      "ar": "2008",
+      "texti": "Í Írakstríðinu var skóm kastað að George W. Bush Bandaríkjaforseta á sameiginlegum blaðamannafundi með forsætisráðherra Íraks í Bagdad."
     },
     {
       "ar": "1972",
-      "texti": "Eftir þriðju tunglgöngu Apollo 17 varð Gene Cernan síðasti maðurinn til þessa sem gekk á tunglinu. Fótspor hans hafa því fengið óvenjulangan tíma til að vera óáreitt."
+      "texti": "Bandaríski geimfarinn Gene Cernan varð síðastur manna til að ganga á Tunglinu eftir lok þriðju geimgöngu Apollo 17 verkefnisins."
+    },
+    {
+      "ar": "1948",
+      "texti": "Bandarískir eðlisfræðingar fengu einkaleyfi á kaótröraleiktæki sínu, sem telst vera fyrsti gagnvirki rafræni tölvuleikurinn."
+    },
+    {
+      "ar": "1925",
+      "texti": "Fyrsta atónska óperan, Wozzeck eftir Alban Berg, var frumsýnd við ríkisóperuna í Berlín."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1890",
-      "texti": "Eyrarbakkakirkja var vígð. Altaristafla kirkjunnar var síðar máluð af Lovísu Danadrottningu árið 1891.",
+      "ar": "1935",
+      "texti": "Hryllilegt fárviðri geisaði um mestallt Ísland með þeim afleiðingum að 26 manns fórust, símalínur slitnuðu og miklar skemmdir urðu á húsum.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1977",
+      "texti": "Ofviðri og stórflóð ollu miklu tjóni víða á suðurströnd landsins, til að mynda á Stokkseyri, og voru þetta talin mestu flóð á 20. öld.",
       "landshluti": "Suðurland"
     },
     {
       "ar": "1908",
-      "texti": "Togarinn Coot, fyrsti togarinn sem keyptur var til Íslands, strandaði við Keilisnes.",
+      "texti": "Togarinn Coot, sem var fyrsti togari keyptur til Íslands, strandaði við Keilisnes.",
       "landshluti": "Reykjanes"
     },
     {
-      "ar": "1912",
-      "texti": "Stórbruni varð á Akureyri og tólf hús brunnu til ösku. Sem betur fer fórst enginn.",
-      "landshluti": "Norðurland"
-    },
-    {
-      "ar": "1935",
-      "texti": "Fárviðri gekk yfir mestallt Ísland með miklu manntjóni, slitnum símalínum og skemmdum á húsum. Heimildirnar í gögnunum greina frá 25 látnum, en vísa jafnframt í samtímafrásögn sem taldi fórnarlömbin 26.",
-      "landshluti": "Landið allt"
+      "ar": "1910",
+      "texti": "Vísir, sem varð síðar eitt þekktasta dagblað landsins, hóf göngu sína í Reykjavík.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Antony Beevor",
-      "starfsgrein": "sagnfræðingur og rithöfundur",
-      "ar": "1946"
+      "nafn": "George VI",
+      "starfsgrein": "Bretlandskonungur",
+      "ar": "1895"
     },
     {
-      "nafn": "B. K. S. Iyengar",
-      "starfsgrein": "jógakennari og rithöfundur",
-      "ar": "1918"
+      "nafn": "Vanessa Hudgens",
+      "starfsgrein": "bandarísk leikkona og söngkona",
+      "ar": "1988"
     },
     {
-      "nafn": "Aphra Behn",
-      "starfsgrein": "leikskáld og rithöfundur",
-      "ar": "1640"
+      "nafn": "Michael Owen",
+      "starfsgrein": "enskur knattspyrnumaður",
+      "ar": "1979"
     },
     {
-      "nafn": "Antonio Giovinazzi",
-      "starfsgrein": "kappakstursökumaður",
-      "ar": "1993"
-    },
-    {
-      "nafn": "Bill Buckner",
-      "starfsgrein": "hafnaboltamaður og þjálfari",
-      "ar": "1949"
+      "nafn": "Tycho Brahe",
+      "starfsgrein": "danskur stjörnufræðingur",
+      "ar": "1546"
     }
   ],
   "afmaeli_island": [
@@ -98,56 +93,56 @@
   ],
   "spurningar": [
     {
-      "spurning": "Hver varð fyrstur manna til að komast á Suðurpólinn ásamt leiðangursfélögum sínum?",
+      "spurning": "Hvaða landkönnuður náði fyrstur manna á Suðurpólinn þennan dag árið 1911?",
       "svor": [
         "Roald Amundsen",
-        "Gene Cernan",
-        "Antony Beevor",
-        "Antonio Giovinazzi"
+        "Robert Falcon Scott",
+        "Ernest Shackleton",
+        "Fridtjof Nansen"
       ],
       "rett": 0,
-      "skyring": "Roald Amundsen náði á Suðurpólinn 14. desember 1911, án þess þó að fá þar stimpil í vegabréfið."
+      "skyring": "Norðmaðurinn Roald Amundsen komst fyrstur á Suðurpólinn ásamt sínum mönnum."
     },
     {
-      "spurning": "Hvar varð stórbruni árið 1912 þar sem tólf hús eyðilögðust en enginn fórst?",
+      "spurning": "Hvaða hluti var kastað að Bandaríkjaforsetanum George W. Bush á blaðamannafundi í Bagdad árið 2008?",
       "svor": [
-        "Á Eyrarbakka",
-        "Á Akureyri",
-        "Við Keilisnes",
-        "Í Reykjavík"
+        "Tómötum",
+        "Skóm",
+        "Bók",
+        "Eggjum"
       ],
       "rett": 1,
-      "skyring": "Bruninn varð á Akureyri og þótt eignatjónið væri mikið slapp allt fólk lifandi."
+      "skyring": "Írskur blaðamaður tók sig til og kastaði skóm sínum að forsetanum."
     },
     {
-      "spurning": "Hvaða geimfari varð síðasti maðurinn til þessa til að ganga á tunglinu?",
+      "spurning": "Hvaða ár var hið skelfilega mannskaðaveður sem varð 26 Íslendingum að bana?",
       "svor": [
-        "Neil Armstrong",
-        "Buzz Aldrin",
-        "Gene Cernan",
-        "Roald Amundsen"
+        "1910",
+        "1935",
+        "1950",
+        "1977"
       ],
-      "rett": 2,
-      "skyring": "Gene Cernan kvaddi tunglið árið 1972 og enginn hefur enn tekið við gönguvaktinni."
+      "rett": 1,
+      "skyring": "Árið 1935 geisaði fárviðri um mestallt landið með hrikalegum afleiðingum."
     }
   ],
-  "tonlistUSA": "Say You, Say Me – Lionel Richie (1985)",
-  "tonlistUK": "Saving All My Love for You – Whitney Houston (1985)",
-  "bio": "Saturday Night Fever (1977)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "Avatar (2009)",
   "ord_dagsins": {
-    "ord": "hríðarfár",
-    "skyring": "Hríðarfár er aftakaveður með mikilli snjókomu og hvassviðri."
+    "ord": "Jólaskap",
+    "skyring": "Hugarástand sem einkennist af hlýju, friði og eftirvæntingu þegar nær drregur jólum."
   },
-  "vissir_thu": "Gene Cernan, síðasti maðurinn sem gekk á tunglinu, skrifaði upphafsstafi dóttur sinnar í tunglrykið.",
-  "stjornuspa": "Bogmaður, í dag blæs ævintýraþráin í seglin og þú gætir fundið þig á leið á Suðurpólinn — eða að minnsta kosti í óvenjulega langan kaffitúr. Haltu stefnunni, en mundu að jafnvel hraustustu landkönnuðir þurfa vettlinga og skynsamlegt nesti.",
+  "vissir_thu": "Roald Amundsen notaði sleðahunda og hefðbundin eskimóaföt í suðurpólsför sinni, sem reyndist lykillinn að árangri hans.",
+  "stjornuspa": "Bogmaðurinn bráðnar af hlýju í dag og gæti óvænt uppgötvað nýjan áhugaverðan áfangastað fyrir næsta ævintýri. Vertu opin/n fyrir nýjum vindum!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Anne-Greene.jpg/500px-Anne-Greene.jpg",
-    "ar": "1650",
-    "texti": "Enska þjónustustúlkan Anne Greene lifði af hengingu eftir að hafa verið dæmd fyrir barnsmorð. Saga hennar varð eitt undarlegasta og áhrifamesta læknisfræðilega furðuverk aldarinnar.",
-    "heimild": "https://en.wikipedia.org/wiki/Anne_Greene",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Amundsen_in_fur_skins.jpg/500px-Amundsen_in_fur_skins.jpg",
+    "ar": "1911",
+    "texti": "Norski landkönnuðurinn Roald Amundsen og fylgismenn hans náðu fyrstir manna á Suðurpólinn eftir langa og strangra göngu.",
+    "heimild": "https://en.wikipedia.org/wiki/Roald_Amundsen",
     "breidd": 330,
-    "haed": 231
+    "haed": 444
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-14"
 }

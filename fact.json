@@ -1,137 +1,152 @@
 {
-  "date": "2026-12-13",
-  "dagur": 13,
+  "date": "2026-12-14",
+  "dagur": 14,
   "manudur": "desember",
-  "vikudagur": "Sunnudagur",
-  "dagurArsins": 347,
-  "sunrise": "11:12",
+  "vikudagur": "Mánudagur",
+  "dagurArsins": 348,
+  "sunrise": "11:14",
   "sunset": "15:30",
-  "mmdd": "12-13",
+  "mmdd": "12-14",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Þann 13. desember rennur skammdegið ljúflega yfir okkur, en sem betur fer er nóg af sögulegu fjöri til að hita okkur upp – allt frá leynilegum plötuútgáfum til stórfelldra uppgötvana. Njótið dagsins og munið að kveikja á kerti eða tveimur!",
-  "nafnadagur": "Lúðvík",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar! Í dag, hinn 14. desember, skulum við vaða í gegnum tíðina með skónum sem stundum er hent í höfuðið á þjóðhöfðingjum og staldra við þar sem menn náðu suðurpólnum eða flugu hringinn í kringum hnöttinn. Munið nú að halda á ykkur hita í Bogmannskuldanum og njóta dagsins í botn!",
+  "nafnadagur": "Dagrún",
   "atburdir": [
     {
-      "ar": "2013",
-      "texti": "Beyoncé kom öllum í opna skjöldu með því að gefa út fimmtu breiðskífu sína þannig alveg að óvörum án neinna kynninga eða auglýsinga."
+      "ar": "1911",
+      "texti": "Norski landkönnuðurinn Roald Amundsen og fylgismenn hans náðu fyrstir manna á Suðurpólinn eftir langa og strangra göngu."
     },
     {
-      "ar": "1928",
-      "texti": "Hin djass-innblásna hljómsveitarverk George Gershwin, 'An American in Paris', var frumflutt í Carnegie Hall í New York."
+      "ar": "2008",
+      "texti": "Í Írakstríðinu var skóm kastað að George W. Bush Bandaríkjaforseta á sameiginlegum blaðamannafundi með forsætisráðherra Íraks í Bagdad."
     },
     {
-      "ar": "1577",
-      "texti": "Sir Francis Drake lét í hafi frá Plymouth á Englandi og hóf fræga hnattferð sína."
+      "ar": "1972",
+      "texti": "Bandaríski geimfarinn Gene Cernan varð síðastur manna til að ganga á Tunglinu eftir lok þriðju geimgöngu Apollo 17 verkefnisins."
     },
     {
-      "ar": "1294",
-      "texti": "Páfinn Selestínus 5. sagði af sér embætti eftir aðeins fimm mánuði til að snúa aftur að einsetulífi."
+      "ar": "1948",
+      "texti": "Bandarískir eðlisfræðingar fengu einkaleyfi á kaótröraleiktæki sínu, sem telst vera fyrsti gagnvirki rafræni tölvuleikurinn."
     },
     {
-      "ar": "1862",
-      "texti": "Bandaríska borgarastyrjöldin: Hersveitir Sambandsins biðu mikið afhroð gegn víggirtum hersveitum Suðurfylkjanna í bardaganum við Fredericksburg."
+      "ar": "1925",
+      "texti": "Fyrsta atónska óperan, Wozzeck eftir Alban Berg, var frumsýnd við ríkisóperuna í Berlín."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1992",
-      "texti": "Nýtt og glæsilegt orgel var vígt í Hallgrímskirkju í Reykjavík, en það er stærsta hljóðfæri á Íslandi, um 25 tonn að þyngd og með 5200 pípum.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1935",
+      "texti": "Hryllilegt fárviðri geisaði um mestallt Ísland með þeim afleiðingum að 26 manns fórust, símalínur slitnuðu og miklar skemmdir urðu á húsum.",
+      "landshluti": "Landið allt"
     },
     {
-      "ar": "2003",
-      "texti": "Saddam Hussein fannst falinn í byrgi nálægt Tikrit í Írak og var tekinn höndum af Bandaríkjaher.",
-      "landshluti": "Erlendis"
+      "ar": "1977",
+      "texti": "Ofviðri og stórflóð ollu miklu tjóni víða á suðurströnd landsins, til að mynda á Stokkseyri, og voru þetta talin mestu flóð á 20. öld.",
+      "landshluti": "Suðurland"
+    },
+    {
+      "ar": "1908",
+      "texti": "Togarinn Coot, sem var fyrsti togari keyptur til Íslands, strandaði við Keilisnes.",
+      "landshluti": "Reykjanes"
+    },
+    {
+      "ar": "1910",
+      "texti": "Vísir, sem varð síðar eitt þekktasta dagblað landsins, hóf göngu sína í Reykjavík.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Taylor Swift",
-      "starfsgrein": "söllkur og lagahöfundur",
-      "ar": "1989"
+      "nafn": "George VI",
+      "starfsgrein": "Bretlandskonungur",
+      "ar": "1895"
     },
     {
-      "nafn": "Dick Van Dyke",
-      "starfsgrein": "leikari og dansari",
-      "ar": "1925"
+      "nafn": "Vanessa Hudgens",
+      "starfsgrein": "bandarísk leikkona og söngkona",
+      "ar": "1988"
     },
     {
-      "nafn": "Steve Buscemi",
-      "starfsgrein": "leikari og leikstjóri",
-      "ar": "1957"
+      "nafn": "Michael Owen",
+      "starfsgrein": "enskur knattspyrnumaður",
+      "ar": "1979"
     },
     {
-      "nafn": "Emma Corrin",
-      "starfsgrein": "leikari",
-      "ar": "1995"
+      "nafn": "Tycho Brahe",
+      "starfsgrein": "danskur stjörnufræðingur",
+      "ar": "1546"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Séra Jón Þorláksson",
-      "starfsgrein": "skáld og þýðandi",
-      "ar": "1744"
+      "nafn": "Hannes Pétursson",
+      "starfsgrein": "skáld",
+      "ar": "1931"
     },
     {
-      "nafn": "Ingibjörg Skaptadóttir",
-      "starfsgrein": "ritstjóri",
+      "nafn": "Ingibjörg H. Bjarnason",
+      "starfsgrein": "skólastjóri og alþingismaður",
       "ar": "1867"
+    },
+    {
+      "nafn": "Egill Jónsson",
+      "starfsgrein": "bóndi og alþingismaður",
+      "ar": "1930"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða ár gaf söngkonan Beyoncé út samnefnda plötu sína án nokkurs fyrirvara?",
+      "spurning": "Hvaða landkönnuður náði fyrstur manna á Suðurpólinn þennan dag árið 1911?",
       "svor": [
-        "2009",
-        "2011",
-        "2013",
-        "2015"
+        "Roald Amundsen",
+        "Robert Falcon Scott",
+        "Ernest Shackleton",
+        "Fridtjof Nansen"
       ],
-      "rett": 2,
-      "skyring": "Hún kom heiminum á óvart árið 2013 með þessari djarfri útgáfuaðferð."
+      "rett": 0,
+      "skyring": "Norðmaðurinn Roald Amundsen komst fyrstur á Suðurpólinn ásamt sínum mönnum."
     },
     {
-      "spurning": "Hvað vegur stóra orgelið í Hallgrímskirkju sem vígt var 13. desember 1992?",
+      "spurning": "Hvaða hluti var kastað að Bandaríkjaforsetanum George W. Bush á blaðamannafundi í Bagdad árið 2008?",
       "svor": [
-        "Um 10 tonn",
-        "Um 25 tonn",
-        "Um 50 tonn",
-        "Um 100 tonn"
+        "Tómötum",
+        "Skóm",
+        "Bók",
+        "Eggjum"
       ],
       "rett": 1,
-      "skyring": "Orgelið stóra er um 25 tonn að þyngd með yfir fimm þúsund pípum."
+      "skyring": "Írskur blaðamaður tók sig til og kastaði skóm sínum að forsetanum."
     },
     {
-      "spurning": "Hvaða frægi landkönnuður lagði af stað í hnattferð sína 13. desember 1577?",
+      "spurning": "Hvaða ár var hið skelfilega mannskaðaveður sem varð 26 Íslendingum að bana?",
       "svor": [
-        "Vasco da Gama",
-        "Kristófer Kólumbus",
-        "Francis Drake",
-        "Ferdinand Magellan"
+        "1910",
+        "1935",
+        "1950",
+        "1977"
       ],
-      "rett": 2,
-      "skyring": "Sir Francis Drake sigldi frá Englandi þennan dag árið 1577."
+      "rett": 1,
+      "skyring": "Árið 1935 geisaði fárviðri um mestallt landið með hrikalegum afleiðingum."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Merry Xmas Everybody – Slade (1973)",
-  "bio": "The Lord of the Rings: The Return of the King (2003)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "Avatar (2009)",
   "ord_dagsins": {
-    "ord": "Jólatré",
-    "skyring": "Tré sem prýtt er ljósum og skrauti til hátíðarbrigða í skammdeginu."
+    "ord": "Jólaskap",
+    "skyring": "Hugarástand sem einkennist af hlýju, friði og eftirvæntingu þegar nær drregur jólum."
   },
-  "vissir_thu": "Orgelið í Hallgrímskirkju er ekki aðeins það stærsta á Íslandi heldur einnig eitt glæsilegasta kennileiti Reykjavíkurturnsins frá síðari hluta 20. aldar.",
-  "stjornuspa": "Bogmaðurinn lendir í ævintýralegum uppákomum í dag þar sem húmorinn bjargar öllu. Vertu tilbúinn að taka óvæntar beygjur á lífsins þjóðbraut!",
+  "vissir_thu": "Roald Amundsen notaði sleðahunda og hefðbundin eskimóaföt í suðurpólsför sinni, sem reyndist lykillinn að árangri hans.",
+  "stjornuspa": "Bogmaðurinn bráðnar af hlýju í dag og gæti óvænt uppgötvað nýjan áhugaverðan áfangastað fyrir næsta ævintýri. Vertu opin/n fyrir nýjum vindum!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/500px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg",
-    "ar": "2013",
-    "texti": "Beyoncé kom öllum í opna skjöldu með því að gefa út fimmtu breiðskífu sína þannig alveg að óvörum án neinna kynninga eða auglýsinga.",
-    "heimild": "https://en.wikipedia.org/wiki/Beyoncé",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Amundsen_in_fur_skins.jpg/500px-Amundsen_in_fur_skins.jpg",
+    "ar": "1911",
+    "texti": "Norski landkönnuðurinn Roald Amundsen og fylgismenn hans náðu fyrstir manna á Suðurpólinn eftir langa og strangra göngu.",
+    "heimild": "https://en.wikipedia.org/wiki/Roald_Amundsen",
     "breidd": 330,
-    "haed": 440
+    "haed": 444
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-13",
-  "verdlag": "Árið 2000 kostaði eintak af Morgunblaðinu um 150 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.3-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-14",
+  "verdlag": "Árið 1994 kostaði eintak af Morgunblaðinu um 125 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.8-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
