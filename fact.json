@@ -1,152 +1,132 @@
 {
-  "date": "2026-12-14",
-  "dagur": 14,
+  "date": "2026-12-15",
+  "dagur": 15,
   "manudur": "desember",
-  "vikudagur": "Mánudagur",
-  "dagurArsins": 348,
-  "sunrise": "11:14",
-  "sunset": "15:30",
-  "mmdd": "12-14",
+  "vikudagur": "Þriðjudagur",
+  "dagurArsins": 349,
+  "sunrise": "11:15",
+  "sunset": "15:29",
+  "mmdd": "12-15",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar! Í dag, hinn 14. desember, skulum við vaða í gegnum tíðina með skónum sem stundum er hent í höfuðið á þjóðhöfðingjum og staldra við þar sem menn náðu suðurpólnum eða flugu hringinn í kringum hnöttinn. Munið nú að halda á ykkur hita í Bogmannskuldanum og njóta dagsins í botn!",
-  "nafnadagur": "Dagrún",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingarnir góðir! Í dag skulum við vaða í gegnum aldirnar með tilheyrandi púðri, geimförum og Hollywood-gliði á þessum fallega desemberdegi. Munið að njóta lífsins og halda á ykkur hita í skammdeginu!",
+  "nafnadagur": "Oddný",
   "atburdir": [
     {
-      "ar": "1911",
-      "texti": "Norski landkönnuðurinn Roald Amundsen og fylgismenn hans náðu fyrstir manna á Suðurpólinn eftir langa og strangra göngu."
+      "ar": "1970",
+      "texti": "Sovéska geimfarið Venera 7 lenti á yfirborði Venusar og gerði þar með það sögulega afrek að ná fyrsta farsæla lendingu geimfars á annarri plánetu."
     },
     {
-      "ar": "2008",
-      "texti": "Í Írakstríðinu var skóm kastað að George W. Bush Bandaríkjaforseta á sameiginlegum blaðamannafundi með forsætisráðherra Íraks í Bagdad."
+      "ar": "1939",
+      "texti": "Hin stórfenglega bandaríska sögumynd Gone With the Wind var frumsýnd við mikinn fögnuð í Atlanta í Georgíu."
     },
     {
-      "ar": "1972",
-      "texti": "Bandaríski geimfarinn Gene Cernan varð síðastur manna til að ganga á Tunglinu eftir lok þriðju geimgöngu Apollo 17 verkefnisins."
+      "ar": "1791",
+      "texti": "Fyrstu tíu viðaukar bandarísku stjórnarskrárinnar, sem gjarnan eru kallaðir mannréttindayfirlýsingin, tóku formlega gildi."
     },
     {
-      "ar": "1948",
-      "texti": "Bandarískir eðlisfræðingar fengu einkaleyfi á kaótröraleiktæki sínu, sem telst vera fyrsti gagnvirki rafræni tölvuleikurinn."
-    },
-    {
-      "ar": "1925",
-      "texti": "Fyrsta atónska óperan, Wozzeck eftir Alban Berg, var frumsýnd við ríkisóperuna í Berlín."
+      "ar": "1961",
+      "texti": "Fyrrum leiðtogi nasista, Adolf Eichmann, var dæmdur til dauða af ísraelskum dómstóli fyrir stríðsglæpi og glæpi gegn mannkyni."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1935",
-      "texti": "Hryllilegt fárviðri geisaði um mestallt Ísland með þeim afleiðingum að 26 manns fórust, símalínur slitnuðu og miklar skemmdir urðu á húsum.",
+      "ar": "1888",
+      "texti": "Hinn rótgróni íþróttaklúbbur Glímufélagið Ármann var stofnaður á Íslandi.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1953",
+      "texti": "Fjórðungssjúkrahúsið á Akureyri var formlega tekið í notkun til að þjóna norðlensku þjóðinni.",
+      "landshluti": "Norðurland"
+    },
+    {
+      "ar": "1979",
+      "texti": "Davíð Scheving Thorsteinsson keypti bjór í fríhöfninni við komu til landsins en var meinað að hafa hann með sér, sem hratt af stað mikilli þróun í átt að rýmkun á bjórsölureglum.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "1977",
-      "texti": "Ofviðri og stórflóð ollu miklu tjóni víða á suðurströnd landsins, til að mynda á Stokkseyri, og voru þetta talin mestu flóð á 20. öld.",
-      "landshluti": "Suðurland"
-    },
-    {
-      "ar": "1908",
-      "texti": "Togarinn Coot, sem var fyrsti togari keyptur til Íslands, strandaði við Keilisnes.",
-      "landshluti": "Reykjanes"
-    },
-    {
-      "ar": "1910",
-      "texti": "Vísir, sem varð síðar eitt þekktasta dagblað landsins, hóf göngu sína í Reykjavík.",
+      "ar": "2004",
+      "texti": "Goðsögnin Bobby Fischer fékk formlegt landvistarleyfi á Íslandi eftir stormasama tíma á alþjóðavettvangi.",
       "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "George VI",
-      "starfsgrein": "Bretlandskonungur",
-      "ar": "1895"
+      "nafn": "Don Johnson",
+      "starfsgrein": "Leikari",
+      "ar": "1949"
     },
     {
-      "nafn": "Vanessa Hudgens",
-      "starfsgrein": "bandarísk leikkona og söngkona",
-      "ar": "1988"
-    },
-    {
-      "nafn": "Michael Owen",
-      "starfsgrein": "enskur knattspyrnumaður",
+      "nafn": "Adam Brody",
+      "starfsgrein": "Leikari",
       "ar": "1979"
     },
     {
-      "nafn": "Tycho Brahe",
-      "starfsgrein": "danskur stjörnufræðingur",
-      "ar": "1546"
-    }
-  ],
-  "afmaeli_island": [
-    {
-      "nafn": "Hannes Pétursson",
-      "starfsgrein": "skáld",
-      "ar": "1931"
+      "nafn": "Charlie Cox",
+      "starfsgrein": "Leikari",
+      "ar": "1982"
     },
     {
-      "nafn": "Ingibjörg H. Bjarnason",
-      "starfsgrein": "skólastjóri og alþingismaður",
-      "ar": "1867"
-    },
-    {
-      "nafn": "Egill Jónsson",
-      "starfsgrein": "bóndi og alþingismaður",
-      "ar": "1930"
+      "nafn": "Michelle Dockery",
+      "starfsgrein": "Leikona",
+      "ar": "1981"
     }
   ],
+  "afmaeli_island": [],
   "spurningar": [
     {
-      "spurning": "Hvaða landkönnuður náði fyrstur manna á Suðurpólinn þennan dag árið 1911?",
+      "spurning": "Hvaða landi tókst það sögulega afrek árið 1970 að lenda geimfari (Venera 7) á yfirborði Venusar?",
       "svor": [
-        "Roald Amundsen",
-        "Robert Falcon Scott",
-        "Ernest Shackleton",
-        "Fridtjof Nansen"
+        "Bandaríkin",
+        "Sovétríkin",
+        "Frakkland",
+        "Kína"
+      ],
+      "rett": 1,
+      "skyring": "Sovéska geimfarið Venera 7 fór þar með sögulegt sigurför til Venusar."
+    },
+    {
+      "spurning": "Hvaða glæsilega kvikmynd var frumsýnd í Atlanta í Georgíu þann 15. desember 1939?",
+      "svor": [
+        "The Wizard of Oz",
+        "Gone With the Wind",
+        "Citizen Kane",
+        "Casablanca"
+      ],
+      "rett": 1,
+      "skyring": "Hin stórkostlega Gone With the Wind átti sína stóru frumsýningardagsetningu þennan dag."
+    },
+    {
+      "spurning": "Á hvaða ári var hið virðulega Glímufélagið Ármann stofnað á Íslandi?",
+      "svor": [
+        "1888",
+        "1905",
+        "1944",
+        "1979"
       ],
       "rett": 0,
-      "skyring": "Norðmaðurinn Roald Amundsen komst fyrstur á Suðurpólinn ásamt sínum mönnum."
-    },
-    {
-      "spurning": "Hvaða hluti var kastað að Bandaríkjaforsetanum George W. Bush á blaðamannafundi í Bagdad árið 2008?",
-      "svor": [
-        "Tómötum",
-        "Skóm",
-        "Bók",
-        "Eggjum"
-      ],
-      "rett": 1,
-      "skyring": "Írskur blaðamaður tók sig til og kastaði skóm sínum að forsetanum."
-    },
-    {
-      "spurning": "Hvaða ár var hið skelfilega mannskaðaveður sem varð 26 Íslendingum að bana?",
-      "svor": [
-        "1910",
-        "1935",
-        "1950",
-        "1977"
-      ],
-      "rett": 1,
-      "skyring": "Árið 1935 geisaði fárviðri um mestallt landið með hrikalegum afleiðingum."
+      "skyring": "Glímufélagið Ármann átti stofnafmæli þann 15. desember 1888."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Careless Whisper – George Michael (1984)",
-  "bio": "Avatar (2009)",
+  "tonlistUK": "Mull of Kintyre – Wings (1977)",
+  "bio": "Star Wars: The Last Jedi (2017)",
   "ord_dagsins": {
     "ord": "Jólaskap",
-    "skyring": "Hugarástand sem einkennist af hlýju, friði og eftirvæntingu þegar nær drregur jólum."
+    "skyring": "Hinn dásamlegi andlegi undirbúningur og gleði sem grípur fólk þegar nær drregur jólum."
   },
-  "vissir_thu": "Roald Amundsen notaði sleðahunda og hefðbundin eskimóaföt í suðurpólsför sinni, sem reyndist lykillinn að árangri hans.",
-  "stjornuspa": "Bogmaðurinn bráðnar af hlýju í dag og gæti óvænt uppgötvað nýjan áhugaverðan áfangastað fyrir næsta ævintýri. Vertu opin/n fyrir nýjum vindum!",
+  "vissir_thu": "Að þann 15. desember 1970 tókst mannkyninu í fyrsta sinn að lenda geimfari heilu og höldnu á annarri plánetu, þegar Venera 7 lenti á Venus.",
+  "stjornuspa": "Bogmaðurinn fær heldur betur vind í seglana í dag og gæti óvænt tækifæri skotið upp kollinum í vinnu eða námi. Mundu þó að líta upp úr bókum eða skjám og smakka einn piparköku með góðu kaffi!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Amundsen_in_fur_skins.jpg/500px-Amundsen_in_fur_skins.jpg",
-    "ar": "1911",
-    "texti": "Norski landkönnuðurinn Roald Amundsen og fylgismenn hans náðu fyrstir manna á Suðurpólinn eftir langa og strangra göngu.",
-    "heimild": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Venera-7_spuskaemiy_apparat.jpg/500px-Venera-7_spuskaemiy_apparat.jpg",
+    "ar": "1970",
+    "texti": "Sovéska geimfarið Venera 7 lenti á yfirborði Venusar og gerði þar með það sögulega afrek að ná fyrsta farsæla lendingu geimfars á annarri plánetu.",
+    "heimild": "https://en.wikipedia.org/wiki/Venera_7",
     "breidd": 330,
-    "haed": 444
+    "haed": 440
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-14",
-  "verdlag": "Árið 1994 kostaði eintak af Morgunblaðinu um 125 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.8-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-15",
+  "verdlag": "Árið 1952 kostaði eintak af Morgunblaðinu um 1 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 5721-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

@@ -6,132 +6,123 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:15",
   "sunset": "15:29",
-  "kvedja": "Góðan 15. desember, kæri lesandi! Í dag förum við frá vígvöllum Býsans til yfirborðs Venusar, með viðkomu hjá glímumönnum, kvikmyndastjörnum og einum bjór sem fékk ekki að fara óáreittur í gegnum tollinn. Sagan kann sannarlega að velja sér skrautleg ferðalög.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingarnir góðir! Í dag skulum við vaða í gegnum aldirnar með tilheyrandi púðri, geimförum og Hollywood-gliði á þessum fallega desemberdegi. Munið að njóta lífsins og halda á ykkur hita í skammdeginu!",
+  "nafnadagur": "Oddný",
   "atburdir": [
     {
-      "ar": "533",
-      "texti": "Her Býsans undir stjórn Belisaríusar sigraði Vandalakonunginn Gelimer í orrustunni við Tricamarum. Þar með lauk endurheimt Norður-Afríku undir Jústiníanusi 1. keisara — allstór sigur fyrir mann sem hafði hvorki síma né birgðaforrit."
+      "ar": "1970",
+      "texti": "Sovéska geimfarið Venera 7 lenti á yfirborði Venusar og gerði þar með það sögulega afrek að ná fyrsta farsæla lendingu geimfars á annarri plánetu."
+    },
+    {
+      "ar": "1939",
+      "texti": "Hin stórfenglega bandaríska sögumynd Gone With the Wind var frumsýnd við mikinn fögnuð í Atlanta í Georgíu."
     },
     {
       "ar": "1791",
-      "texti": "Fyrstu tíu viðaukarnir við stjórnarskrá Bandaríkjanna voru staðfestir og urðu sameiginlega þekktir sem Bill of Rights. Þeir tryggðu meðal annars ýmis grundvallarréttindi borgaranna."
+      "texti": "Fyrstu tíu viðaukar bandarísku stjórnarskrárinnar, sem gjarnan eru kallaðir mannréttindayfirlýsingin, tóku formlega gildi."
     },
     {
-      "ar": "1890",
-      "texti": "Sitting Bull, leiðtogi Hunkpapa-Lakota, var drepinn af lögreglumönnum bandarísku indíánaumboðsstjórnarinnar á Standing Rock-verndarsvæðinu í Suður-Dakóta. Dauði hans varð dapur táknpunktur í sögu frumbyggja Norður-Ameríku."
-    },
-    {
-      "ar": "1970",
-      "texti": "Sovéska geimfarið Venera 7 lenti á Venusi og varð fyrsta geimfarið til að lenda með góðum árangri á annarri plánetu. Það sendi gögn til jarðar frá stað þar sem enginn hefði viljað bíða eftir strætó."
-    },
-    {
-      "ar": "2019",
-      "texti": "Tíu til fimmtán konur lokuðu fjölfarinni götu í Delí til að mótmæla því að múslimar væru undanskildir í breyttum lögum um ríkisborgararétt. Aðgerðin varð hluti af umfangsmiklum mótmælum á Indlandi."
+      "ar": "1961",
+      "texti": "Fyrrum leiðtogi nasista, Adolf Eichmann, var dæmdur til dauða af ísraelskum dómstóli fyrir stríðsglæpi og glæpi gegn mannkyni."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1607",
-      "texti": "Gísli Oddsson ritaði um halastjörnu sem síðar varð þekkt sem halastjarna Halleys. Íslendingar fylgdust sem sagt með himninum löngu áður en veðurforrit fóru að gera það fyrir okkur.",
-      "landshluti": "Landið allt"
-    },
-    {
       "ar": "1888",
-      "texti": "Glímufélagið Ármann var stofnað á Íslandi. Þar hófst saga félags sem átti eftir að láta til sín taka í fjölmörgum íþróttagreinum.",
+      "texti": "Hinn rótgróni íþróttaklúbbur Glímufélagið Ármann var stofnaður á Íslandi.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1953",
-      "texti": "Fjórðungssjúkrahúsið á Akureyri var tekið í notkun og varð mikilvæg stoð heilbrigðisþjónustu á Norðurlandi.",
+      "texti": "Fjórðungssjúkrahúsið á Akureyri var formlega tekið í notkun til að þjóna norðlensku þjóðinni.",
       "landshluti": "Norðurland"
     },
     {
-      "ar": "2004",
-      "texti": "Bobby Fischer fékk landvistarleyfi á Íslandi. Skáksagan og Ísland tóku þar enn einn óvæntan leik saman.",
+      "ar": "1979",
+      "texti": "Davíð Scheving Thorsteinsson keypti bjór í fríhöfninni við komu til landsins en var meinað að hafa hann með sér, sem hratt af stað mikilli þróun í átt að rýmkun á bjórsölureglum.",
       "landshluti": "Landið allt"
+    },
+    {
+      "ar": "2004",
+      "texti": "Goðsögnin Bobby Fischer fékk formlegt landvistarleyfi á Íslandi eftir stormasama tíma á alþjóðavettvangi.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Don Johnson",
+      "starfsgrein": "Leikari",
+      "ar": "1949"
+    },
+    {
       "nafn": "Adam Brody",
-      "starfsgrein": "bandarískur leikari",
+      "starfsgrein": "Leikari",
       "ar": "1979"
     },
     {
-      "nafn": "Alana Haim",
-      "starfsgrein": "bandarísk tónlistarkona og leikkona",
-      "ar": "1991"
+      "nafn": "Charlie Cox",
+      "starfsgrein": "Leikari",
+      "ar": "1982"
     },
     {
-      "nafn": "Camilla Luddington",
-      "starfsgrein": "ensk leikkona",
-      "ar": "1983"
-    },
-    {
-      "nafn": "Allan Simonsen",
-      "starfsgrein": "danskur knattspyrnumaður og þjálfari",
-      "ar": "1952"
-    },
-    {
-      "nafn": "Neró",
-      "starfsgrein": "rómverskur keisari",
-      "ar": "37"
+      "nafn": "Michelle Dockery",
+      "starfsgrein": "Leikona",
+      "ar": "1981"
     }
   ],
   "afmaeli_island": [],
   "spurningar": [
     {
-      "spurning": "Hvaða geimfar náði fyrst að lenda með góðum árangri á annarri plánetu?",
+      "spurning": "Hvaða landi tókst það sögulega afrek árið 1970 að lenda geimfari (Venera 7) á yfirborði Venusar?",
       "svor": [
-        "Venera 7",
-        "Apollo 11",
-        "Voyager 1",
-        "Sputnik 1"
-      ],
-      "rett": 0,
-      "skyring": "Venera 7 lenti á Venusi árið 1970 og sendi þaðan gögn til jarðar."
-    },
-    {
-      "spurning": "Hvaða íslenska íþróttafélag var stofnað 15. desember 1888?",
-      "svor": [
-        "Valur",
-        "Ármann",
-        "Fram",
-        "KR"
+        "Bandaríkin",
+        "Sovétríkin",
+        "Frakkland",
+        "Kína"
       ],
       "rett": 1,
-      "skyring": "Glímufélagið Ármann var stofnað þennan dag árið 1888."
+      "skyring": "Sovéska geimfarið Venera 7 fór þar með sögulegt sigurför til Venusar."
     },
     {
-      "spurning": "Hver þessara afmælisbarna var rómverskur keisari?",
+      "spurning": "Hvaða glæsilega kvikmynd var frumsýnd í Atlanta í Georgíu þann 15. desember 1939?",
       "svor": [
-        "Adam Brody",
-        "Allan Simonsen",
-        "Neró",
-        "Alan Freed"
+        "The Wizard of Oz",
+        "Gone With the Wind",
+        "Citizen Kane",
+        "Casablanca"
       ],
-      "rett": 2,
-      "skyring": "Neró fæddist árið 37 og varð síðar keisari Rómaveldis."
+      "rett": 1,
+      "skyring": "Hin stórkostlega Gone With the Wind átti sína stóru frumsýningardagsetningu þennan dag."
+    },
+    {
+      "spurning": "Á hvaða ári var hið virðulega Glímufélagið Ármann stofnað á Íslandi?",
+      "svor": [
+        "1888",
+        "1905",
+        "1944",
+        "1979"
+      ],
+      "rett": 0,
+      "skyring": "Glímufélagið Ármann átti stofnafmæli þann 15. desember 1888."
     }
   ],
-  "tonlistUSA": "Out of Touch – Daryl Hall & John Oates (1984)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Gone with the Wind (1939)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Mull of Kintyre – Wings (1977)",
+  "bio": "Star Wars: The Last Jedi (2017)",
   "ord_dagsins": {
-    "ord": "dagmál",
-    "skyring": "Dagmál er gamalt heiti á tíma dags um níuleytið að morgni."
+    "ord": "Jólaskap",
+    "skyring": "Hinn dásamlegi andlegi undirbúningur og gleði sem grípur fólk þegar nær drregur jólum."
   },
-  "vissir_thu": "Venera 7 þurfti að þola gífurlegan hita og þrýsting á Venusi en tókst samt að senda gögn frá yfirborðinu til jarðar.",
-  "stjornuspa": "Bogmaðurinn finnur í dag fyrir sams konar könnunarþrá og geimverkfræðingarnir á bak við Venera 7, en ætti þó að byrja á kaffivélinni áður en haldið er til Venusar. Óvænt skilaboð gætu borist — líklega ekki með ritsíma, en þau verða engu að síður þess virði að lesa.",
+  "vissir_thu": "Að þann 15. desember 1970 tókst mannkyninu í fyrsta sinn að lenda geimfari heilu og höldnu á annarri plánetu, þegar Venera 7 lenti á Venus.",
+  "stjornuspa": "Bogmaðurinn fær heldur betur vind í seglana í dag og gæti óvænt tækifæri skotið upp kollinum í vinnu eða námi. Mundu þó að líta upp úr bókum eða skjám og smakka einn piparköku með góðu kaffi!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Belisarius_mosaic.jpg/500px-Belisarius_mosaic.jpg",
-    "ar": "533",
-    "texti": "Her Býsans undir stjórn Belisaríusar sigraði Vandalakonunginn Gelimer í orrustunni við Tricamarum. Þar með lauk endurheimt Norður-Afríku undir Jústiníanusi 1. keisara — allstór sigur fyrir mann sem hafði hvorki síma né birgðaforrit.",
-    "heimild": "https://en.wikipedia.org/wiki/Belisarius",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Venera-7_spuskaemiy_apparat.jpg/500px-Venera-7_spuskaemiy_apparat.jpg",
+    "ar": "1970",
+    "texti": "Sovéska geimfarið Venera 7 lenti á yfirborði Venusar og gerði þar með það sögulega afrek að ná fyrsta farsæla lendingu geimfars á annarri plánetu.",
+    "heimild": "https://en.wikipedia.org/wiki/Venera_7",
     "breidd": 330,
-    "haed": 408
+    "haed": 440
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-15"
 }
