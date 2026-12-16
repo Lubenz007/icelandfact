@@ -6,132 +6,127 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:16",
   "sunset": "15:28",
-  "kvedja": "Góðan 16. desember! Í dag ber okkur frá tepokalausri uppreisn í Boston til kanínunnar Péturs, með viðkomu í Carnegie Hall og Kópavogskirkju. Sagan kann svo sannarlega að blanda saman ólíkum hráefnum — og stundum endar teið meira að segja í höfninni.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í alveg sérstakt ferðalag um tímann þar sem við finnum bæði sætt súkkulaði í Sydney, óvæntar ritningar í dýrðlegri náttúru og jafnvel uppátæki sem gáfu börnum flogakast í Japan. Njótið dagsins og munið að sagan er aldrei leiðinleg þegar maður gæðir hana lífi!",
+  "nafnadagur": "Alfreð",
   "atburdir": [
     {
-      "ar": "1773",
-      "texti": "Nýlendubúar vörpuðu tekistum í Bostonhöfn til að mótmæla breskri skattheimtu án pólitískrar fulltrúaaðildar. Tebollinn varð sjaldan jafn pólitískur og þennan dag."
+      "ar": "1901",
+      "texti": "Enski rithöfundurinn Beatrix Potter gaf út 250 eintök af Sögunni af Pétri kanínu á eigin kostnað eftir að nokkrir útgefendur höfðu hafnað henni."
     },
     {
-      "ar": "1811",
-      "texti": "Fyrstu tveir af fjórum gríðaröflugum jarðskjálftum riðu yfir miðvesturhluta Bandaríkjanna. Hamfarirnar voru svo miklar að Mississippi-fljót virtist um stund renna aftur á bak."
+      "ar": "1689",
+      "texti": "Enska þingið samþykkti mannréttindayfirlýsinguna (Bill of Rights) sem setti grunn að borgaralegum réttindum og hafði gríðarleg áhrif á heimsvísu."
+    },
+    {
+      "ar": "1997",
+      "texti": "Teiknimyndaþátturinn Pokémon olli því að 685 börn fengu flogakast í Japan vegna leifturljósa í þættinum."
     },
     {
       "ar": "1893",
-      "texti": "Nýjaheims-sinfónía Antoníns Dvořák var frumflutt í Carnegie Hall í New York. Þar mættust evrópsk tónlistarhefð og innblástur tónskáldsins frá Ameríku í einum frægasta sinfóníska bræðingi sögunnar."
+      "texti": "Nýja heims sinfónía hinna tékkneska tónskálds Antonín Dvořák var frumflutt í Carnegie Hall í New York."
     },
     {
-      "ar": "1901",
-      "texti": "Eftir höfnun frá nokkrum útgefendum lét Beatrix Potter sjálf prenta 250 eintök af Sögunni um Pétur kanínu. Litla kanínan reyndist síðar eiga býsna stórt stökk fram undan."
-    },
-    {
-      "ar": "1971",
-      "texti": "Pakistanskar hersveitir gáfust upp í Dacca í Austur-Pakistan og þar með lauk bæði frelsisstríði Bangladess og stríði Indlands og Pakistans. Sjálfstæði Bangladess var þar með tryggt."
+      "ar": "1707",
+      "texti": "Síðasta skráða eldgos Fuji-fjalls í Japan átti sér stað og spjó út miklumagni af ösku."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1894",
-      "texti": "Tjaldbúðin, kirkja Vestur-Íslendinga í Winnipeg, var vígð og varð mikilvægur samkomustaður íslenska samfélagsins þar vestra.",
-      "landshluti": "Erlendis"
-    },
-    {
-      "ar": "1906",
-      "texti": "Móakotslind í Skuggahverfinu var lokað eftir að taugaveikifaraldur, sem sýkti hátt í hundrað manns, var rakinn til vatnsbrunnsins.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
       "ar": "1916",
-      "texti": "Framsóknarflokkurinn var stofnaður á Íslandi og hóf þar með langa göngu sína um íslensk stjórnmál.",
+      "texti": "Framsóknarflokkurinn var stofnaður á Íslandi.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1917",
+      "texti": "Í Stykkishólmi mældist loftþrýstingur 1054,2 millibör, sem er einn hæsti mældur loftþrýstingur á Íslandi.",
+      "landshluti": "Vesturland"
+    },
+    {
+      "ar": "1942",
+      "texti": "Utanþingsstjórn undir forsæti Björns Þórðarsonar tók við völdum á Íslandi.",
       "landshluti": "Landið allt"
     },
     {
       "ar": "1963",
-      "texti": "Kópavogskirkja var vígð af Sigurbirni Einarssyni biskupi og hefur síðan staðið á Borgarholtinu sem eitt þekktasta kennileiti bæjarins.",
+      "texti": "Kópavogskirkja var vígð af Sigurbirni Einarssyni.",
       "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Katrín af Aragóníu",
-      "starfsgrein": "spænsk prinsessa og Englandsdrottning",
-      "ar": "1485"
+      "nafn": "Jane Austen",
+      "starfsgrein": "rithöfundur",
+      "ar": "1775"
+    },
+    {
+      "nafn": "Ludwig van Beethoven",
+      "starfsgrein": "tónskáld",
+      "ar": "1770"
+    },
+    {
+      "nafn": "Arthur C. Clarke",
+      "starfsgrein": "vísindaskáldsagnahöfundur",
+      "ar": "1917"
     },
     {
       "nafn": "Benny Andersson",
-      "starfsgrein": "sænskur tónlistarmaður og lagahöfundur",
+      "starfsgrein": "tónlistarmaður",
       "ar": "1946"
-    },
-    {
-      "nafn": "Benjamin Bratt",
-      "starfsgrein": "bandarískur leikari og framleiðandi",
-      "ar": "1963"
-    },
-    {
-      "nafn": "Anna Popplewell",
-      "starfsgrein": "ensk leikkona",
-      "ar": "1988"
-    },
-    {
-      "nafn": "Adam Riess",
-      "starfsgrein": "bandarískur stjarneðlisfræðingur og Nóbelsverðlaunahafi",
-      "ar": "1969"
     }
   ],
   "afmaeli_island": [],
   "spurningar": [
     {
-      "spurning": "Hvað hentu nýlendubúar í Bostonhöfn árið 1773?",
+      "spurning": "Hvaða heimsfrægi rithöfundur gaf út Söguna af Pétri kanínu árið 1901 eftir að hafa fengið höfnun frá fjölmörgum útgefendum?",
       "svor": [
-        "Tekistum",
-        "Kaffipokum",
-        "Sykurtunnum",
-        "Tóbaksballum"
-      ],
-      "rett": 0,
-      "skyring": "Tekisturnar fóru í sjóinn og Boston-teboðið varð eitt frægasta mótmæli sögunnar."
-    },
-    {
-      "spurning": "Hvaða tónverk var frumflutt í Carnegie Hall árið 1893?",
-      "svor": [
-        "Messías",
-        "Nýjaheims-sinfónían",
-        "Bolero",
-        "Töfraflétan"
+        "J.K. Rowling",
+        "Beatrix Potter",
+        "Agatha Christie",
+        "Virginia Woolf"
       ],
       "rett": 1,
-      "skyring": "Nýjaheims-sinfónía Dvořáks hljómaði þar í fyrsta sinn."
+      "skyring": "Beatrix Potter gaf söguna út sjálf í 250 eintökum áður en hún varð metsölubók."
     },
     {
-      "spurning": "Hvaða íslenski stjórnmálaflokkur var stofnaður 16. desember 1916?",
+      "spurning": "Í hvaða íslenska bæ mældist einn hæsti loftþrýstingur Íslandssögunnar (1054,2 millibör) þann 16. desember 1917?",
       "svor": [
-        "Sjálfstæðisflokkurinn",
-        "Alþýðuflokkurinn",
-        "Framsóknarflokkurinn",
-        "Kvennalistinn"
+        "Akureyri",
+        "Ísafjörður",
+        "Stykkishólmur",
+        "Reykjavík"
       ],
       "rett": 2,
-      "skyring": "Framsóknarflokkurinn var stofnaður þennan dag árið 1916."
+      "skyring": "Þessi sögulegi loftþrýstingur mældist í Stykkishólmi."
+    },
+    {
+      "spurning": "Hvaða stóra tónverk eftir Antonín Dvořák var frumflutt í Carnegie Hall í New York 16. desember 1893?",
+      "svor": [
+        "Nýja heims sinfónían",
+        "Slavneskir dansar",
+        "Sellókonsertinn",
+        "Sinfónía nr. 9"
+      ],
+      "rett": 0,
+      "skyring": "Nýja heims sinfónían var frumflutt þar við geysilegar vinsældir."
     }
   ],
-  "tonlistUSA": "One Sweet Day – Mariah Carey og Boyz II Men (1995)",
-  "tonlistUK": "Another Brick in the Wall (Part 2) – Pink Floyd (1979)",
-  "bio": "Saturday Night Fever (1977)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Bohemian Rhapsody – Queen (1975)",
+  "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "afturkræfur",
-    "skyring": "Orðið lýsir því sem hægt er að snúa við eða færa aftur í fyrra horf."
+    "ord": "Jólaskap",
+    "skyring": "Sá andlegur undirbúningur eða gleði sem fylgir aðventunni og jólunum."
   },
-  "vissir_thu": "Beatrix Potter gaf Söguna um Pétur kanínu fyrst út sjálf í aðeins 250 eintökum eftir að útgefendur höfðu hafnað bókinni.",
-  "stjornuspa": "Bogmaður, dagurinn kallar á stórar hugmyndir, en reyndu að henda þeim ekki öllum í höfnina eins og teinu í Boston. Gamalt lag eða rykfallin bók gæti kveikt ævintýraþrána — taktu stefnuna, en mundu vettlingana.",
+  "vissir_thu": "Fjallið Fuji í Japan gaus síðast þann 16. desember árið 1707 og hefur verið friðsælt síðan þá.",
+  "stjornuspa": "Bogmaðurinn getur átt von á óvæntum gleðitíðindum í dag sem munu hita skrokkinn í vetrarkuldanum. Hafðu hugann opinn fyrir nýjum og skemmtilegum uppátækjum!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/500px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg",
-    "ar": "1773",
-    "texti": "Nýlendubúar vörpuðu tekistum í Bostonhöfn til að mótmæla breskri skattheimtu án pólitískrar fulltrúaaðildar. Tebollinn varð sjaldan jafn pólitískur og þennan dag.",
-    "heimild": "https://en.wikipedia.org/wiki/American_Revolution",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Beatrix_Potter_by_King_cropped.jpg/500px-Beatrix_Potter_by_King_cropped.jpg",
+    "ar": "1901",
+    "texti": "Enski rithöfundurinn Beatrix Potter gaf út 250 eintök af Sögunni af Pétri kanínu á eigin kostnað eftir að nokkrir útgefendur höfðu hafnað henni.",
+    "heimild": "https://en.wikipedia.org/wiki/Beatrix_Potter",
     "breidd": 330,
-    "haed": 217
+    "haed": 717
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-16"
 }
