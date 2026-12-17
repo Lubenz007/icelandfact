@@ -6,77 +6,73 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:18",
   "sunset": "15:28",
-  "kvedja": "Góðan 17. desember, kæri lesandi! Í dag röltum við frá Róm Totila til flugmóðurskipsins Bjarna Sæmundssonar, með viðkomu hjá týndum forsætisráðherra og fána sem beið aldir undir torgi — sagan kann sannarlega að taka óvæntar beygjur.",
-  "nafnadagur": "",
+  "kvedja": "Góðan daginn, kæru lesendur! Í dag skulum við bregða okkur í gírinn á þessum dimma desemberdegi, klæða okkur vel og kafa ofan í sögubækurnar þar sem allt frá uppreisnum til skemmtilegra afmælisbarna bíður okkar. Njótið dagsins og munið að saga er alltaf í gangi!",
+  "nafnadagur": "Lazarus",
   "atburdir": [
     {
-      "ar": "546",
-      "texti": "Ostrogotar undir stjórn Totila rændu Róm eftir árslangt umsátur. Hin eilífa borg átti greinilega ekki eilífan frið."
-    },
-    {
-      "ar": "1790",
-      "texti": "Azteka-sólsteinninn var grafinn upp á Zócalo, aðaltorgi Mexíkóborgar. Hann varð síðar eitt kunnasta tákn mexíkóskrar menningar."
-    },
-    {
       "ar": "1939",
-      "texti": "Þýska beitiskipinu Graf Spee var sökkt að skipan Hans Langsdorff skipherra undan Úrúgvæ, eftir að það hafði skemmst í orrustunni við Río de la Plata."
+      "texti": "Eftir að hafa verið skemmdur íorrustunni við River Plate var þýski skemmtiferðakreillinn Graf Spee sökkt af skipstjóra sínum, Hans Langsdorff, til að koma í veg fyrir að hann lenti í höndum Úrúgvæ."
     },
     {
       "ar": "1967",
-      "texti": "Harold Holt, forsætisráðherra Ástralíu, hvarf á sundi nærri Portsea í Viktoríu. Lík hans fannst aldrei og hvarfið varð ein dularfyllsta ráðgáta ástralskra stjórnmála."
+      "texti": "Harold Holt, forsætisráðherra Ástralíu, hvarf dularfullu á sundi í úfnum sjó við Cheviot-strönd og fannst lík hans aldrei."
     },
     {
-      "ar": "2010",
-      "texti": "Túniski götusalinn Mohamed Bouazizi kveikti í sér til að mótmæla áreitni lögreglu. Örvæntingarverk hans varð kveikja túnisku byltingarinnar og Arabíska vorsins."
+      "ar": "1790",
+      "texti": "Hinn frægi asteki sólarsteinn, sem nú er eitt helsta tákn mexíkóskrar menningar, var grafinn upp á aðaltorgi Mexíkóborgar."
+    },
+    {
+      "ar": "546",
+      "texti": "Eftir árslanga umsátur náðu Ostrogotar undir stjórn Totila að ræna Rómaborg í Gótastríðunum."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1730",
-      "texti": "Henrik Ochsen var skipaður stiftamtmaður yfir Íslandi.",
-      "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1875",
-      "texti": "Fyrsta íslenska löggjöfin um ljósmæður tók gildi, mikilvægt skref í skipulagðri heilbrigðisþjónustu landsins.",
-      "landshluti": "Landið allt"
-    },
-    {
       "ar": "1970",
-      "texti": "Hafrannsóknaskipið Bjarni Sæmundsson kom til landsins og efldi rannsóknir Íslendinga á hafinu og nytjastofnum þess.",
-      "landshluti": "Landið allt"
+      "texti": "Hafrannsóknaskipið Bjarni Sæmundsson kom til landsins eftir smíði erlendis.",
+      "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1983",
-      "texti": "Íslenska kvikmyndin Skilaboð til Söndru var frumsýnd.",
+      "texti": "Hin íslenska kvikmynd Skilaboð til Söndru var frumsýnd í kvikmyndahúsum.",
       "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1985",
+      "texti": "Ný brú var opnuð á Bústaðavegi í Reykjavík yfir Kringlumýrarbraut.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1998",
+      "texti": "Jarðskjálftar fundust við Grímsvötn í Vatnajökli.",
+      "landshluti": "Suðurland"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Pope Francis",
+      "starfsgrein": "páfi kaólísku kirkjunnar",
+      "ar": "1936"
+    },
+    {
+      "nafn": "Milla Jovovich",
+      "starfsgrein": "leikkona og fyrirsæta",
+      "ar": "1975"
+    },
+    {
+      "nafn": "Sarah Paulson",
+      "starfsgrein": "leikkona",
+      "ar": "1974"
+    },
+    {
       "nafn": "Bill Pullman",
-      "starfsgrein": "bandarískur leikari",
+      "starfsgrein": "leikari",
       "ar": "1953"
     },
     {
-      "nafn": "Chelsea Manning",
-      "starfsgrein": "bandarískur uppljóstrari og fyrrverandi hermaður",
-      "ar": "1987"
-    },
-    {
-      "nafn": "Bernard Hill",
-      "starfsgrein": "enskur leikari",
-      "ar": "1944"
-    },
-    {
-      "nafn": "Armin Mueller-Stahl",
-      "starfsgrein": "þýskur leikari og listmálari",
-      "ar": "1930"
-    },
-    {
-      "nafn": "André Ayew",
-      "starfsgrein": "ganverskur knattspyrnumaður",
-      "ar": "1989"
+      "nafn": "Manny Pacquiao",
+      "starfsgrein": "hnefaleikamaður og stjórnmálamaður",
+      "ar": "1978"
     }
   ],
   "afmaeli_island": [
@@ -84,70 +80,60 @@
       "nafn": "Jón Kalman Stefánsson",
       "starfsgrein": "rithöfundur",
       "ar": "1963"
-    },
-    {
-      "nafn": "Hermanníus E. Johnson",
-      "starfsgrein": "lögfræðingur",
-      "ar": "1825"
-    },
-    {
-      "nafn": "Þorgrímur Þórðarson",
-      "starfsgrein": "læknir",
-      "ar": "1859"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða forsætisráðherra hvarf sporlaust á sundi árið 1967?",
+      "spurning": "Hvaða þjóðartákn Mexíkó, sem fannst á þessum degi árið 1790, var grafið upp í Mexíkóborg?",
       "svor": [
-        "Harold Holt",
-        "Bill Pullman",
-        "Hans Langsdorff",
-        "Antanas Smetona"
+        "Sólasteinninn",
+        "Silfurdolkurinn",
+        "Jadeskálina",
+        "Fjaðrakrúónuna"
       ],
       "rett": 0,
-      "skyring": "Harold Holt hvarf við strönd Viktoríu og fannst aldrei."
+      "skyring": "Hin frægi asteki sólarsteinn var grafinn upp á aðaltorgi Mexíkóborgar 17. desember 1790."
     },
     {
-      "spurning": "Hvaða frægi fornleifafundur kom upp úr jörðinni í Mexíkóborg árið 1790?",
+      "spurning": "Hvaða landi stýrði Harold Holt þegar hann hvarf á sundi árið 1967?",
       "svor": [
-        "Rosettusteinninn",
-        "Azteka-sólsteinninn",
-        "Víkingasverð",
-        "Terrakottahermaður"
-      ],
-      "rett": 1,
-      "skyring": "Azteka-sólsteinninn fannst á Zócalo og varð síðar þjóðþekkt menningartákn."
-    },
-    {
-      "spurning": "Hvaða íslenska hafrannsóknaskip kom til landsins árið 1970?",
-      "svor": [
-        "Óðinn",
-        "Baldur",
-        "Bjarni Sæmundsson",
-        "Gullfoss"
+        "Nýja-Sjálandi",
+        "Suður-Afríku",
+        "Ástralíu",
+        "Kanada"
       ],
       "rett": 2,
-      "skyring": "Bjarni Sæmundsson kom til landsins og hélt á vit fiskanna í nafni vísindanna."
+      "skyring": "Harold Holt var forsætisráðherra Ástralíu þegar hann hvarf dularfullu í sjóinn."
+    },
+    {
+      "spurning": "Hvaða íslenska hafrannsóknaskip kom til landsins þennan dag árið 1970?",
+      "svor": [
+        "Árni Friðriksson",
+        "Bjarni Sæmundsson",
+        "Snorri Sturluson",
+        "Jón Þorláksson"
+      ],
+      "rett": 1,
+      "skyring": "Hafrannsóknaskipið Bjarni Sæmundsson kom til landsins 17. desember 1970."
     }
   ],
-  "tonlistUSA": "Say Say Say – Paul McCartney og Michael Jackson (1983)",
-  "tonlistUK": "Only You – The Flying Pickets (1983)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Bohemian Rhapsody – Queen (1975)",
   "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "gluggaveður",
-    "skyring": "Veður sem virðist fallegt þegar horft er út um glugga en reynist óþægilegt þegar út er komið."
+    "ord": "jólatré",
+    "skyring": "Tré sem prýtt er ljósum og skrauti til hátíðarbrigða í skammdeginu."
   },
-  "vissir_thu": "Azteka-sólsteinninn er ekki sólardagatal í einföldum skilningi, heldur stórt höggmyndaverk með flókinni myndgerð úr heimsmynd Azteka.",
-  "stjornuspa": "Bogmaður, í dag skaltu stefna hátt en hafa augun opin — jafnvel Graf Spee þurfti að endurskoða siglingaráætlunina. Gömul hugmynd gæti skotið upp kollinum eins og sólsteinn á torgi, svo hafðu skófluna og húmorinn við höndina.",
+  "vissir_thu": "Asteiki sólarsteinninn sem fannst á þessum degi vegur tæplega 25 tonn og er um það bil hálfs annars metra í þvermál!",
+  "stjornuspa": "Bogmaðurinn brillerar í dag og ævintýri leynast við næsta horn, svo vertu tilbúinn í að taka stökkið! Húmorinn fleytir þér í gegnum hvaða smávægilegu hindrun sem er.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Gothic_War_army_movements_second_phase.svg/500px-Gothic_War_army_movements_second_phase.svg.png",
-    "ar": "546",
-    "texti": "Ostrogotar undir stjórn Totila rændu Róm eftir árslangt umsátur. Hin eilífa borg átti greinilega ekki eilífan frið.",
-    "heimild": "https://en.wikipedia.org/wiki/Sack_of_Rome_(546)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/500px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
+    "ar": "1939",
+    "texti": "Eftir að hafa verið skemmdur íorrustunni við River Plate var þýski skemmtiferðakreillinn Graf Spee sökkt af skipstjóra sínum, Hans Langsdorff, til að koma í veg fyrir að hann lenti í höndum Úrúgvæ.",
+    "heimild": "https://en.wikipedia.org/wiki/World_War_II",
     "breidd": 330,
-    "haed": 362
+    "haed": 225
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-17"
 }

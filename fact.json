@@ -1,136 +1,143 @@
 {
-  "date": "2026-12-16",
-  "dagur": 16,
+  "date": "2026-12-17",
+  "dagur": 17,
   "manudur": "desember",
-  "vikudagur": "Miðvikudagur",
-  "dagurArsins": 350,
-  "sunrise": "11:16",
+  "vikudagur": "Fimmtudagur",
+  "dagurArsins": 351,
+  "sunrise": "11:18",
   "sunset": "15:29",
-  "mmdd": "12-16",
+  "mmdd": "12-17",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í alveg sérstakt ferðalag um tímann þar sem við finnum bæði sætt súkkulaði í Sydney, óvæntar ritningar í dýrðlegri náttúru og jafnvel uppátæki sem gáfu börnum flogakast í Japan. Njótið dagsins og munið að sagan er aldrei leiðinleg þegar maður gæðir hana lífi!",
-  "nafnadagur": "Alfreð",
+  "kvedja": "Góðan daginn, kæru lesendur! Í dag skulum við bregða okkur í gírinn á þessum dimma desemberdegi, klæða okkur vel og kafa ofan í sögubækurnar þar sem allt frá uppreisnum til skemmtilegra afmælisbarna bíður okkar. Njótið dagsins og munið að saga er alltaf í gangi!",
+  "nafnadagur": "Lazarus",
   "atburdir": [
     {
-      "ar": "1901",
-      "texti": "Enski rithöfundurinn Beatrix Potter gaf út 250 eintök af Sögunni af Pétri kanínu á eigin kostnað eftir að nokkrir útgefendur höfðu hafnað henni."
+      "ar": "1939",
+      "texti": "Eftir að hafa verið skemmdur íorrustunni við River Plate var þýski skemmtiferðakreillinn Graf Spee sökkt af skipstjóra sínum, Hans Langsdorff, til að koma í veg fyrir að hann lenti í höndum Úrúgvæ."
     },
     {
-      "ar": "1689",
-      "texti": "Enska þingið samþykkti mannréttindayfirlýsinguna (Bill of Rights) sem setti grunn að borgaralegum réttindum og hafði gríðarleg áhrif á heimsvísu."
+      "ar": "1967",
+      "texti": "Harold Holt, forsætisráðherra Ástralíu, hvarf dularfullu á sundi í úfnum sjó við Cheviot-strönd og fannst lík hans aldrei."
     },
     {
-      "ar": "1997",
-      "texti": "Teiknimyndaþátturinn Pokémon olli því að 685 börn fengu flogakast í Japan vegna leifturljósa í þættinum."
+      "ar": "1790",
+      "texti": "Hinn frægi asteki sólarsteinn, sem nú er eitt helsta tákn mexíkóskrar menningar, var grafinn upp á aðaltorgi Mexíkóborgar."
     },
     {
-      "ar": "1893",
-      "texti": "Nýja heims sinfónía hinna tékkneska tónskálds Antonín Dvořák var frumflutt í Carnegie Hall í New York."
-    },
-    {
-      "ar": "1707",
-      "texti": "Síðasta skráða eldgos Fuji-fjalls í Japan átti sér stað og spjó út miklumagni af ösku."
+      "ar": "546",
+      "texti": "Eftir árslanga umsátur náðu Ostrogotar undir stjórn Totila að ræna Rómaborg í Gótastríðunum."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1916",
-      "texti": "Framsóknarflokkurinn var stofnaður á Íslandi.",
-      "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1917",
-      "texti": "Í Stykkishólmi mældist loftþrýstingur 1054,2 millibör, sem er einn hæsti mældur loftþrýstingur á Íslandi.",
-      "landshluti": "Vesturland"
-    },
-    {
-      "ar": "1942",
-      "texti": "Utanþingsstjórn undir forsæti Björns Þórðarsonar tók við völdum á Íslandi.",
-      "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1963",
-      "texti": "Kópavogskirkja var vígð af Sigurbirni Einarssyni.",
+      "ar": "1970",
+      "texti": "Hafrannsóknaskipið Bjarni Sæmundsson kom til landsins eftir smíði erlendis.",
       "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1983",
+      "texti": "Hin íslenska kvikmynd Skilaboð til Söndru var frumsýnd í kvikmyndahúsum.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1985",
+      "texti": "Ný brú var opnuð á Bústaðavegi í Reykjavík yfir Kringlumýrarbraut.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1998",
+      "texti": "Jarðskjálftar fundust við Grímsvötn í Vatnajökli.",
+      "landshluti": "Suðurland"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Jane Austen",
-      "starfsgrein": "rithöfundur",
-      "ar": "1775"
+      "nafn": "Pope Francis",
+      "starfsgrein": "páfi kaólísku kirkjunnar",
+      "ar": "1936"
     },
     {
-      "nafn": "Ludwig van Beethoven",
-      "starfsgrein": "tónskáld",
-      "ar": "1770"
+      "nafn": "Milla Jovovich",
+      "starfsgrein": "leikkona og fyrirsæta",
+      "ar": "1975"
     },
     {
-      "nafn": "Arthur C. Clarke",
-      "starfsgrein": "vísindaskáldsagnahöfundur",
-      "ar": "1917"
+      "nafn": "Sarah Paulson",
+      "starfsgrein": "leikkona",
+      "ar": "1974"
     },
     {
-      "nafn": "Benny Andersson",
-      "starfsgrein": "tónlistarmaður",
-      "ar": "1946"
+      "nafn": "Bill Pullman",
+      "starfsgrein": "leikari",
+      "ar": "1953"
+    },
+    {
+      "nafn": "Manny Pacquiao",
+      "starfsgrein": "hnefaleikamaður og stjórnmálamaður",
+      "ar": "1978"
     }
   ],
-  "afmaeli_island": [],
+  "afmaeli_island": [
+    {
+      "nafn": "Jón Kalman Stefánsson",
+      "starfsgrein": "rithöfundur",
+      "ar": "1963"
+    }
+  ],
   "spurningar": [
     {
-      "spurning": "Hvaða heimsfrægi rithöfundur gaf út Söguna af Pétri kanínu árið 1901 eftir að hafa fengið höfnun frá fjölmörgum útgefendum?",
+      "spurning": "Hvaða þjóðartákn Mexíkó, sem fannst á þessum degi árið 1790, var grafið upp í Mexíkóborg?",
       "svor": [
-        "J.K. Rowling",
-        "Beatrix Potter",
-        "Agatha Christie",
-        "Virginia Woolf"
-      ],
-      "rett": 1,
-      "skyring": "Beatrix Potter gaf söguna út sjálf í 250 eintökum áður en hún varð metsölubók."
-    },
-    {
-      "spurning": "Í hvaða íslenska bæ mældist einn hæsti loftþrýstingur Íslandssögunnar (1054,2 millibör) þann 16. desember 1917?",
-      "svor": [
-        "Akureyri",
-        "Ísafjörður",
-        "Stykkishólmur",
-        "Reykjavík"
-      ],
-      "rett": 2,
-      "skyring": "Þessi sögulegi loftþrýstingur mældist í Stykkishólmi."
-    },
-    {
-      "spurning": "Hvaða stóra tónverk eftir Antonín Dvořák var frumflutt í Carnegie Hall í New York 16. desember 1893?",
-      "svor": [
-        "Nýja heims sinfónían",
-        "Slavneskir dansar",
-        "Sellókonsertinn",
-        "Sinfónía nr. 9"
+        "Sólasteinninn",
+        "Silfurdolkurinn",
+        "Jadeskálina",
+        "Fjaðrakrúónuna"
       ],
       "rett": 0,
-      "skyring": "Nýja heims sinfónían var frumflutt þar við geysilegar vinsældir."
+      "skyring": "Hin frægi asteki sólarsteinn var grafinn upp á aðaltorgi Mexíkóborgar 17. desember 1790."
+    },
+    {
+      "spurning": "Hvaða landi stýrði Harold Holt þegar hann hvarf á sundi árið 1967?",
+      "svor": [
+        "Nýja-Sjálandi",
+        "Suður-Afríku",
+        "Ástralíu",
+        "Kanada"
+      ],
+      "rett": 2,
+      "skyring": "Harold Holt var forsætisráðherra Ástralíu þegar hann hvarf dularfullu í sjóinn."
+    },
+    {
+      "spurning": "Hvaða íslenska hafrannsóknaskip kom til landsins þennan dag árið 1970?",
+      "svor": [
+        "Árni Friðriksson",
+        "Bjarni Sæmundsson",
+        "Snorri Sturluson",
+        "Jón Þorláksson"
+      ],
+      "rett": 1,
+      "skyring": "Hafrannsóknaskipið Bjarni Sæmundsson kom til landsins 17. desember 1970."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
   "tonlistUK": "Bohemian Rhapsody – Queen (1975)",
   "bio": "The Lord of the Rings: The Return of the King (2003)",
   "ord_dagsins": {
-    "ord": "Jólaskap",
-    "skyring": "Sá andlegur undirbúningur eða gleði sem fylgir aðventunni og jólunum."
+    "ord": "jólatré",
+    "skyring": "Tré sem prýtt er ljósum og skrauti til hátíðarbrigða í skammdeginu."
   },
-  "vissir_thu": "Fjallið Fuji í Japan gaus síðast þann 16. desember árið 1707 og hefur verið friðsælt síðan þá.",
-  "stjornuspa": "Bogmaðurinn getur átt von á óvæntum gleðitíðindum í dag sem munu hita skrokkinn í vetrarkuldanum. Hafðu hugann opinn fyrir nýjum og skemmtilegum uppátækjum!",
+  "vissir_thu": "Asteiki sólarsteinninn sem fannst á þessum degi vegur tæplega 25 tonn og er um það bil hálfs annars metra í þvermál!",
+  "stjornuspa": "Bogmaðurinn brillerar í dag og ævintýri leynast við næsta horn, svo vertu tilbúinn í að taka stökkið! Húmorinn fleytir þér í gegnum hvaða smávægilegu hindrun sem er.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Beatrix_Potter_by_King_cropped.jpg/500px-Beatrix_Potter_by_King_cropped.jpg",
-    "ar": "1901",
-    "texti": "Enski rithöfundurinn Beatrix Potter gaf út 250 eintök af Sögunni af Pétri kanínu á eigin kostnað eftir að nokkrir útgefendur höfðu hafnað henni.",
-    "heimild": "https://en.wikipedia.org/wiki/Beatrix_Potter",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/500px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
+    "ar": "1939",
+    "texti": "Eftir að hafa verið skemmdur íorrustunni við River Plate var þýski skemmtiferðakreillinn Graf Spee sökkt af skipstjóra sínum, Hans Langsdorff, til að koma í veg fyrir að hann lenti í höndum Úrúgvæ.",
+    "heimild": "https://en.wikipedia.org/wiki/World_War_II",
     "breidd": 330,
-    "haed": 717
+    "haed": 225
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-16",
+  "uppfaert": "2026-12-17",
   "verdlag": "Árið 1988 kostaði eintak af Morgunblaðinu um 70 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 6.2-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
