@@ -1,143 +1,148 @@
 {
-  "date": "2026-12-17",
-  "dagur": 17,
+  "date": "2026-12-18",
+  "dagur": 18,
   "manudur": "desember",
-  "vikudagur": "Fimmtudagur",
-  "dagurArsins": 351,
-  "sunrise": "11:18",
+  "vikudagur": "Föstudagur",
+  "dagurArsins": 352,
+  "sunrise": "11:19",
   "sunset": "15:29",
-  "mmdd": "12-17",
+  "mmdd": "12-18",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan daginn, kæru lesendur! Í dag skulum við bregða okkur í gírinn á þessum dimma desemberdegi, klæða okkur vel og kafa ofan í sögubækurnar þar sem allt frá uppreisnum til skemmtilegra afmælisbarna bíður okkar. Njótið dagsins og munið að saga er alltaf í gangi!",
-  "nafnadagur": "Lazarus",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við leggja land undir fót, kíkja á hvenær Brad Pitt leit dagsins ljós og athuga hvort skýin ætli að leyfa okkur að njóta dagsins í botn. Njótið dagsins og gleymið því ekki að saga okkar er full af óvæntum uppákomum!",
+  "nafnadagur": "Grímur",
   "atburdir": [
     {
-      "ar": "1939",
-      "texti": "Eftir að hafa verið skemmdur íorrustunni við River Plate var þýski skemmtiferðakreillinn Graf Spee sökkt af skipstjóra sínum, Hans Langsdorff, til að koma í veg fyrir að hann lenti í höndum Úrúgvæ."
+      "ar": "1969",
+      "texti": "Sjötta James Bond myndin, On Her Majesty's Secret Service, var frumsýnd í London með George Lazenby í hlutverkinjósnarans."
     },
     {
-      "ar": "1967",
-      "texti": "Harold Holt, forsætisráðherra Ástralíu, hvarf dularfullu á sundi í úfnum sjó við Cheviot-strönd og fannst lík hans aldrei."
+      "ar": "1958",
+      "texti": "Bandaríkin skutu á loft SCORE, sem var fyrsta fjarskiptagervihnöttur í heimi."
     },
     {
-      "ar": "1790",
-      "texti": "Hinn frægi asteki sólarsteinn, sem nú er eitt helsta tákn mexíkóskrar menningar, var grafinn upp á aðaltorgi Mexíkóborgar."
+      "ar": "1932",
+      "texti": "Fyrsti úrslitaleikurinn í sögu NFL-deildarinnar fór fram innandyra í Chicago, þar sem Chicago Bears sigraði Portsmouth Spartans."
     },
     {
-      "ar": "546",
-      "texti": "Eftir árslanga umsátur náðu Ostrogotar undir stjórn Totila að ræna Rómaborg í Gótastríðunum."
+      "ar": "1996",
+      "texti": "Skólaráðið í Oakland í Kaliforníu samþykkti umdeilda ályktun um að viðurkenna afrísk-amerískan mállýsku sem sjálfstætt tungumál."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1970",
-      "texti": "Hafrannsóknaskipið Bjarni Sæmundsson kom til landsins eftir smíði erlendis.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1836",
+      "texti": "Bærinn á Norðureyri við Súgandafjörð fór í spón í snjóflóði og fórst þar fólk, en staðurinn hefur oft orðið fyrir snjóflóðum.",
+      "landshluti": "Vestfirðir"
     },
     {
-      "ar": "1983",
-      "texti": "Hin íslenska kvikmynd Skilaboð til Söndru var frumsýnd í kvikmyndahúsum.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1985",
-      "texti": "Ný brú var opnuð á Bústaðavegi í Reykjavík yfir Kringlumýrarbraut.",
+      "ar": "1982",
+      "texti": "Hin ástsæla kvikmynd Með allt á hreinu eftir Stuðmenn var frumsýnd við mikinn fögnuður.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1998",
-      "texti": "Jarðskjálftar fundust við Grímsvötn í Vatnajökli.",
+      "texti": "Eldgos hófst í Grímsvötnum og var þetta í fyrsta sinn sem vísindamenn gátu fylgst beint með gosi undir stórum jökli.",
       "landshluti": "Suðurland"
+    },
+    {
+      "ar": "2020",
+      "texti": "Mörg hús eyðilögðust þegar miklar skriður féllu á Seyðisfjörð eftir langvinnar og miklar rigningar.",
+      "landshluti": "Austurland"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Pope Francis",
-      "starfsgrein": "páfi kaólísku kirkjunnar",
-      "ar": "1936"
+      "nafn": "Brad Pitt",
+      "starfsgrein": "Leikari",
+      "ar": "1963"
     },
     {
-      "nafn": "Milla Jovovich",
-      "starfsgrein": "leikkona og fyrirsæta",
-      "ar": "1975"
+      "nafn": "Steven Spielberg",
+      "starfsgrein": "Leikstjóri",
+      "ar": "1946"
     },
     {
-      "nafn": "Sarah Paulson",
-      "starfsgrein": "leikkona",
-      "ar": "1974"
+      "nafn": "Billie Eilish",
+      "starfsgrein": "Söngkona",
+      "ar": "2001"
     },
     {
-      "nafn": "Bill Pullman",
-      "starfsgrein": "leikari",
-      "ar": "1953"
-    },
-    {
-      "nafn": "Manny Pacquiao",
-      "starfsgrein": "hnefaleikamaður og stjórnmálamaður",
-      "ar": "1978"
+      "nafn": "Christina Aguilera",
+      "starfsgrein": "Söngkona",
+      "ar": "1980"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Jón Kalman Stefánsson",
-      "starfsgrein": "rithöfundur",
-      "ar": "1963"
+      "nafn": "Þóra Melsteð",
+      "starfsgrein": "Skólastjóri og stofnandi",
+      "ar": "1823"
+    },
+    {
+      "nafn": "Vilhjálmur Egilsson",
+      "starfsgrein": "Stjórnmálamaður og hagfræðingur",
+      "ar": "1952"
+    },
+    {
+      "nafn": "Gísli Óskarsson",
+      "starfsgrein": "Líffræðingur",
+      "ar": "1949"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða þjóðartákn Mexíkó, sem fannst á þessum degi árið 1790, var grafið upp í Mexíkóborg?",
+      "spurning": "Hvaða James Bond mynd var frumsýnd 18. desember 1969?",
       "svor": [
-        "Sólasteinninn",
-        "Silfurdolkurinn",
-        "Jadeskálina",
-        "Fjaðrakrúónuna"
-      ],
-      "rett": 0,
-      "skyring": "Hin frægi asteki sólarsteinn var grafinn upp á aðaltorgi Mexíkóborgar 17. desember 1790."
-    },
-    {
-      "spurning": "Hvaða landi stýrði Harold Holt þegar hann hvarf á sundi árið 1967?",
-      "svor": [
-        "Nýja-Sjálandi",
-        "Suður-Afríku",
-        "Ástralíu",
-        "Kanada"
-      ],
-      "rett": 2,
-      "skyring": "Harold Holt var forsætisráðherra Ástralíu þegar hann hvarf dularfullu í sjóinn."
-    },
-    {
-      "spurning": "Hvaða íslenska hafrannsóknaskip kom til landsins þennan dag árið 1970?",
-      "svor": [
-        "Árni Friðriksson",
-        "Bjarni Sæmundsson",
-        "Snorri Sturluson",
-        "Jón Þorláksson"
+        "Goldfinger",
+        "On Her Majesty's Secret Service",
+        "Diamonds Are Forever",
+        "Live and Let Die"
       ],
       "rett": 1,
-      "skyring": "Hafrannsóknaskipið Bjarni Sæmundsson kom til landsins 17. desember 1970."
+      "skyring": "Þetta var sjötta Bond-myndin og sú eina þar sem George Lazenby fór með aðalhlutverkið."
+    },
+    {
+      "spurning": "Hvaða íslenska kvikmynd var frumsýnd á þessum degi árið 1982?",
+      "svor": [
+        "Land og synir",
+        "Með allt á hreinu",
+        "Hrafninn flýgur",
+        "Skytturnar"
+      ],
+      "rett": 1,
+      "skyring": "Stuðmenn slógu alveg í gegn með þessari sígildu gamanmynd."
+    },
+    {
+      "spurning": "Á hvaða stað á Íslandi féll stórt snjóflóð á þessum degi árið 1836?",
+      "svor": [
+        "Norðureyri við Súgandafjörð",
+        "Seyðisfirði",
+        "Neskaupstað",
+        "Flateyri"
+      ],
+      "rett": 0,
+      "skyring": "Bærinn á Norðureyri við Súgandafjörð var þá þurrkaður út af snjóflóði."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Bohemian Rhapsody – Queen (1975)",
-  "bio": "The Lord of the Rings: The Return of the King (2003)",
+  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
+  "bio": "Star Wars: The Force Awakens (2015)",
   "ord_dagsins": {
-    "ord": "jólatré",
-    "skyring": "Tré sem prýtt er ljósum og skrauti til hátíðarbrigða í skammdeginu."
+    "ord": "Jólatré",
+    "skyring": "Skreytt tré sem sett er upp á heimilum í tengslum við jólahátíðina."
   },
-  "vissir_thu": "Asteiki sólarsteinninn sem fannst á þessum degi vegur tæplega 25 tonn og er um það bil hálfs annars metra í þvermál!",
-  "stjornuspa": "Bogmaðurinn brillerar í dag og ævintýri leynast við næsta horn, svo vertu tilbúinn í að taka stökkið! Húmorinn fleytir þér í gegnum hvaða smávægilegu hindrun sem er.",
+  "vissir_thu": "Að fyrsti fjarskiptagervihnöttur heims, SCORE, sendi út jólakveðju frá Eisenhower Bandaríkjaforseta árið 1958.",
+  "stjornuspa": "Bogmaðurinn fær nú tækifæri til að ljúka gömlum málum með glæsibrag áður en hátíðarnar skella á. Farðu varlega í að lofa öllu í einu, en njóttu þess að geisla af orku!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/500px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg",
-    "ar": "1939",
-    "texti": "Eftir að hafa verið skemmdur íorrustunni við River Plate var þýski skemmtiferðakreillinn Graf Spee sökkt af skipstjóra sínum, Hans Langsdorff, til að koma í veg fyrir að hann lenti í höndum Úrúgvæ.",
-    "heimild": "https://en.wikipedia.org/wiki/World_War_II",
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f3/On_Her_Majesty%27s_Secret_Service_-_UK_cinema_poster.jpg/330px-On_Her_Majesty%27s_Secret_Service_-_UK_cinema_poster.jpg",
+    "ar": "1969",
+    "texti": "Sjötta James Bond myndin, On Her Majesty's Secret Service, var frumsýnd í London með George Lazenby í hlutverkinjósnarans.",
+    "heimild": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
     "breidd": 330,
-    "haed": 225
+    "haed": 251
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-17",
+  "uppfaert": "2026-12-18",
   "verdlag": "Árið 1988 kostaði eintak af Morgunblaðinu um 70 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 6.2-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
