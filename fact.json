@@ -1,148 +1,157 @@
 {
-  "date": "2026-12-18",
-  "dagur": 18,
+  "date": "2026-12-19",
+  "dagur": 19,
   "manudur": "desember",
-  "vikudagur": "Föstudagur",
-  "dagurArsins": 352,
-  "sunrise": "11:19",
+  "vikudagur": "Laugardagur",
+  "dagurArsins": 353,
+  "sunrise": "11:20",
   "sunset": "15:29",
-  "mmdd": "12-18",
+  "mmdd": "12-19",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við leggja land undir fót, kíkja á hvenær Brad Pitt leit dagsins ljós og athuga hvort skýin ætli að leyfa okkur að njóta dagsins í botn. Njótið dagsins og gleymið því ekki að saga okkar er full af óvæntum uppákomum!",
-  "nafnadagur": "Grímur",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við leggja land undir fót, kíkja á stjörnurnar og kafa ofan í söguna með góðri bók eða bíómynd í farteskinu. Njótið dagsins í botn, gleymið ekki að brosa út í annað og munið að saga dagsins er alltaf skemmtilegri en danskt prump.",
+  "nafnadagur": "Bragi",
   "atburdir": [
     {
-      "ar": "1969",
-      "texti": "Sjötta James Bond myndin, On Her Majesty's Secret Service, var frumsýnd í London með George Lazenby í hlutverkinjósnarans."
+      "ar": "1843",
+      "texti": "Hin sígilda jólasaga Charles Dickens um hinn nískulega Ebenezer Scrooge, Jóladraumur eða A Christmas Carol, kom út og sneri lífi margra á botn og hvolf."
     },
     {
-      "ar": "1958",
-      "texti": "Bandaríkin skutu á loft SCORE, sem var fyrsta fjarskiptagervihnöttur í heimi."
+      "ar": "1983",
+      "texti": "Hið eftirsótta Jules Rimet-bikar, sem veittur var sigurvegurum heimsmeistaramótsins í knattspyrnu, var hnuplað úr skrifstofum knattspyrnusambands Brasilíu."
     },
     {
-      "ar": "1932",
-      "texti": "Fyrsti úrslitaleikurinn í sögu NFL-deildarinnar fór fram innandyra í Chicago, þar sem Chicago Bears sigraði Portsmouth Spartans."
+      "ar": "1984",
+      "texti": "Kína og Bretland undirrituðu sögulega yfirlýsingu um að yfirráð yfir Hong Kong skyldu færð yfir til Kína árið 1997."
     },
     {
-      "ar": "1996",
-      "texti": "Skólaráðið í Oakland í Kaliforníu samþykkti umdeilda ályktun um að viðurkenna afrísk-amerískan mállýsku sem sjálfstætt tungumál."
+      "ar": "1997",
+      "texti": "Kvikmyndin Titanic var frumsýnd í Bandaríkjunum og sigldi síðan beint inn á topp yfir tekjuhæstu myndir allra tíma."
+    },
+    {
+      "ar": "2013",
+      "texti": "Geimgeimferðastofnun Evrópu skaut á loft geimfarinu Gaiu með það stórkostlega markmið að búa til nákvæmasta stjörnuskrá sem sögur fara af."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1836",
-      "texti": "Bærinn á Norðureyri við Súgandafjörð fór í spón í snjóflóði og fórst þar fólk, en staðurinn hefur oft orðið fyrir snjóflóðum.",
-      "landshluti": "Vestfirðir"
+      "ar": "1901",
+      "texti": "Stórbruni varð á Akureyri þar sem tólf hús brunnu til grunns og um fimmtug manneskja varð heimilislaus í kalda vetrarveðri.",
+      "landshluti": "Norðurland"
     },
     {
-      "ar": "1982",
-      "texti": "Hin ástsæla kvikmynd Með allt á hreinu eftir Stuðmenn var frumsýnd við mikinn fögnuður.",
+      "ar": "1943",
+      "texti": "B-25-sprengjuflugvél lenti á hvolfi skammt sunnan við Grandaveginn í Reykjavík í aðflugi að flugvellinum í Vatnsmýrinni.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1998",
-      "texti": "Eldgos hófst í Grímsvötnum og var þetta í fyrsta sinn sem vísindamenn gátu fylgst beint með gosi undir stórum jökli.",
-      "landshluti": "Suðurland"
+      "ar": "1967",
+      "texti": "Lögræðisaldur á Íslandi var lækkaður úr 21 ári í 20 ár.",
+      "landshluti": "Landið allt"
     },
     {
-      "ar": "2020",
-      "texti": "Mörg hús eyðilögðust þegar miklar skriður féllu á Seyðisfjörð eftir langvinnar og miklar rigningar.",
-      "landshluti": "Austurland"
+      "ar": "1996",
+      "texti": "Ísland og Noregur undirrituðu Schengensamninginn og opnuðu þannig á nýja vídd í ferðalögum landsmanna.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Brad Pitt",
-      "starfsgrein": "Leikari",
-      "ar": "1963"
+      "nafn": "Édith Piaf",
+      "starfsgrein": "frönsk söngkona",
+      "ar": "1915"
     },
     {
-      "nafn": "Steven Spielberg",
-      "starfsgrein": "Leikstjóri",
-      "ar": "1946"
+      "nafn": "Leoníd Bresnjev",
+      "starfsgrein": "sovéskur stjórnmálamaður",
+      "ar": "1906"
     },
     {
-      "nafn": "Billie Eilish",
-      "starfsgrein": "Söngkona",
-      "ar": "2001"
-    },
-    {
-      "nafn": "Christina Aguilera",
-      "starfsgrein": "Söngkona",
+      "nafn": "Jake Gyllenhaal",
+      "starfsgrein": "bandarískur leikari",
       "ar": "1980"
+    },
+    {
+      "nafn": "Alyssa Milano",
+      "starfsgrein": "bandarísk leikkona",
+      "ar": "1972"
+    },
+    {
+      "nafn": "Karim Benzema",
+      "starfsgrein": "franskur knattspyrnumaður",
+      "ar": "1987"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Þóra Melsteð",
-      "starfsgrein": "Skólastjóri og stofnandi",
-      "ar": "1823"
+      "nafn": "Alfreð Flóki",
+      "starfsgrein": "myndlistarmaður",
+      "ar": "1938"
     },
     {
-      "nafn": "Vilhjálmur Egilsson",
-      "starfsgrein": "Stjórnmálamaður og hagfræðingur",
-      "ar": "1952"
+      "nafn": "Jón Júlíusson",
+      "starfsgrein": "leikari",
+      "ar": "1942"
     },
     {
-      "nafn": "Gísli Óskarsson",
-      "starfsgrein": "Líffræðingur",
-      "ar": "1949"
+      "nafn": "Kristín Gústavsdóttir",
+      "starfsgrein": "félagsráðgjafi",
+      "ar": "1936"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða James Bond mynd var frumsýnd 18. desember 1969?",
+      "spurning": "Hvaða sígildu jólasögu eftir Charles Dickens var gefin út þennan dag árið 1843?",
       "svor": [
-        "Goldfinger",
-        "On Her Majesty's Secret Service",
-        "Diamonds Are Forever",
-        "Live and Let Die"
-      ],
-      "rett": 1,
-      "skyring": "Þetta var sjötta Bond-myndin og sú eina þar sem George Lazenby fór með aðalhlutverkið."
-    },
-    {
-      "spurning": "Hvaða íslenska kvikmynd var frumsýnd á þessum degi árið 1982?",
-      "svor": [
-        "Land og synir",
-        "Með allt á hreinu",
-        "Hrafninn flýgur",
-        "Skytturnar"
-      ],
-      "rett": 1,
-      "skyring": "Stuðmenn slógu alveg í gegn með þessari sígildu gamanmynd."
-    },
-    {
-      "spurning": "Á hvaða stað á Íslandi féll stórt snjóflóð á þessum degi árið 1836?",
-      "svor": [
-        "Norðureyri við Súgandafjörð",
-        "Seyðisfirði",
-        "Neskaupstað",
-        "Flateyri"
+        "Jóladraumur (A Christmas Carol)",
+        "Litlu konurnar",
+        "Hringadríttssaga",
+        "Oliver Twist"
       ],
       "rett": 0,
-      "skyring": "Bærinn á Norðureyri við Súgandafjörð var þá þurrkaður út af snjóflóði."
+      "skyring": "Sagan um Ebenezer Scrooge og draugana þrjá kom út 19. desember 1843."
+    },
+    {
+      "spurning": "Hvaða stóra kvikmynd var frumsýnd í Bandaríkjunum 19. desember 1997?",
+      "svor": [
+        "Jurassic Park",
+        "Titanic",
+        "Avatar",
+        "Star Wars"
+      ],
+      "rett": 1,
+      "skyring": "Titanic sigldi inn á kvikmyndahús í Bandaríkjunum þennan dag árið 1997."
+    },
+    {
+      "spurning": "Hvaða ár var lögræðisaldur á Íslandi lækkaður úr 21 ári í 20 ár þennan sama dag?",
+      "svor": [
+        "1944",
+        "1955",
+        "1967",
+        "1981"
+      ],
+      "rett": 2,
+      "skyring": "Það gerðist árið 1967, áður en hann var síðar lækkaður enn frekar."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Star Wars: The Force Awakens (2015)",
+  "tonlistUK": "Stay Another Day – East 17 (1994)",
+  "bio": "Titanic (1997)",
   "ord_dagsins": {
     "ord": "Jólatré",
-    "skyring": "Skreytt tré sem sett er upp á heimilum í tengslum við jólahátíðina."
+    "skyring": "Grænt tré sem prýtt er ljósum og skrauti innanhúss yfir jólin."
   },
-  "vissir_thu": "Að fyrsti fjarskiptagervihnöttur heims, SCORE, sendi út jólakveðju frá Eisenhower Bandaríkjaforseta árið 1958.",
-  "stjornuspa": "Bogmaðurinn fær nú tækifæri til að ljúka gömlum málum með glæsibrag áður en hátíðarnar skella á. Farðu varlega í að lofa öllu í einu, en njóttu þess að geisla af orku!",
+  "vissir_thu": "Að tölvan sem stýrði geimfarinu Gaiu þarf að þola gífurlegan kulda og geimgeislun til að skrá milljarða stjarna í vetrarbrautinni okkar.",
+  "stjornuspa": "Bogmaðurinn fær nú aldeilis vind í seglin og gæti rekist á óvæntan gleðigjafa rétt fyrir jól. Vertu óhræddur við að taka stökkið, því heppnin er með þér í liði!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f3/On_Her_Majesty%27s_Secret_Service_-_UK_cinema_poster.jpg/330px-On_Her_Majesty%27s_Secret_Service_-_UK_cinema_poster.jpg",
-    "ar": "1969",
-    "texti": "Sjötta James Bond myndin, On Her Majesty's Secret Service, var frumsýnd í London með George Lazenby í hlutverkinjósnarans.",
-    "heimild": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(film)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Charles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg/500px-Charles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg",
+    "ar": "1843",
+    "texti": "Hin sígilda jólasaga Charles Dickens um hinn nískulega Ebenezer Scrooge, Jóladraumur eða A Christmas Carol, kom út og sneri lífi margra á botn og hvolf.",
+    "heimild": "https://en.wikipedia.org/wiki/A_Christmas_Carol",
     "breidd": 330,
-    "haed": 251
+    "haed": 504
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-18",
-  "verdlag": "Árið 1988 kostaði eintak af Morgunblaðinu um 70 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 6.2-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-19",
+  "verdlag": "Árið 1982 kostaði eintak af Morgunblaðinu um 8 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 36-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
