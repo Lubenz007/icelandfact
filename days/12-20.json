@@ -6,148 +6,148 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:21",
   "sunset": "15:28",
-  "kvedja": "Góðan 20. desember! Í dag ber sagan okkur frá mongólskum sendimönnum og fyrstu kjarnorkuknúnu ljósaperunum til útvarpsins í Hafnarstræti—óvenjuleg dagskrá, jafnvel á mælikvarða Ríkisútvarpsins. Kveiktu ljós í skammdeginu og njóttu dagsins með dálitlu sögulegu glotti.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Hér er Sagnfræðingurinn mættur með piparkökuna í annarri og sögubókina í hinni, til að gera þennan 20. desember að degi sem seint mun gleymast. Njótið dagsins og gleðileg jólhátíð!",
+  "nafnadagur": "Þorlákur",
   "atburdir": [
     {
-      "ar": "1248",
-      "texti": "Loðvík 9. Frakkakonungur hitti tvo sendimenn Mongólaveldisins á leið sinni í sjöundu krossferðina og kannaði möguleika á bandalagi. Þar mættust tveir býsna ólíkir heimar við sama samningaborð."
-    },
-    {
-      "ar": "1852",
-      "texti": "Breskar hersveitir undir stjórn George Cathcart sigruðu sveitir Basuto og Taung í orrustunni við Berea, þar sem nú er Lesótó. Í kjölfarið bauð Moshoeshoe 1. konungur frið."
-    },
-    {
-      "ar": "1951",
-      "texti": "Experimental Breeder Reactor I í Idaho varð fyrsta kjarnorkuver heims til að framleiða rafmagn þegar því tókst að lýsa upp fjórar 200 vatta ljósaperur. Smávægilegt fyrir raforkukerfi, en stórt stökk fyrir orkúsöguna."
-    },
-    {
-      "ar": "1987",
-      "texti": "Farþegaskipið MV Doña Paz sökk eftir árekstur við olíuflutningaskip á Tablas-sundi á Filippseyjum. Talið er að 4.385 manns hafi farist í mannskæðasta sjóslysi friðartíma."
+      "ar": "2007",
+      "texti": "Málverk eftir Pablo Picasso, Portrait of Suzanne Bloch, var stolið úr listasafninu í São Paulo en það fannst aftur um þremur vikum síðar."
     },
     {
       "ar": "1999",
-      "texti": "Portúgal afhenti Kína fullveldið yfir Maká, sem Portúgalar höfðu stjórnað frá miðri 16. öld. Þar lauk aldagömlum kafla í sögu evrópskrar nýlendustjórnar í Asíu."
+      "texti": "Portúgal afhenti Kína yfirráð yfir Maká, en Portúgalar höfðu stýrt svæðinu frá því um miðbik 16. aldar."
+    },
+    {
+      "ar": "1995",
+      "texti": "Flugvél American Airlines flug 965 hrapaði á fjall í Kólumbíu með þeim afleiðingum að 159 manns létu lífið."
+    },
+    {
+      "ar": "1951",
+      "texti": "Tilraunakjarnorkuverið EBR-I í Idaho varð fyrsta kjarnorkuver heims til að framleiða rafmagn, nóg til að kveikja á fjórum 200 watta perum."
+    },
+    {
+      "ar": "1940",
+      "texti": "Ofurhetjan Captain America birtist í fyrsta sinn á prenti í teiknimisbókinni Captain America Comics #1."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1904",
-      "texti": "Íþróttafélagið Höfrungur var stofnað á Þingeyri.",
-      "landshluti": "Vestfirðir"
-    },
-    {
       "ar": "1930",
-      "texti": "Ríkisútvarpið tók til starfa í Reykjavík, fyrst í leiguhúsnæði hjá versluninni Edinborg í Hafnarstræti. Landsmenn fengu þar með nýjan samferðamann í stofuna.",
+      "texti": "Ríkisútvarpið tók til starfa í Reykjavík og var fyrst til húsa hjá versluninni Edinborg við Hafnarstræti.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1930",
-      "texti": "Landspítalinn tók til starfa í Reykjavík og markaði tímamót í íslenskri heilbrigðisþjónustu.",
+      "texti": "Landspítalinn tók formlega til starfa.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1974",
-      "texti": "Tvö snjóflóð féllu í Neskaupstað og tólf manns fórust. Atburðurinn er meðal þyngstu áfallanna í sögu bæjarins.",
+      "texti": "Tvö mannskæð snjóflóð féllu í Neskaupstað þar sem tólf manns fórust.",
       "landshluti": "Austurland"
+    },
+    {
+      "ar": "1975",
+      "texti": "Kröflueldar hófust með hraungosi á sprungu við Leirhnjúk.",
+      "landshluti": "Norðurland"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Kylian Mbappé",
+      "starfsgrein": "franskur knattspyrnumaður",
+      "ar": "1998"
+    },
+    {
+      "nafn": "Jonah Hill",
+      "starfsgrein": "bandarískur leikari",
+      "ar": "1983"
+    },
+    {
+      "nafn": "JoJo",
+      "starfsgrein": "bandarísk söngkona",
+      "ar": "1990"
+    },
+    {
       "nafn": "Alan Parsons",
-      "starfsgrein": "hljómborðsleikari og tónlistarframleiðandi",
+      "starfsgrein": "enskur tónlistarmaður og upptökustjóri",
       "ar": "1948"
     },
     {
-      "nafn": "Alain de Botton",
-      "starfsgrein": "heimspekingur og rithöfundur",
-      "ar": "1969"
-    },
-    {
-      "nafn": "Andrea Belotti",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "1993"
-    },
-    {
-      "nafn": "Anita Ward",
-      "starfsgrein": "diskó- og R&B-söngkona",
-      "ar": "1956"
-    },
-    {
-      "nafn": "Branch Rickey",
-      "starfsgrein": "hafnaboltamaður og stjórnandi",
-      "ar": "1881"
+      "nafn": "Uri Geller",
+      "starfsgrein": "sjónhverfingamaður",
+      "ar": "1946"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Sunna Borg",
-      "starfsgrein": "leikkona",
-      "ar": "1946"
-    },
-    {
       "nafn": "Jón Baldvinsson",
-      "starfsgrein": "stjórnmálamaður",
+      "starfsgrein": "stjórnmálamaður og verkalýðsforingi",
       "ar": "1882"
     },
     {
       "nafn": "Pétur Bürcher",
       "starfsgrein": "biskup",
       "ar": "1945"
+    },
+    {
+      "nafn": "Sunna Borg",
+      "starfsgrein": "leikkona",
+      "ar": "1946"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvað tókst fyrsta rafmagnsframleiðandi kjarnorkuverinu að lýsa upp árið 1951?",
+      "spurning": "Hvaða ár tók Ríkisútvarpið (RÚV) til starfa í Reykjavík?",
       "svor": [
-        "Fjórar 200 vatta ljósaperur",
-        "Heila borg í Idaho",
-        "Eitt jólatré á Times Square",
-        "Tuttugu götuljós"
-      ],
-      "rett": 0,
-      "skyring": "Fjórar ljósaperur dugðu til að kveikja býsna stórt ljós í orkusögunni."
-    },
-    {
-      "spurning": "Hvaða landsvæði afhenti Portúgal Kína árið 1999?",
-      "svor": [
-        "Hong Kong",
-        "Taívan",
-        "Maká",
-        "Hainan"
-      ],
-      "rett": 2,
-      "skyring": "Maká hafði verið undir portúgalskri stjórn frá miðri 16. öld."
-    },
-    {
-      "spurning": "Hvaða tvær stofnanir tóku til starfa á Íslandi 20. desember 1930?",
-      "svor": [
-        "Háskóli Íslands og Þjóðleikhúsið",
-        "Ríkisútvarpið og Landspítalinn",
-        "Seðlabankinn og Veðurstofan",
-        "Landsbókasafnið og Sinfóníuhljómsveitin"
+        "1920",
+        "1930",
+        "1944",
+        "1955"
       ],
       "rett": 1,
-      "skyring": "Ríkisútvarpið og Landspítalinn deila þessum merka desemberafmælisdegi."
+      "skyring": "RÚV tók til starfa þann 20. desember 1930."
+    },
+    {
+      "spurning": "Hvaða fræga ofurhetja kom fyrst út í teiknimisblaði þennan dag árið 1940?",
+      "svor": [
+        "Batman",
+        "Superman",
+        "Captain America",
+        "Spider-Man"
+      ],
+      "rett": 2,
+      "skyring": "Captain America kom fyrst out í Captain America Comics #1."
+    },
+    {
+      "spurning": "Hvaða íslenski staður varð fyrir alvarlegum snjóflóðum þann 20. desember 1974?",
+      "svor": [
+        "Ísafjörður",
+        "Siglufjörður",
+        "Neskaupstaður",
+        "Seyðisfjörður"
+      ],
+      "rett": 2,
+      "skyring": "Tvö snjóflóð féllu í Neskaupstað með hörmulegum afleiðingum árið 1974."
     }
   ],
-  "tonlistUSA": "Lady – Kenny Rogers (1980)",
-  "tonlistUK": "(Just Like) Starting Over – John Lennon (1980)",
-  "bio": "Titanic (1997)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Merry Xmas Everybody – Slade (1973)",
+  "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "húm",
-    "skyring": "Húm er rökkur eða dauf birta, einkar kunnuglegt á íslenskum desemberdegi."
+    "ord": "Jólabörn",
+    "skyring": "Hamingjusamir eða heppnir einstaklingar sem eiga það til að lenda í ævintýrum."
   },
-  "vissir_thu": "Fyrsta kjarnorkuverið sem framleiddi rafmagn lýsti í upphafi aðeins fjórum 200 vatta ljósaperum.",
-  "stjornuspa": "Bogmaðurinn finnur í dag gamalt kort, nýja hugmynd eða að minnsta kosti týndan vettling. Farðu djarflega af stað, en mundu að jafnvel ævintýramenn þurfa að athuga opnunartíma og strætóáætlun.",
+  "vissir_thu": "Fyrsta kjarnorkuver heims sem framleiddi rafmagn gerði það árið 1951 og var nægilega öflugt til að knýja fjórar 200 watta ljósaperur.",
+  "stjornuspa": "Bogmaðurinn mun finna óvæntan innblástur í dag, hvort sem það er í jólapakka eða sögubók. Láttu bjartsýnina leiða þig áfram!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/OljeituToPhilippeLeBel1305.jpg/500px-OljeituToPhilippeLeBel1305.jpg",
-    "ar": "1248",
-    "texti": "Loðvík 9. Frakkakonungur hitti tvo sendimenn Mongólaveldisins á leið sinni í sjöundu krossferðina og kannaði möguleika á bandalagi. Þar mættust tveir býsna ólíkir heimar við sama samningaborð.",
-    "heimild": "https://en.wikipedia.org/wiki/Franco-Mongol_alliance",
-    "breidd": 330,
-    "haed": 281
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg",
+    "ar": "2007",
+    "texti": "Málverk eftir Pablo Picasso, Portrait of Suzanne Bloch, var stolið úr listasafninu í São Paulo en það fannst aftur um þremur vikum síðar.",
+    "heimild": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "breidd": 199,
+    "haed": 247
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-20"
 }

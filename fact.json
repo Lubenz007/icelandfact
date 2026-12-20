@@ -1,157 +1,157 @@
 {
-  "date": "2026-12-19",
-  "dagur": 19,
+  "date": "2026-12-20",
+  "dagur": 20,
   "manudur": "desember",
-  "vikudagur": "Laugardagur",
-  "dagurArsins": 353,
+  "vikudagur": "Sunnudagur",
+  "dagurArsins": 354,
   "sunrise": "11:20",
   "sunset": "15:29",
-  "mmdd": "12-19",
+  "mmdd": "12-20",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við leggja land undir fót, kíkja á stjörnurnar og kafa ofan í söguna með góðri bók eða bíómynd í farteskinu. Njótið dagsins í botn, gleymið ekki að brosa út í annað og munið að saga dagsins er alltaf skemmtilegri en danskt prump.",
-  "nafnadagur": "Bragi",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Hér er Sagnfræðingurinn mættur með piparkökuna í annarri og sögubókina í hinni, til að gera þennan 20. desember að degi sem seint mun gleymast. Njótið dagsins og gleðileg jólhátíð!",
+  "nafnadagur": "Þorlákur",
   "atburdir": [
     {
-      "ar": "1843",
-      "texti": "Hin sígilda jólasaga Charles Dickens um hinn nískulega Ebenezer Scrooge, Jóladraumur eða A Christmas Carol, kom út og sneri lífi margra á botn og hvolf."
+      "ar": "2007",
+      "texti": "Málverk eftir Pablo Picasso, Portrait of Suzanne Bloch, var stolið úr listasafninu í São Paulo en það fannst aftur um þremur vikum síðar."
     },
     {
-      "ar": "1983",
-      "texti": "Hið eftirsótta Jules Rimet-bikar, sem veittur var sigurvegurum heimsmeistaramótsins í knattspyrnu, var hnuplað úr skrifstofum knattspyrnusambands Brasilíu."
+      "ar": "1999",
+      "texti": "Portúgal afhenti Kína yfirráð yfir Maká, en Portúgalar höfðu stýrt svæðinu frá því um miðbik 16. aldar."
     },
     {
-      "ar": "1984",
-      "texti": "Kína og Bretland undirrituðu sögulega yfirlýsingu um að yfirráð yfir Hong Kong skyldu færð yfir til Kína árið 1997."
+      "ar": "1995",
+      "texti": "Flugvél American Airlines flug 965 hrapaði á fjall í Kólumbíu með þeim afleiðingum að 159 manns létu lífið."
     },
     {
-      "ar": "1997",
-      "texti": "Kvikmyndin Titanic var frumsýnd í Bandaríkjunum og sigldi síðan beint inn á topp yfir tekjuhæstu myndir allra tíma."
+      "ar": "1951",
+      "texti": "Tilraunakjarnorkuverið EBR-I í Idaho varð fyrsta kjarnorkuver heims til að framleiða rafmagn, nóg til að kveikja á fjórum 200 watta perum."
     },
     {
-      "ar": "2013",
-      "texti": "Geimgeimferðastofnun Evrópu skaut á loft geimfarinu Gaiu með það stórkostlega markmið að búa til nákvæmasta stjörnuskrá sem sögur fara af."
+      "ar": "1940",
+      "texti": "Ofurhetjan Captain America birtist í fyrsta sinn á prenti í teiknimisbókinni Captain America Comics #1."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1901",
-      "texti": "Stórbruni varð á Akureyri þar sem tólf hús brunnu til grunns og um fimmtug manneskja varð heimilislaus í kalda vetrarveðri.",
-      "landshluti": "Norðurland"
-    },
-    {
-      "ar": "1943",
-      "texti": "B-25-sprengjuflugvél lenti á hvolfi skammt sunnan við Grandaveginn í Reykjavík í aðflugi að flugvellinum í Vatnsmýrinni.",
+      "ar": "1930",
+      "texti": "Ríkisútvarpið tók til starfa í Reykjavík og var fyrst til húsa hjá versluninni Edinborg við Hafnarstræti.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1967",
-      "texti": "Lögræðisaldur á Íslandi var lækkaður úr 21 ári í 20 ár.",
-      "landshluti": "Landið allt"
+      "ar": "1930",
+      "texti": "Landspítalinn tók formlega til starfa.",
+      "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1996",
-      "texti": "Ísland og Noregur undirrituðu Schengensamninginn og opnuðu þannig á nýja vídd í ferðalögum landsmanna.",
-      "landshluti": "Landið allt"
+      "ar": "1974",
+      "texti": "Tvö mannskæð snjóflóð féllu í Neskaupstað þar sem tólf manns fórust.",
+      "landshluti": "Austurland"
+    },
+    {
+      "ar": "1975",
+      "texti": "Kröflueldar hófust með hraungosi á sprungu við Leirhnjúk.",
+      "landshluti": "Norðurland"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Édith Piaf",
-      "starfsgrein": "frönsk söngkona",
-      "ar": "1915"
-    },
-    {
-      "nafn": "Leoníd Bresnjev",
-      "starfsgrein": "sovéskur stjórnmálamaður",
-      "ar": "1906"
-    },
-    {
-      "nafn": "Jake Gyllenhaal",
-      "starfsgrein": "bandarískur leikari",
-      "ar": "1980"
-    },
-    {
-      "nafn": "Alyssa Milano",
-      "starfsgrein": "bandarísk leikkona",
-      "ar": "1972"
-    },
-    {
-      "nafn": "Karim Benzema",
+      "nafn": "Kylian Mbappé",
       "starfsgrein": "franskur knattspyrnumaður",
-      "ar": "1987"
+      "ar": "1998"
+    },
+    {
+      "nafn": "Jonah Hill",
+      "starfsgrein": "bandarískur leikari",
+      "ar": "1983"
+    },
+    {
+      "nafn": "JoJo",
+      "starfsgrein": "bandarísk söngkona",
+      "ar": "1990"
+    },
+    {
+      "nafn": "Alan Parsons",
+      "starfsgrein": "enskur tónlistarmaður og upptökustjóri",
+      "ar": "1948"
+    },
+    {
+      "nafn": "Uri Geller",
+      "starfsgrein": "sjónhverfingamaður",
+      "ar": "1946"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Alfreð Flóki",
-      "starfsgrein": "myndlistarmaður",
-      "ar": "1938"
+      "nafn": "Jón Baldvinsson",
+      "starfsgrein": "stjórnmálamaður og verkalýðsforingi",
+      "ar": "1882"
     },
     {
-      "nafn": "Jón Júlíusson",
-      "starfsgrein": "leikari",
-      "ar": "1942"
+      "nafn": "Pétur Bürcher",
+      "starfsgrein": "biskup",
+      "ar": "1945"
     },
     {
-      "nafn": "Kristín Gústavsdóttir",
-      "starfsgrein": "félagsráðgjafi",
-      "ar": "1936"
+      "nafn": "Sunna Borg",
+      "starfsgrein": "leikkona",
+      "ar": "1946"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða sígildu jólasögu eftir Charles Dickens var gefin út þennan dag árið 1843?",
+      "spurning": "Hvaða ár tók Ríkisútvarpið (RÚV) til starfa í Reykjavík?",
       "svor": [
-        "Jóladraumur (A Christmas Carol)",
-        "Litlu konurnar",
-        "Hringadríttssaga",
-        "Oliver Twist"
-      ],
-      "rett": 0,
-      "skyring": "Sagan um Ebenezer Scrooge og draugana þrjá kom út 19. desember 1843."
-    },
-    {
-      "spurning": "Hvaða stóra kvikmynd var frumsýnd í Bandaríkjunum 19. desember 1997?",
-      "svor": [
-        "Jurassic Park",
-        "Titanic",
-        "Avatar",
-        "Star Wars"
+        "1920",
+        "1930",
+        "1944",
+        "1955"
       ],
       "rett": 1,
-      "skyring": "Titanic sigldi inn á kvikmyndahús í Bandaríkjunum þennan dag árið 1997."
+      "skyring": "RÚV tók til starfa þann 20. desember 1930."
     },
     {
-      "spurning": "Hvaða ár var lögræðisaldur á Íslandi lækkaður úr 21 ári í 20 ár þennan sama dag?",
+      "spurning": "Hvaða fræga ofurhetja kom fyrst út í teiknimisblaði þennan dag árið 1940?",
       "svor": [
-        "1944",
-        "1955",
-        "1967",
-        "1981"
+        "Batman",
+        "Superman",
+        "Captain America",
+        "Spider-Man"
       ],
       "rett": 2,
-      "skyring": "Það gerðist árið 1967, áður en hann var síðar lækkaður enn frekar."
+      "skyring": "Captain America kom fyrst out í Captain America Comics #1."
+    },
+    {
+      "spurning": "Hvaða íslenski staður varð fyrir alvarlegum snjóflóðum þann 20. desember 1974?",
+      "svor": [
+        "Ísafjörður",
+        "Siglufjörður",
+        "Neskaupstaður",
+        "Seyðisfjörður"
+      ],
+      "rett": 2,
+      "skyring": "Tvö snjóflóð féllu í Neskaupstað með hörmulegum afleiðingum árið 1974."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Stay Another Day – East 17 (1994)",
-  "bio": "Titanic (1997)",
+  "tonlistUK": "Merry Xmas Everybody – Slade (1973)",
+  "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "Jólatré",
-    "skyring": "Grænt tré sem prýtt er ljósum og skrauti innanhúss yfir jólin."
+    "ord": "Jólabörn",
+    "skyring": "Hamingjusamir eða heppnir einstaklingar sem eiga það til að lenda í ævintýrum."
   },
-  "vissir_thu": "Að tölvan sem stýrði geimfarinu Gaiu þarf að þola gífurlegan kulda og geimgeislun til að skrá milljarða stjarna í vetrarbrautinni okkar.",
-  "stjornuspa": "Bogmaðurinn fær nú aldeilis vind í seglin og gæti rekist á óvæntan gleðigjafa rétt fyrir jól. Vertu óhræddur við að taka stökkið, því heppnin er með þér í liði!",
+  "vissir_thu": "Fyrsta kjarnorkuver heims sem framleiddi rafmagn gerði það árið 1951 og var nægilega öflugt til að knýja fjórar 200 watta ljósaperur.",
+  "stjornuspa": "Bogmaðurinn mun finna óvæntan innblástur í dag, hvort sem það er í jólapakka eða sögubók. Láttu bjartsýnina leiða þig áfram!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Charles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg/500px-Charles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg",
-    "ar": "1843",
-    "texti": "Hin sígilda jólasaga Charles Dickens um hinn nískulega Ebenezer Scrooge, Jóladraumur eða A Christmas Carol, kom út og sneri lífi margra á botn og hvolf.",
-    "heimild": "https://en.wikipedia.org/wiki/A_Christmas_Carol",
-    "breidd": 330,
-    "haed": 504
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg",
+    "ar": "2007",
+    "texti": "Málverk eftir Pablo Picasso, Portrait of Suzanne Bloch, var stolið úr listasafninu í São Paulo en það fannst aftur um þremur vikum síðar.",
+    "heimild": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+    "breidd": 199,
+    "haed": 247
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-19",
-  "verdlag": "Árið 1982 kostaði eintak af Morgunblaðinu um 8 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 36-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-20",
+  "verdlag": ""
 }
