@@ -1,157 +1,152 @@
 {
-  "date": "2026-12-20",
-  "dagur": 20,
+  "date": "2026-12-21",
+  "dagur": 21,
   "manudur": "desember",
-  "vikudagur": "Sunnudagur",
-  "dagurArsins": 354,
-  "sunrise": "11:20",
+  "vikudagur": "Mánudagur",
+  "dagurArsins": 355,
+  "sunrise": "11:21",
   "sunset": "15:29",
-  "mmdd": "12-20",
+  "mmdd": "12-21",
   "manudurNr": 12,
   "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Hér er Sagnfræðingurinn mættur með piparkökuna í annarri og sögubókina í hinni, til að gera þennan 20. desember að degi sem seint mun gleymast. Njótið dagsins og gleðileg jólhátíð!",
-  "nafnadagur": "Þorlákur",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við leggja land undir fót, kíkja á tunglið með Apollo 8 eða bara kveikja á fallegu jólatré á Austurvelli og rifja upp söguna með stæl.",
+  "nafnadagur": "Grétar og Gróa",
   "atburdir": [
     {
-      "ar": "2007",
-      "texti": "Málverk eftir Pablo Picasso, Portrait of Suzanne Bloch, var stolið úr listasafninu í São Paulo en það fannst aftur um þremur vikum síðar."
+      "ar": "1968",
+      "texti": "Geimfarið Apollo 8 var skotið á loft frá Kennedy-geimstöðinni áleiðis til tunglsins, en áhöfn þess varð hin fyrsta til að heimsækja annan himinkött."
     },
     {
-      "ar": "1999",
-      "texti": "Portúgal afhenti Kína yfirráð yfir Maká, en Portúgalar höfðu stýrt svæðinu frá því um miðbik 16. aldar."
+      "ar": "1937",
+      "texti": "Teiknimyndin Mjallhvít og dvergarnir sjö, fyrsta í fullri lengd í sögu kvikmyndanna, var frumsýnd í Los Angeles."
     },
     {
-      "ar": "1995",
-      "texti": "Flugvél American Airlines flug 965 hrapaði á fjall í Kólumbíu með þeim afleiðingum að 159 manns létu lífið."
+      "ar": "1919",
+      "texti": "Anarkistinn Emma Goldman var vísað úr landi frá Bandaríkjunum til Rússlands eftir að hafa afplánað fangelsisvist."
     },
     {
-      "ar": "1951",
-      "texti": "Tilraunakjarnorkuverið EBR-I í Idaho varð fyrsta kjarnorkuver heims til að framleiða rafmagn, nóg til að kveikja á fjórum 200 watta perum."
+      "ar": "1872",
+      "texti": "Rannsóknarskipið HMS Challenger sigldi frá Portsmouth ívísindaleiðangur sem lagði grunninn að nútíma haffræði."
     },
     {
-      "ar": "1940",
-      "texti": "Ofurhetjan Captain America birtist í fyrsta sinn á prenti í teiknimisbókinni Captain America Comics #1."
+      "ar": "1620",
+      "texti": "Púritanarnir um borð í Mayflower stigu á land við núverandi Plymouth í Massachusetts til að stofna nýlendu."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1930",
-      "texti": "Ríkisútvarpið tók til starfa í Reykjavík og var fyrst til húsa hjá versluninni Edinborg við Hafnarstræti.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1844",
+      "texti": "Jónas Hallgrímsson orti hin fleygu ljóðmæli sem hefjast á línunni „Enginn grætur Íslending...“",
+      "landshluti": "Landið allt"
     },
     {
-      "ar": "1930",
-      "texti": "Landspítalinn tók formlega til starfa.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1974",
-      "texti": "Tvö mannskæð snjóflóð féllu í Neskaupstað þar sem tólf manns fórust.",
-      "landshluti": "Austurland"
-    },
-    {
-      "ar": "1975",
-      "texti": "Kröflueldar hófust með hraungosi á sprungu við Leirhnjúk.",
+      "ar": "1929",
+      "texti": "Fyrsta varðskip Íslendinga, Þór, strandar við Húnaflóa en allar manneskjur björguðust.",
       "landshluti": "Norðurland"
+    },
+    {
+      "ar": "1930",
+      "texti": "Ríkisútvarpið hóf sína sögulegu útsendingar.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1952",
+      "texti": "Kveikt var á stóru jólatré á Austurvelli í fyrsta sinn, en það var gjöf frá Óslóarbúum.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Kylian Mbappé",
-      "starfsgrein": "franskur knattspyrnumaður",
-      "ar": "1998"
-    },
-    {
-      "nafn": "Jonah Hill",
+      "nafn": "Samuel L. Jackson",
       "starfsgrein": "bandarískur leikari",
-      "ar": "1983"
-    },
-    {
-      "nafn": "JoJo",
-      "starfsgrein": "bandarísk söngkona",
-      "ar": "1990"
-    },
-    {
-      "nafn": "Alan Parsons",
-      "starfsgrein": "enskur tónlistarmaður og upptökustjóri",
       "ar": "1948"
     },
     {
-      "nafn": "Uri Geller",
-      "starfsgrein": "sjónhverfingamaður",
-      "ar": "1946"
+      "nafn": "Jane Fonda",
+      "starfsgrein": "bandarísk leikkona og aðgerðarsinni",
+      "ar": "1937"
+    },
+    {
+      "nafn": "Emmanuel Macron",
+      "starfsgrein": "forseti Frakklands",
+      "ar": "1977"
+    },
+    {
+      "nafn": "Frank Zappa",
+      "starfsgrein": "bandarískur tónlistarmaður",
+      "ar": "1940"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Jón Baldvinsson",
-      "starfsgrein": "stjórnmálamaður og verkalýðsforingi",
-      "ar": "1882"
+      "nafn": "Þorsteinn Ö. Stephensen",
+      "starfsgrein": "íslenskur leikari",
+      "ar": "1904"
     },
     {
-      "nafn": "Pétur Bürcher",
-      "starfsgrein": "biskup",
-      "ar": "1945"
+      "nafn": "Örlygur Hálfdánarson",
+      "starfsgrein": "íslenskur bókaútgefandi",
+      "ar": "1929"
     },
     {
-      "nafn": "Sunna Borg",
-      "starfsgrein": "leikkona",
-      "ar": "1946"
+      "nafn": "Hringur Jóhannesson",
+      "starfsgrein": "íslenskur myndlistarmaður",
+      "ar": "1932"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða ár tók Ríkisútvarpið (RÚV) til starfa í Reykjavík?",
+      "spurning": "Hvaða ár hóf Ríkisútvarpið útsendingar sínar á Íslandi þennan dag?",
       "svor": [
         "1920",
         "1930",
-        "1944",
-        "1955"
+        "1940",
+        "1950"
       ],
       "rett": 1,
-      "skyring": "RÚV tók til starfa þann 20. desember 1930."
+      "skyring": "Ríkisútvarpið hóf sínar fyrstu útsendingar þann 21. desember 1930."
     },
     {
-      "spurning": "Hvaða fræga ofurhetja kom fyrst út í teiknimisblaði þennan dag árið 1940?",
+      "spurning": "Hvaða merku kvikmynd var frumsýnd 21. desember 1937 í Los Angeles?",
       "svor": [
-        "Batman",
-        "Superman",
-        "Captain America",
-        "Spider-Man"
+        "Auðveld leið til drauma",
+        "Bambi",
+        "Mjallhvít og dvergarnir sjö",
+        "Öskubuska"
       ],
       "rett": 2,
-      "skyring": "Captain America kom fyrst out í Captain America Comics #1."
+      "skyring": "Mjallhvít og dvergarnir sjö var fyrsta í fullri lengd í sögu cel-teiknimynda."
     },
     {
-      "spurning": "Hvaða íslenski staður varð fyrir alvarlegum snjóflóðum þann 20. desember 1974?",
+      "spurning": "Hvað hét fyrsta varðskip Íslendinga sem strandaði við Húnaflóa þennan dag árið 1929?",
       "svor": [
-        "Ísafjörður",
-        "Siglufjörður",
-        "Neskaupstaður",
-        "Seyðisfjörður"
+        "Óðinn",
+        "Baldur",
+        "Þór",
+        "Vörður"
       ],
       "rett": 2,
-      "skyring": "Tvö snjóflóð féllu í Neskaupstað með hörmulegum afleiðingum árið 1974."
+      "skyring": "Varðskipið Þór strandaði árið 1929 en mannbjörg varð."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Merry Xmas Everybody – Slade (1973)",
-  "bio": "It's a Wonderful Life (1946)",
+  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
+  "bio": "Snow White and the Seven Dwarfs (1937)",
   "ord_dagsins": {
-    "ord": "Jólabörn",
-    "skyring": "Hamingjusamir eða heppnir einstaklingar sem eiga það til að lenda í ævintýrum."
+    "ord": "Jólaglöggur",
+    "skyring": "Maður sem er kátur og hress í skapi yfir jólunum."
   },
-  "vissir_thu": "Fyrsta kjarnorkuver heims sem framleiddi rafmagn gerði það árið 1951 og var nægilega öflugt til að knýja fjórar 200 watta ljósaperur.",
-  "stjornuspa": "Bogmaðurinn mun finna óvæntan innblástur í dag, hvort sem það er í jólapakka eða sögubók. Láttu bjartsýnina leiða þig áfram!",
+  "vissir_thu": "Árið 1968 var Apollo 8 fyrsta geimfarið til að fara í kringum tunglið og leyfa mannkyninu að sjá hliðina sem snýr alltaf baki við jörðinni.",
+  "stjornuspa": "Bogmaðurinn mun finna fyrir óvenjulegum hvötum til að skipuleggja ævintýri í jólaundirbúningnum – vertu þó viss um að rata aftur heim fyrir dýrindis jólamatinn!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg",
-    "ar": "2007",
-    "texti": "Málverk eftir Pablo Picasso, Portrait of Suzanne Bloch, var stolið úr listasafninu í São Paulo en það fannst aftur um þremur vikum síðar.",
-    "heimild": "https://en.wikipedia.org/wiki/Pablo_Picasso",
-    "breidd": 199,
-    "haed": 247
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/500px-NASA-Apollo8-Dec24-Earthrise.jpg",
+    "ar": "1968",
+    "texti": "Geimfarið Apollo 8 var skotið á loft frá Kennedy-geimstöðinni áleiðis til tunglsins, en áhöfn þess varð hin fyrsta til að heimsækja annan himinkött.",
+    "heimild": "https://en.wikipedia.org/wiki/Apollo_8",
+    "breidd": 330,
+    "haed": 330
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-20",
+  "uppfaert": "2026-12-21",
   "verdlag": ""
 }

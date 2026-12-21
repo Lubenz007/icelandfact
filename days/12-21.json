@@ -6,148 +6,143 @@
   "stjornumerki": "Bogmaður",
   "sunrise": "11:21",
   "sunset": "15:29",
-  "kvedja": "Góðan og gleðilegan 21. desember! Í dag siglum við frá Mayflower til tunglsins, með viðkomu við Ölfusárbrú og jólatréð á Austurvelli — býsna gott dagsverk í mesta skammdeginu. Hafðu það hlýtt og mundu að sagan sefur aldrei, þótt sólin taki sér stuttan vinnudag.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við leggja land undir fót, kíkja á tunglið með Apollo 8 eða bara kveikja á fallegu jólatré á Austurvelli og rifja upp söguna með stæl.",
+  "nafnadagur": "Grétar og Gróa",
   "atburdir": [
     {
-      "ar": "1620",
-      "texti": "Pílagrímarnir á Mayflower gengu á land þar sem nú er Plymouth í Massachusetts og hófu þar uppbyggingu Plymouth-nýlendunnar."
-    },
-    {
-      "ar": "1844",
-      "texti": "Brautryðjendurnir í Rochdale opnuðu verslun sína á Englandi og lögðu þar með grunn að nútíma samvinnuhreyfingu. Stundum hefjast stórar samfélagsbreytingar einfaldlega við búðarborðið."
-    },
-    {
-      "ar": "1872",
-      "texti": "HMS Challenger lagði úr höfn frá Portsmouth í vísindaleiðangur sem lagði grunninn að nútíma haffræði. Hafið var loksins rannsakað af meiri nákvæmni en með því að horfa hugsandi út fyrir borðstokkinn."
+      "ar": "1968",
+      "texti": "Geimfarið Apollo 8 var skotið á loft frá Kennedy-geimstöðinni áleiðis til tunglsins, en áhöfn þess varð hin fyrsta til að heimsækja annan himinkött."
     },
     {
       "ar": "1937",
-      "texti": "Mjallhvít og dvergarnir sjö var frumsýnd í Los Angeles, fyrsta teiknaða kvikmyndin í fullri lengd sem gerð var með hefðbundinni selluteiknitækni."
+      "texti": "Teiknimyndin Mjallhvít og dvergarnir sjö, fyrsta í fullri lengd í sögu kvikmyndanna, var frumsýnd í Los Angeles."
     },
     {
-      "ar": "1968",
-      "texti": "Apollo 8 var skotið á loft frá Kennedy-geimferðamiðstöðinni á leið til tunglsins. Áhöfnin varð fyrst allra manna til að heimsækja annað himintungl."
+      "ar": "1919",
+      "texti": "Anarkistinn Emma Goldman var vísað úr landi frá Bandaríkjunum til Rússlands eftir að hafa afplánað fangelsisvist."
+    },
+    {
+      "ar": "1872",
+      "texti": "Rannsóknarskipið HMS Challenger sigldi frá Portsmouth ívísindaleiðangur sem lagði grunninn að nútíma haffræði."
+    },
+    {
+      "ar": "1620",
+      "texti": "Púritanarnir um borð í Mayflower stigu á land við núverandi Plymouth í Massachusetts til að stofna nýlendu."
     }
   ],
   "atburdir_island": [
     {
+      "ar": "1844",
+      "texti": "Jónas Hallgrímsson orti hin fleygu ljóðmæli sem hefjast á línunni „Enginn grætur Íslending...“",
+      "landshluti": "Landið allt"
+    },
+    {
       "ar": "1929",
-      "texti": "Þór, fyrsta varðskip Íslendinga, strandaði við Húnaflóa. Allir björguðust, sem var sannarlega besta mögulega niðurstaðan úr vondum sjóferðardegi.",
+      "texti": "Fyrsta varðskip Íslendinga, Þór, strandar við Húnaflóa en allar manneskjur björguðust.",
       "landshluti": "Norðurland"
     },
     {
       "ar": "1930",
-      "texti": "Ríkisútvarpið hóf útsendingar og íslensk heimili fengu nýjan glugga að fréttum, menningu og síðar ótal stundum af veðurspám.",
+      "texti": "Ríkisútvarpið hóf sína sögulegu útsendingar.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1945",
-      "texti": "Ný hengibrú yfir Ölfusá var formlega opnuð fyrir umferð. Hún hafði 84 metra milli stöpla og leysti af hólmi brúna frá 1891.",
-      "landshluti": "Suðurland"
-    },
-    {
       "ar": "1952",
-      "texti": "Kveikt var á stóru jólatré á Austurvelli, gjöf Óslóarbúa til Reykvíkinga. Gjöfin varð upphaf árlegs jólasiðar sem hefur lýst upp skammdegið síðan.",
+      "texti": "Kveikt var á stóru jólatré á Austurvelli í fyrsta sinn, en það var gjöf frá Óslóarbúum.",
       "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Ben Chilwell",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "1996"
+      "nafn": "Samuel L. Jackson",
+      "starfsgrein": "bandarískur leikari",
+      "ar": "1948"
     },
     {
-      "nafn": "Kaitlyn Dever",
-      "starfsgrein": "leikkona",
-      "ar": "1996"
+      "nafn": "Jane Fonda",
+      "starfsgrein": "bandarísk leikkona og aðgerðarsinni",
+      "ar": "1937"
     },
     {
-      "nafn": "Madelyn Cline",
-      "starfsgrein": "leikkona og fyrirsæta",
-      "ar": "1997"
+      "nafn": "Emmanuel Macron",
+      "starfsgrein": "forseti Frakklands",
+      "ar": "1977"
     },
     {
-      "nafn": "Clara Tauson",
-      "starfsgrein": "tenniskona",
-      "ar": "2002"
-    },
-    {
-      "nafn": "Alicia Alonso",
-      "starfsgrein": "ballettdansari og danshöfundur",
-      "ar": "1920"
+      "nafn": "Frank Zappa",
+      "starfsgrein": "bandarískur tónlistarmaður",
+      "ar": "1940"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Brandur Brynjólfsson",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "1916"
-    },
-    {
       "nafn": "Þorsteinn Ö. Stephensen",
-      "starfsgrein": "leikari",
+      "starfsgrein": "íslenskur leikari",
       "ar": "1904"
     },
     {
+      "nafn": "Örlygur Hálfdánarson",
+      "starfsgrein": "íslenskur bókaútgefandi",
+      "ar": "1929"
+    },
+    {
       "nafn": "Hringur Jóhannesson",
-      "starfsgrein": "myndlistarmaður",
+      "starfsgrein": "íslenskur myndlistarmaður",
       "ar": "1932"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða geimfar lagði af stað til tunglsins 21. desember 1968?",
+      "spurning": "Hvaða ár hóf Ríkisútvarpið útsendingar sínar á Íslandi þennan dag?",
       "svor": [
-        "Apollo 8",
-        "Apollo 11",
-        "Vega 2",
-        "Challenger"
-      ],
-      "rett": 0,
-      "skyring": "Apollo 8 flutti fyrstu mennina sem heimsóttu annað himintungl."
-    },
-    {
-      "spurning": "Hvaða íslenska stofnun hóf útsendingar árið 1930?",
-      "svor": [
-        "Kvikmyndamiðstöð Íslands",
-        "Ríkisútvarpið",
-        "Stofnun Árna Magnússonar",
-        "Samskip"
+        "1920",
+        "1930",
+        "1940",
+        "1950"
       ],
       "rett": 1,
-      "skyring": "Ríkisútvarpið hóf útsendingar og skammdegið varð samstundis örlítið málgefnara."
+      "skyring": "Ríkisútvarpið hóf sínar fyrstu útsendingar þann 21. desember 1930."
     },
     {
-      "spurning": "Hvaða kvikmynd var frumsýnd 21. desember 1937?",
+      "spurning": "Hvaða merku kvikmynd var frumsýnd 21. desember 1937 í Los Angeles?",
       "svor": [
+        "Auðveld leið til drauma",
         "Bambi",
-        "Öskubuska",
         "Mjallhvít og dvergarnir sjö",
-        "Gosa"
+        "Öskubuska"
       ],
       "rett": 2,
-      "skyring": "Mjallhvít og dvergarnir sjö markaði tímamót í sögu teiknimynda."
+      "skyring": "Mjallhvít og dvergarnir sjö var fyrsta í fullri lengd í sögu cel-teiknimynda."
+    },
+    {
+      "spurning": "Hvað hét fyrsta varðskip Íslendinga sem strandaði við Húnaflóa þennan dag árið 1929?",
+      "svor": [
+        "Óðinn",
+        "Baldur",
+        "Þór",
+        "Vörður"
+      ],
+      "rett": 2,
+      "skyring": "Varðskipið Þór strandaði árið 1929 en mannbjörg varð."
     }
   ],
-  "tonlistUSA": "Say You, Say Me – Lionel Richie (1985)",
-  "tonlistUK": "Merry Christmas Everyone – Shakin’ Stevens (1985)",
-  "bio": "Mjallhvít og dvergarnir sjö (1937)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
+  "bio": "Snow White and the Seven Dwarfs (1937)",
   "ord_dagsins": {
-    "ord": "skammdegi",
-    "skyring": "Skammdegi er dimmasti hluti vetrarins þegar dagurinn er stuttur og sólargangur lítill."
+    "ord": "Jólaglöggur",
+    "skyring": "Maður sem er kátur og hress í skapi yfir jólunum."
   },
-  "vissir_thu": "Apollo 8 lenti ekki á tunglinu, en áhöfnin varð fyrst manna til að ferðast þangað og fara á braut um það.",
-  "stjornuspa": "Bogmaður, í dag kallar ævintýraþráin á þig eins og tunglið kallaði á Apollo 8 — en athugaðu eldsneytismælinn áður en þú leggur af stað. Gamalt verkefni gæti loksins komist yfir sína Ölfusárbrú ef þú gefur því eina rösklega atrennu.",
+  "vissir_thu": "Árið 1968 var Apollo 8 fyrsta geimfarið til að fara í kringum tunglið og leyfa mannkyninu að sjá hliðina sem snýr alltaf baki við jörðinni.",
+  "stjornuspa": "Bogmaðurinn mun finna fyrir óvenjulegum hvötum til að skipuleggja ævintýri í jólaundirbúningnum – vertu þó viss um að rata aftur heim fyrir dýrindis jólamatinn!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Robert_Walter_Weir_-_Embarkation_of_the_Pilgrims_-_Google_Art_Project.jpg/500px-Robert_Walter_Weir_-_Embarkation_of_the_Pilgrims_-_Google_Art_Project.jpg",
-    "ar": "1620",
-    "texti": "Pílagrímarnir á Mayflower gengu á land þar sem nú er Plymouth í Massachusetts og hófu þar uppbyggingu Plymouth-nýlendunnar.",
-    "heimild": "https://en.wikipedia.org/wiki/Pilgrims_(Plymouth_Colony)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/500px-NASA-Apollo8-Dec24-Earthrise.jpg",
+    "ar": "1968",
+    "texti": "Geimfarið Apollo 8 var skotið á loft frá Kennedy-geimstöðinni áleiðis til tunglsins, en áhöfn þess varð hin fyrsta til að heimsækja annan himinkött.",
+    "heimild": "https://en.wikipedia.org/wiki/Apollo_8",
     "breidd": 330,
-    "haed": 219
+    "haed": 330
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-21"
 }
