@@ -6,143 +6,138 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:22",
   "sunset": "15:29",
-  "kvedja": "Komdu sæll, kæri lesandi, á þessum skammdegisdegi! Sagan tekur okkur í dag úr klukkuturni Dómkirkjunnar og gegnum Lincoln-göngin, áður en hún skellir sér í afmælisveislu hjá Rómarkeisara og sænskum plötusnúði — fjölbreyttara verður jólahlaðborðið varla.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við leggja lykkju á leið okkar og kíkja á allt frá skóm með sprengiefnum til klukkustunda í Dómkirkjunni – það er aldeilis líf og fjör í sögubókunum þennan 22. desember. Njótið dagsins og munið að vera góð við Steinbukkana í lífi ykkar!",
+  "nafnadagur": "Þorlákur",
   "atburdir": [
     {
-      "ar": "856",
-      "texti": "Gífurlegur jarðskjálfti, talinn hafa verið 7,9 að stærð, reið yfir austanverð Alborz-fjöll í Persíu. Talið er að um 200.000 manns hafi farist."
-    },
-    {
       "ar": "1807",
-      "texti": "Bandaríkjaþing samþykkti viðskiptabann sem bannaði bandarískum skipum að eiga viðskipti við erlend ríki. Markmiðið var að halda Bandaríkjunum utan Napóleonsstyrjaldanna, þótt verslunin hafi sjálfsagt ekki klappað fyrir hugmyndinni."
+      "texti": "Bandaríkjaþing samþykkti viðskiptabann til að halda landinu utan við Napóleonsstyrjaldirnar og bannaði bandarískum skipum að sigla til útlanda."
     },
     {
       "ar": "1937",
-      "texti": "Lincoln-göngin, sem tengja New York-borg við Weehawken í New Jersey, voru opnuð. Þar með fengu vegfarendur nýja leið undir Hudsonfljót — og nýjan stað til að sitja í umferð."
+      "texti": "Lincoln-göngin sem tengja saman New York-borg og Weehawken í New Jersey voru opnuð."
     },
     {
-      "ar": "1988",
-      "texti": "Brasilíski verkalýðsleiðtoginn og umhverfisverndarsinninn Chico Mendes var myrtur á heimili sínu í Xapuri. Barátta hans fyrir regnskóginum og fólkinu sem lifði af honum vakti heimsathygli."
+      "ar": "2001",
+      "texti": "Breski íslamistinn Richard Reid gerði tilraun til að granda flugvél á leið frá París til Miami með því að kveikja í sprengiefni sem hann hafði falið í skóm sínum, en það mistókst."
+    },
+    {
+      "ar": "2010",
+      "texti": "Bandaríkjastjórn afnam stefnuna „Spurðu ekki, segðu ekki“ varðandi samkynhneigða og tvíkynhneigða einstaklinga í hernum."
     },
     {
       "ar": "2018",
-      "texti": "Flóðbylgja, sem varð þegar hluti eldfjallsins Anak Krakatoa hrundi, skall á ströndum Indónesíu. Hún varð 426 manns að bana og yfir 14.000 særðust."
+      "texti": "Flóðbylgja, af völdum hluta Hruns eldfjallsins Anak Krakatóa, olli dauða yfir 400 manns í Indónesíu."
     }
   ],
   "atburdir_island": [
     {
       "ar": "1897",
-      "texti": "Stundaklukku, sem Thomsen kaupmaður gaf, var komið fyrir í turni Dómkirkjunnar í Reykjavík. Hún er þar enn og hefur því minnt borgarbúa á tímann í meira en heila öld.",
+      "texti": "Ný stundaklukka, gefin af Thomsen kaupmanni, var sett upp í turni Dómkirkjunnar í Reykjavík og prýðir hún turninn enn í dag.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1907",
-      "texti": "Ungmennafélagið Hvöt var stofnað í Grímsnesi — nafn sem lætur engan komast upp með að sitja auðum höndum.",
-      "landshluti": "Suðurland"
-    },
-    {
-      "ar": "1919",
-      "texti": "Síðustu dómarnir voru kveðnir upp í Landsyfirrétti og þar með lauk merkum kafla í íslenskri réttarsögu.",
-      "landshluti": "Landið allt"
-    },
-    {
       "ar": "1945",
-      "texti": "Ný Ölfusárbrú var tekin í notkun og bætti mikilvægar samgöngur yfir Ölfusá.",
+      "texti": "Ný Ölfusárbrú var formlega tekin í notkun.",
       "landshluti": "Suðurland"
+    },
+    {
+      "ar": "2001",
+      "texti": "Starfstjórn undir forsæti Hamid Karzai tók við völdum í Afganistan.",
+      "landshluti": "Erlendis"
+    },
+    {
+      "ar": "2018",
+      "texti": "Flóðbylgja gekk yfir Sundasund í Indónesíu með því hrottalegu afleiðingum að hundruðir fórust.",
+      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Diocletianus",
-      "starfsgrein": "Rómarkeisari",
-      "ar": "244"
+      "nafn": "Giacomo Puccini",
+      "starfsgrein": "italskt tónskáld",
+      "ar": "1858"
     },
     {
-      "nafn": "Barbara Billingsley",
-      "starfsgrein": "leikkona",
-      "ar": "1915"
+      "nafn": "Ralph Fiennes",
+      "starfsgrein": "enskur leikari",
+      "ar": "1962"
     },
     {
-      "nafn": "Bernd Schuster",
-      "starfsgrein": "knattspyrnumaður og þjálfari",
-      "ar": "1959"
+      "nafn": "Jean-Michel Basquiat",
+      "starfsgrein": "bandarískur listmálari",
+      "ar": "1960"
     },
     {
-      "nafn": "Basshunter",
-      "starfsgrein": "söngvari, tónlistarframleiðandi og plötusnúður",
-      "ar": "1984"
-    },
-    {
-      "nafn": "Chagatai Khan",
-      "starfsgrein": "mongólskur stjórnandi",
-      "ar": "1183"
+      "nafn": "Vanessa Paradis",
+      "starfsgrein": "frönsk söngkona og leikkona",
+      "ar": "1972"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Stefán Jónsson",
-      "starfsgrein": "rithöfundur og kennari",
-      "ar": "1905"
+      "nafn": "Darri Ingólfsson",
+      "starfsgrein": "íslenskur leikari",
+      "ar": "1979"
     },
     {
-      "nafn": "Eymundur Jónsson",
-      "starfsgrein": "bóndi",
-      "ar": "1840"
+      "nafn": "Stefán Jónsson",
+      "starfsgrein": "íslenskur rithöfundur og kennari",
+      "ar": "1905"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða mannvirki var opnað 22. desember 1937?",
+      "spurning": "Hvaða ár var stundaklukkunni komið fyrir í turni Dómkirkjunnar í Reykjavík?",
       "svor": [
-        "Lincoln-göngin",
-        "Ermarsundsgöngin",
-        "Golden Gate-brúin",
-        "Panamaskurðurinn"
-      ],
-      "rett": 0,
-      "skyring": "Lincoln-göngin tengdu New York-borg og Weehawken — neðanjarðarleið með stórborgarsniði."
-    },
-    {
-      "spurning": "Hvaða íslenska mannvirki var tekið í notkun árið 1945?",
-      "svor": [
-        "Hallgrímskirkja",
-        "Hvalfjarðargöng",
-        "Ný Ölfusárbrú",
-        "Höfðatorg"
-      ],
-      "rett": 2,
-      "skyring": "Ný Ölfusárbrú var tekin í notkun 22. desember 1945."
-    },
-    {
-      "spurning": "Hver af afmælisbörnum dagsins var Rómarkeisari?",
-      "svor": [
-        "Bernd Schuster",
-        "Diocletianus",
-        "Basshunter",
-        "Chagatai Khan"
+        "1877",
+        "1897",
+        "1912",
+        "1945"
       ],
       "rett": 1,
-      "skyring": "Diocletianus fæddist árið 244 og komst síðar í sjálft keisarastarfið."
+      "skyring": "Klukkan var gefin af Thomsen kaupmanni árið 1897."
+    },
+    {
+      "spurning": "Hvað reynði Richard Reid að fela sprengiefni í árið 2001?",
+      "svor": [
+        "Í húfu sinni",
+        "Í skóm sínum",
+        "Í fartölvu",
+        "Í bók"
+      ],
+      "rett": 1,
+      "skyring": "Hann reyndi að sprengja flugvél í loft upp með sprengiefni sem falið var í skóm hans."
+    },
+    {
+      "spurning": "Hvaða heimsfræga ítalska tónskáld fæddist 22. desember 1858?",
+      "svor": [
+        "Giuseppe Verdi",
+        "Giacomo Puccini",
+        "Antonio Vivaldi",
+        "Gioachino Rossini"
+      ],
+      "rett": 1,
+      "skyring": "Puccini fæddist þennan dag árið 1858 og orti ótal meistaraverk."
     }
   ],
-  "tonlistUSA": "Like a Virgin – Madonna (1984)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Merry Christmas Everyone – Shakin' Stevens (1985)",
+  "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "dægur",
-    "skyring": "Dægur merkir dagur eða sólarhringur og lifir meðal annars í orðinu dægurlag."
+    "ord": "Jólabörn",
+    "skyring": "Hjartahlýtt hugtak yfir þá sem eiga afmæli í kringum jólahátíðina."
   },
-  "vissir_thu": "Nafnið Anak Krakatoa merkir „barn Krakatoa“, enda reis eldfjallið úr öskjunni sem myndaðist eftir hamfaragos Krakatoa árið 1883.",
-  "stjornuspa": "Steinbukurinn finnur gamlan verkefnalista og strikar svo myndarlega yfir atriðin að blýanturinn hitnar. Varastu þó að skipuleggja jólin eins og Rómarveldi — smákökur þurfa ekki sérstakan skattheimtumann.",
+  "vissir_thu": "Að Lincoln-göngin sem tengja New York og New Jersey saman voru opnuð þennan dag árið 1937 og eru enn ein mikilvægasta samgönguæð svæðisins.",
+  "stjornuspa": "Steinbukurinn fær nú loksins tækifæri til að skína í jólaundirbúningnum, en passaðu þig þó á að skipuleggja ekki alveg öll smáatriði lífsins í dag!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/856_Damghan_setting.png/500px-856_Damghan_setting.png",
-    "ar": "856",
-    "texti": "Gífurlegur jarðskjálfti, talinn hafa verið 7,9 að stærð, reið yfir austanverð Alborz-fjöll í Persíu. Talið er að um 200.000 manns hafi farist.",
-    "heimild": "https://en.wikipedia.org/wiki/856_Damghan_earthquake",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Napoleonic_Wars_%28revision%29.jpg/500px-Napoleonic_Wars_%28revision%29.jpg",
+    "ar": "1807",
+    "texti": "Bandaríkjaþing samþykkti viðskiptabann til að halda landinu utan við Napóleonsstyrjaldirnar og bannaði bandarískum skipum að sigla til útlanda.",
+    "heimild": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
     "breidd": 330,
-    "haed": 240
+    "haed": 495
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-22"
 }

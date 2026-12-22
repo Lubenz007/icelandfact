@@ -1,152 +1,147 @@
 {
-  "date": "2026-12-21",
-  "dagur": 21,
+  "date": "2026-12-22",
+  "dagur": 22,
   "manudur": "desember",
-  "vikudagur": "Mánudagur",
-  "dagurArsins": 355,
-  "sunrise": "11:21",
-  "sunset": "15:29",
-  "mmdd": "12-21",
+  "vikudagur": "Þriðjudagur",
+  "dagurArsins": 356,
+  "sunrise": "11:22",
+  "sunset": "15:30",
+  "mmdd": "12-22",
   "manudurNr": 12,
-  "stjornumerki": "Bogmaður",
-  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við leggja land undir fót, kíkja á tunglið með Apollo 8 eða bara kveikja á fallegu jólatré á Austurvelli og rifja upp söguna með stæl.",
-  "nafnadagur": "Grétar og Gróa",
+  "stjornumerki": "Steinbukur",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við leggja lykkju á leið okkar og kíkja á allt frá skóm með sprengiefnum til klukkustunda í Dómkirkjunni – það er aldeilis líf og fjör í sögubókunum þennan 22. desember. Njótið dagsins og munið að vera góð við Steinbukkana í lífi ykkar!",
+  "nafnadagur": "Þorlákur",
   "atburdir": [
     {
-      "ar": "1968",
-      "texti": "Geimfarið Apollo 8 var skotið á loft frá Kennedy-geimstöðinni áleiðis til tunglsins, en áhöfn þess varð hin fyrsta til að heimsækja annan himinkött."
+      "ar": "1807",
+      "texti": "Bandaríkjaþing samþykkti viðskiptabann til að halda landinu utan við Napóleonsstyrjaldirnar og bannaði bandarískum skipum að sigla til útlanda."
     },
     {
       "ar": "1937",
-      "texti": "Teiknimyndin Mjallhvít og dvergarnir sjö, fyrsta í fullri lengd í sögu kvikmyndanna, var frumsýnd í Los Angeles."
+      "texti": "Lincoln-göngin sem tengja saman New York-borg og Weehawken í New Jersey voru opnuð."
     },
     {
-      "ar": "1919",
-      "texti": "Anarkistinn Emma Goldman var vísað úr landi frá Bandaríkjunum til Rússlands eftir að hafa afplánað fangelsisvist."
+      "ar": "2001",
+      "texti": "Breski íslamistinn Richard Reid gerði tilraun til að granda flugvél á leið frá París til Miami með því að kveikja í sprengiefni sem hann hafði falið í skóm sínum, en það mistókst."
     },
     {
-      "ar": "1872",
-      "texti": "Rannsóknarskipið HMS Challenger sigldi frá Portsmouth ívísindaleiðangur sem lagði grunninn að nútíma haffræði."
+      "ar": "2010",
+      "texti": "Bandaríkjastjórn afnam stefnuna „Spurðu ekki, segðu ekki“ varðandi samkynhneigða og tvíkynhneigða einstaklinga í hernum."
     },
     {
-      "ar": "1620",
-      "texti": "Púritanarnir um borð í Mayflower stigu á land við núverandi Plymouth í Massachusetts til að stofna nýlendu."
+      "ar": "2018",
+      "texti": "Flóðbylgja, af völdum hluta Hruns eldfjallsins Anak Krakatóa, olli dauða yfir 400 manns í Indónesíu."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1844",
-      "texti": "Jónas Hallgrímsson orti hin fleygu ljóðmæli sem hefjast á línunni „Enginn grætur Íslending...“",
-      "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1929",
-      "texti": "Fyrsta varðskip Íslendinga, Þór, strandar við Húnaflóa en allar manneskjur björguðust.",
-      "landshluti": "Norðurland"
-    },
-    {
-      "ar": "1930",
-      "texti": "Ríkisútvarpið hóf sína sögulegu útsendingar.",
+      "ar": "1897",
+      "texti": "Ný stundaklukka, gefin af Thomsen kaupmanni, var sett upp í turni Dómkirkjunnar í Reykjavík og prýðir hún turninn enn í dag.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1952",
-      "texti": "Kveikt var á stóru jólatré á Austurvelli í fyrsta sinn, en það var gjöf frá Óslóarbúum.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1945",
+      "texti": "Ný Ölfusárbrú var formlega tekin í notkun.",
+      "landshluti": "Suðurland"
+    },
+    {
+      "ar": "2001",
+      "texti": "Starfstjórn undir forsæti Hamid Karzai tók við völdum í Afganistan.",
+      "landshluti": "Erlendis"
+    },
+    {
+      "ar": "2018",
+      "texti": "Flóðbylgja gekk yfir Sundasund í Indónesíu með því hrottalegu afleiðingum að hundruðir fórust.",
+      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Samuel L. Jackson",
-      "starfsgrein": "bandarískur leikari",
-      "ar": "1948"
+      "nafn": "Giacomo Puccini",
+      "starfsgrein": "italskt tónskáld",
+      "ar": "1858"
     },
     {
-      "nafn": "Jane Fonda",
-      "starfsgrein": "bandarísk leikkona og aðgerðarsinni",
-      "ar": "1937"
+      "nafn": "Ralph Fiennes",
+      "starfsgrein": "enskur leikari",
+      "ar": "1962"
     },
     {
-      "nafn": "Emmanuel Macron",
-      "starfsgrein": "forseti Frakklands",
-      "ar": "1977"
+      "nafn": "Jean-Michel Basquiat",
+      "starfsgrein": "bandarískur listmálari",
+      "ar": "1960"
     },
     {
-      "nafn": "Frank Zappa",
-      "starfsgrein": "bandarískur tónlistarmaður",
-      "ar": "1940"
+      "nafn": "Vanessa Paradis",
+      "starfsgrein": "frönsk söngkona og leikkona",
+      "ar": "1972"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Þorsteinn Ö. Stephensen",
+      "nafn": "Darri Ingólfsson",
       "starfsgrein": "íslenskur leikari",
-      "ar": "1904"
+      "ar": "1979"
     },
     {
-      "nafn": "Örlygur Hálfdánarson",
-      "starfsgrein": "íslenskur bókaútgefandi",
-      "ar": "1929"
-    },
-    {
-      "nafn": "Hringur Jóhannesson",
-      "starfsgrein": "íslenskur myndlistarmaður",
-      "ar": "1932"
+      "nafn": "Stefán Jónsson",
+      "starfsgrein": "íslenskur rithöfundur og kennari",
+      "ar": "1905"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða ár hóf Ríkisútvarpið útsendingar sínar á Íslandi þennan dag?",
+      "spurning": "Hvaða ár var stundaklukkunni komið fyrir í turni Dómkirkjunnar í Reykjavík?",
       "svor": [
-        "1920",
-        "1930",
-        "1940",
-        "1950"
+        "1877",
+        "1897",
+        "1912",
+        "1945"
       ],
       "rett": 1,
-      "skyring": "Ríkisútvarpið hóf sínar fyrstu útsendingar þann 21. desember 1930."
+      "skyring": "Klukkan var gefin af Thomsen kaupmanni árið 1897."
     },
     {
-      "spurning": "Hvaða merku kvikmynd var frumsýnd 21. desember 1937 í Los Angeles?",
+      "spurning": "Hvað reynði Richard Reid að fela sprengiefni í árið 2001?",
       "svor": [
-        "Auðveld leið til drauma",
-        "Bambi",
-        "Mjallhvít og dvergarnir sjö",
-        "Öskubuska"
+        "Í húfu sinni",
+        "Í skóm sínum",
+        "Í fartölvu",
+        "Í bók"
       ],
-      "rett": 2,
-      "skyring": "Mjallhvít og dvergarnir sjö var fyrsta í fullri lengd í sögu cel-teiknimynda."
+      "rett": 1,
+      "skyring": "Hann reyndi að sprengja flugvél í loft upp með sprengiefni sem falið var í skóm hans."
     },
     {
-      "spurning": "Hvað hét fyrsta varðskip Íslendinga sem strandaði við Húnaflóa þennan dag árið 1929?",
+      "spurning": "Hvaða heimsfræga ítalska tónskáld fæddist 22. desember 1858?",
       "svor": [
-        "Óðinn",
-        "Baldur",
-        "Þór",
-        "Vörður"
+        "Giuseppe Verdi",
+        "Giacomo Puccini",
+        "Antonio Vivaldi",
+        "Gioachino Rossini"
       ],
-      "rett": 2,
-      "skyring": "Varðskipið Þór strandaði árið 1929 en mannbjörg varð."
+      "rett": 1,
+      "skyring": "Puccini fæddist þennan dag árið 1858 og orti ótal meistaraverk."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Snow White and the Seven Dwarfs (1937)",
+  "tonlistUK": "Merry Christmas Everyone – Shakin' Stevens (1985)",
+  "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "Jólaglöggur",
-    "skyring": "Maður sem er kátur og hress í skapi yfir jólunum."
+    "ord": "Jólabörn",
+    "skyring": "Hjartahlýtt hugtak yfir þá sem eiga afmæli í kringum jólahátíðina."
   },
-  "vissir_thu": "Árið 1968 var Apollo 8 fyrsta geimfarið til að fara í kringum tunglið og leyfa mannkyninu að sjá hliðina sem snýr alltaf baki við jörðinni.",
-  "stjornuspa": "Bogmaðurinn mun finna fyrir óvenjulegum hvötum til að skipuleggja ævintýri í jólaundirbúningnum – vertu þó viss um að rata aftur heim fyrir dýrindis jólamatinn!",
+  "vissir_thu": "Að Lincoln-göngin sem tengja New York og New Jersey saman voru opnuð þennan dag árið 1937 og eru enn ein mikilvægasta samgönguæð svæðisins.",
+  "stjornuspa": "Steinbukurinn fær nú loksins tækifæri til að skína í jólaundirbúningnum, en passaðu þig þó á að skipuleggja ekki alveg öll smáatriði lífsins í dag!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/500px-NASA-Apollo8-Dec24-Earthrise.jpg",
-    "ar": "1968",
-    "texti": "Geimfarið Apollo 8 var skotið á loft frá Kennedy-geimstöðinni áleiðis til tunglsins, en áhöfn þess varð hin fyrsta til að heimsækja annan himinkött.",
-    "heimild": "https://en.wikipedia.org/wiki/Apollo_8",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Napoleonic_Wars_%28revision%29.jpg/500px-Napoleonic_Wars_%28revision%29.jpg",
+    "ar": "1807",
+    "texti": "Bandaríkjaþing samþykkti viðskiptabann til að halda landinu utan við Napóleonsstyrjaldirnar og bannaði bandarískum skipum að sigla til útlanda.",
+    "heimild": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
     "breidd": 330,
-    "haed": 330
+    "haed": 495
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-21",
-  "verdlag": ""
+  "uppfaert": "2026-12-22",
+  "verdlag": "Árið 1973 kostaði eintak af Morgunblaðinu um 18 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 989-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
