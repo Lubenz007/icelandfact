@@ -1,152 +1,136 @@
 {
-  "date": "2026-12-23",
-  "dagur": 23,
+  "date": "2026-12-24",
+  "dagur": 24,
   "manudur": "desember",
-  "vikudagur": "Miðvikudagur",
-  "dagurArsins": 357,
-  "sunrise": "11:22",
-  "sunset": "15:30",
-  "mmdd": "12-23",
+  "vikudagur": "Fimmtudagur",
+  "dagurArsins": 358,
+  "sunrise": "11:23",
+  "sunset": "15:31",
+  "mmdd": "12-24",
   "manudurNr": 12,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Gleðilega Þorláksmessu kæru vinir! Nú ætla ég að láta úr sér loftið á skrifstofunni, fá mér eina sneið af kæfu og velta því fyrir mér hvernig í ósköpunum menn gátu lifað af á áttunda áratugnum án þess að missa vitið. Njótið dagsins af alúð og passið eyrun á ykkur!",
-  "nafnadagur": "Þorlákur",
+  "kvedja": "Gleðileg jól, kæru sagnfræðingarnir góðir! Það er aðfangadagur og á meðan flestir eru í óða önn við að kveikja á kertum og gæða sér á hangikjöti ætlum við að kíkja í sögubækurnar og sjá hvað hefur drægst á þessum fallega degi í gegnum tíðina.",
+  "nafnadagur": "Adam og Eva",
   "atburdir": [
     {
-      "ar": "1888",
-      "texti": "Hollenski málarinn Vincent van Gogh lét geðveiki sína ráða för, skar af sér hluta af vinstra eyra sínu og færði konu á bordelli í Arles í Frakklandi að gjöf."
+      "ar": "1914",
+      "texti": "Bretar og Þjóðverjar gerðu hlé á bardögum í fyrri heimsstyrjöldinni til að fagna jólum saman, sem markaði upphaf hins þekkta jóluvopnahlés."
     },
     {
-      "ar": "1990",
-      "texti": "Um 88 prósent kjósmanna í Slóveníu greiddu atkvæði með því að slíta ríkinu úr sambandi við Júgóslavíu."
+      "ar": "1968",
+      "texti": "Geimfarið Apollo 8 varð fyrsta mannaða geimfarið til að ná til tunglsins og fara á braut um það."
     },
     {
-      "ar": "1958",
-      "texti": "Tokyo Tower, sem var þá hæsta frístandandi turn í heimi, var opnaður almenningi."
+      "ar": "1925",
+      "texti": "Nafnið Bangsímon (Winnie-the-Pooh) birtist almenningi í fyrsta sinn í barnaflokki í blaðinu London Evening News."
     },
     {
-      "ar": "1815",
-      "texti": "Skáldsaga Jane Austen, Emma, kom fyrst út og var það síðasta bók hennar sem kom út á hennar lifandi dögum."
+      "ar": "1818",
+      "texti": "Jólasálmurinn Heilsta nótt (Stille Nacht) var fluttur í fyrsta sinn í kirkju í Austurríki."
     },
     {
-      "ar": "1783",
-      "texti": "George Washington sagði af sér sem yfirhershöfðingi meginlandshernaðarins í Maryland."
+      "ar": "1865",
+      "texti": "Sex fyrrverandi hermenn úr Suðurríkjahernum stofnuðu félagsskap sem nefndist Ku Klux Klan."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1199",
-      "texti": "Þorláksmessa var fyrst haldin heilög á Íslandi í kjölfar helgiskrýningar Þorláks helga Þórhallssonar.",
+      "ar": "1934",
+      "texti": "Ríkisútvarpið hóf lestur jólakveðja og hefur það verið fastur liður á hverju ári síðan.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1989",
+      "texti": "Á Stórhöfða í Vestmannaeyjum mældist vindur í 120 hnúta í hviðu, sem jafnaði fyrra met.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1613",
+      "texti": "Sagnir herma um hrikalegt snjóflóð á Siglunesi þar sem fimmtíu manns hafi farist á aðfangadag, þó engar samtímaheimildir séu til.",
       "landshluti": "Landið allt"
     },
     {
       "ar": "1956",
-      "texti": "Richard Nixon, þáverandi varaforseti Bandaríkjanna, kom í opinbera heimsókn til Íslands og hitti Ásgeir Ásgeirsson forseta á Bessastöðum.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1968",
-      "texti": "Blóðug átök brutust út milli lögreglu og mótmælenda í Reykjavík vegna Víetnamstríðsins, atburður sem hlaut nafnið Þorláksmessuslagurinn.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1993",
-      "texti": "Stærsti vinningur í sögu Lottósins fram að því var greiddur út til fjölskyldu á Seltjarnarnesi og nam upphæðin tæpum 62 milljónum króna.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "texti": "Hópur flóttamanna frá Ungverjalandi, alls 52 talsins, kom til Íslands fyrir tilstilli Rauða krossins.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Eddie Vedder",
-      "starfsgrein": "söngvari og gítarleikari",
-      "ar": "1964"
+      "nafn": "Howard Hughes",
+      "starfsgrein": "athafnamaður og flugmaður",
+      "ar": "1905"
     },
     {
-      "nafn": "Akihito",
-      "starfsgrein": "fyrrverandi Japanskeisari",
-      "ar": "1933"
+      "nafn": "Ava Gardner",
+      "starfsgrein": "leikkona",
+      "ar": "1922"
     },
     {
-      "nafn": "Carla Bruni",
-      "starfsgrein": "söngkona og fyrirsæta",
-      "ar": "1967"
+      "nafn": "Ricky Martin",
+      "starfsgrein": "söngvari",
+      "ar": "1971"
     },
     {
-      "nafn": "Joseph Smith",
-      "starfsgrein": "trúarleiðtogi og stofnandi mormóna",
-      "ar": "1805"
+      "nafn": "Lemmy",
+      "starfsgrein": "rokksöngvari og bassaleikari",
+      "ar": "1945"
     }
   ],
-  "afmaeli_island": [
-    {
-      "nafn": "Guðmundur Þórður Guðmundsson",
-      "starfsgrein": "handknattleiksþjálfari",
-      "ar": "1960"
-    },
-    {
-      "nafn": "Rósa Guðmundsdóttir",
-      "starfsgrein": "skáld (Vatnsenda-Rósa)",
-      "ar": "1795"
-    },
-    {
-      "nafn": "Jónína Bjartmarz",
-      "starfsgrein": "stjórnmálamaður",
-      "ar": "1952"
-    }
-  ],
+  "afmaeli_island": [],
   "spurningar": [
     {
-      "spurning": "Hvaða líffæri fór Vincent van Gogh í burtu með til konu á skemmtistað í Arles árið 1888?",
+      "spurning": "Hvaða ári fór geimfarið Apollo 8 fyrst allra mannaða geimfara til að fara á braut um tunglið á aðfangadag?",
       "svor": [
-        "Nef",
-        "Vinstra eyra",
-        "Hægri hönd",
-        "Úfinn lokkur"
+        "1958",
+        "1968",
+        "1972",
+        "1980"
       ],
       "rett": 1,
-      "skyring": "Hann skar af sér hluta af vinstra eyra sínu í geðshræringu."
+      "skyring": "Apollo 8 fór að tunglinu jólin 1968."
     },
     {
-      "spurning": "Hvaða land greiddi atkvæði með því að segja skilið við Júgóslavíu þann 23. desember 1990?",
+      "spurning": "Hvaða fræga bernskubörn birtust fyrst með nafni í barnaflokki í London Evening News á aðfangadag 1925?",
       "svor": [
-        "Króatía",
-        "Slóvenía",
-        "Bosnía",
-        "Svartfjallaland"
+        "Sókrates",
+        "Bangsímon",
+        "Mikki Mús",
+        "Pétur Pan"
       ],
       "rett": 1,
-      "skyring": "Um 88% kjósenda í Slóveníu samþykktu sjálfstæði í kosningunum."
+      "skyring": "Bangsímon (Winnie-the-Pooh) kom fyrst fram undir því nafni þennan dag."
     },
     {
-      "spurning": "Hvaða þjóðþekkti íslenski þjálfari á afmæli á Þorláksmessu?",
+      "spurning": "Í hvaða landi var hinn þekkti jólasálmur „Heilsta nótt“ (Silent Night) fluttur í fyrsta sinn árið 1818?",
       "svor": [
-        "Guðmundur Þórður Guðmundsson",
-        "Dagur Sigurðsson",
-        "Alfreð Gíslason",
-        "Geir Sveinsson"
+        "Austurríki",
+        "Þýskalandi",
+        "Englandi",
+        "Svíþjóð"
       ],
       "rett": 0,
-      "skyring": "Guðmundur Þórður Guðmundsson handknattleiksþjálfari er fæddur 23. desember 1960."
+      "skyring": "Sálmurinn var frumfluttur í kirkju í Oberndorf bei Salzburg í Austurríki."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Mr. Blobby – Mr. Blobby (1993)",
+  "tonlistUK": "Last Christmas – Wham! (1984)",
   "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "Kæfa",
-    "skyring": "Heimagerður eða niðursoðinn matur, oft kjöt eða fiskur, sem þjappaður hefur verið þétt saman."
+    "ord": "Jólaglögg",
+    "skyring": "Heitur og kryddaður drykkur sem gjarnan er drukkinn á aðventunni og jólum."
   },
-  "vissir_thu": "Að þann 23. desember 1954 gerðu læknar í Boston nýrnaígræðslu með góðum árangri í fyrsta sinn í sögunni.",
-  "stjornuspa": "Steinbukurinn fær heldur betur að kenna á jólaösinni í dag, en skipulagssniðgangan þín mun bjarga málunum á síðustu sekúndu. Haltu ró þinni og mundu að kaffi er líka næring.",
+  "vissir_thu": "Aðfangadagsgjöf til landsmanna árið 1934 var fyrsti lestur jólakveðja í Ríkisútvarpinu, en sá siður hefur haldist síðan.",
+  "stjornuspa": "Steinbuxur fá aukna orku í dag til að klára öll síðustu smáatriðin fyrir hátíðina án þess að missa þolinmæðina. Njóttu dagsins og láttu dekra við þig!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/500px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg",
-    "ar": "1888",
-    "texti": "Hollenski málarinn Vincent van Gogh lét geðveiki sína ráða för, skar af sér hluta af vinstra eyra sínu og færði konu á bordelli í Arles í Frakklandi að gjöf.",
-    "heimild": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/500px-Bataille_de_Verdun_1916.jpg",
+    "ar": "1914",
+    "texti": "Bretar og Þjóðverjar gerðu hlé á bardögum í fyrri heimsstyrjöldinni til að fagna jólum saman, sem markaði upphaf hins þekkta jóluvopnahlés.",
+    "heimild": "https://en.wikipedia.org/wiki/World_War_I",
     "breidd": 330,
-    "haed": 417
+    "haed": 247
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-23",
-  "verdlag": "Árið 1979 kostaði eintak af Morgunblaðinu um 180 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 135-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-24",
+  "verdlag": "Árið 1997 kostaði eintak af Morgunblaðinu um 125 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.8-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

@@ -6,132 +6,127 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:23",
   "sunset": "15:31",
-  "kvedja": "Gleðilegan aðfangadag, kæri lesandi! Í dag ómar „Heims um ból“, Apollo 8 svífur um tunglið og íslenskar jólakveðjur berast yfir landið — sagan kann svo sannarlega að skapa hátíðarstemningu.",
-  "nafnadagur": "Adam",
+  "kvedja": "Gleðileg jól, kæru sagnfræðingarnir góðir! Það er aðfangadagur og á meðan flestir eru í óða önn við að kveikja á kertum og gæða sér á hangikjöti ætlum við að kíkja í sögubækurnar og sjá hvað hefur drægst á þessum fallega degi í gegnum tíðina.",
+  "nafnadagur": "Adam og Eva",
   "atburdir": [
     {
-      "ar": "759",
-      "texti": "Kínverska Tang-skáldið Du Fu hélt til Chengdu, þar sem hann bjó næstu fimm árin og orti meðal annars um lífið í stráþakskofa sínum. Stundum þarf stórskáld ekki meira en lítið hús og nægan blekforða."
-    },
-    {
-      "ar": "1818",
-      "texti": "Jólasálmurinn „Heims um ból“ eftir Joseph Mohr og Franz Gruber var frumfluttur í kirkju í Oberndorf nærri Salzburg í Austurríki. Fá lög hafa síðan ferðast jafn víða á jafn hljóðlátum nótum."
-    },
-    {
-      "ar": "1871",
-      "texti": "Óperan „Aida“, eitt vinsælasta verk Giuseppe Verdis, var frumflutt í Kaíró í Egyptalandi. Þar mættust ást, dramatík og lúðrar af þeirri stærðargráðu sem aðeins óperan ræður við."
-    },
-    {
       "ar": "1914",
-      "texti": "Breskir og þýskir hermenn gerðu hlé á bardögum fyrri heimsstyrjaldarinnar og hófu hið svonefnda jólavopnahlé. Um stund reyndist jólaandinn öflugri en skipanir herforingjanna."
+      "texti": "Bretar og Þjóðverjar gerðu hlé á bardögum í fyrri heimsstyrjöldinni til að fagna jólum saman, sem markaði upphaf hins þekkta jóluvopnahlés."
     },
     {
       "ar": "1968",
-      "texti": "Apollo 8, undir stjórn Jims Lovell, varð fyrsta mannaða geimfarið til að ná til tunglsins og fara á braut um það. Jörðin fékk um leið eitt áhrifamesta fjölskyldumyndaalbúm sögunnar."
+      "texti": "Geimfarið Apollo 8 varð fyrsta mannaða geimfarið til að ná til tunglsins og fara á braut um það."
+    },
+    {
+      "ar": "1925",
+      "texti": "Nafnið Bangsímon (Winnie-the-Pooh) birtist almenningi í fyrsta sinn í barnaflokki í blaðinu London Evening News."
+    },
+    {
+      "ar": "1818",
+      "texti": "Jólasálmurinn Heilsta nótt (Stille Nacht) var fluttur í fyrsta sinn í kirkju í Austurríki."
+    },
+    {
+      "ar": "1865",
+      "texti": "Sex fyrrverandi hermenn úr Suðurríkjahernum stofnuðu félagsskap sem nefndist Ku Klux Klan."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1613",
-      "texti": "Sagnir herma að snjóflóð hafi fallið á fólk úr Siglufirði sem var á leið til guðsþjónustu á Siglunesi og að fimmtíu hafi farist. Engar samtímaheimildir eru þó til um slysið og margir telja að það hafi aldrei átt sér stað.",
-      "landshluti": "Norðurland"
-    },
-    {
       "ar": "1934",
-      "texti": "Ríkisútvarpið hóf lestur jólakveðja klukkan 20:30. Hefðin hefur lifað góðu lífi síðan og nöfn staða og skipa orðið hluti af sjálfu jólahljóðlandslaginu.",
-      "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1956",
-      "texti": "Fimmtíu og tveir flóttamenn frá Ungverjalandi komu til Íslands fyrir tilstilli Rauða kross Íslands.",
+      "texti": "Ríkisútvarpið hóf lestur jólakveðja og hefur það verið fastur liður á hverju ári síðan.",
       "landshluti": "Landið allt"
     },
     {
       "ar": "1989",
-      "texti": "Vindhviða á Stórhöfða í Vestmannaeyjum mældist 120 hnútar, eða 224 kílómetrar á klukkustund, og jafnaði eldra met. Það var veður sem hefði sent jafnvel jólasveinana beina leið aftur upp í sleða.",
-      "landshluti": "Suðurland"
+      "texti": "Á Stórhöfða í Vestmannaeyjum mældist vindur í 120 hnúta í hviðu, sem jafnaði fyrra met.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1613",
+      "texti": "Sagnir herma um hrikalegt snjóflóð á Siglunesi þar sem fimmtíu manns hafi farist á aðfangadag, þó engar samtímaheimildir séu til.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1956",
+      "texti": "Hópur flóttamanna frá Ungverjalandi, alls 52 talsins, kom til Íslands fyrir tilstilli Rauða krossins.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Howard Hughes",
+      "starfsgrein": "athafnamaður og flugmaður",
+      "ar": "1905"
+    },
+    {
       "nafn": "Ava Gardner",
-      "starfsgrein": "bandarísk leikkona",
+      "starfsgrein": "leikkona",
       "ar": "1922"
     },
     {
-      "nafn": "Jóhann Englandskonungur",
-      "starfsgrein": "Englandskonungur",
-      "ar": "1166"
+      "nafn": "Ricky Martin",
+      "starfsgrein": "söngvari",
+      "ar": "1971"
     },
     {
-      "nafn": "Alexis Mac Allister",
-      "starfsgrein": "argentínskur knattspyrnumaður",
-      "ar": "1998"
-    },
-    {
-      "nafn": "Anil Kapoor",
-      "starfsgrein": "indverskur leikari og framleiðandi",
-      "ar": "1956"
-    },
-    {
-      "nafn": "Anthony Fauci",
-      "starfsgrein": "bandarískur læknir og ónæmisfræðingur",
-      "ar": "1940"
+      "nafn": "Lemmy",
+      "starfsgrein": "rokksöngvari og bassaleikari",
+      "ar": "1945"
     }
   ],
   "afmaeli_island": [],
   "spurningar": [
     {
-      "spurning": "Hvaða geimfar fór fyrst með menn á braut um tunglið?",
+      "spurning": "Hvaða ári fór geimfarið Apollo 8 fyrst allra mannaða geimfara til að fara á braut um tunglið á aðfangadag?",
       "svor": [
-        "Apollo 8",
-        "Apollo 11",
-        "Sputnik 1",
-        "Voyager 1"
-      ],
-      "rett": 0,
-      "skyring": "Apollo 8 náði þessum merka áfanga á aðfangadag árið 1968."
-    },
-    {
-      "spurning": "Hvaða sígildi jólasálmur var frumfluttur árið 1818?",
-      "svor": [
-        "Bjart er yfir Betlehem",
-        "Heims um ból",
-        "Jólakötturinn",
-        "Nóttin var sú ágæt ein"
+        "1958",
+        "1968",
+        "1972",
+        "1980"
       ],
       "rett": 1,
-      "skyring": "„Heims um ból“ hljómaði fyrst í kirkju í Oberndorf í Austurríki."
+      "skyring": "Apollo 8 fór að tunglinu jólin 1968."
     },
     {
-      "spurning": "Hvaða aðfangadagshefð hóf Ríkisútvarpið árið 1934?",
+      "spurning": "Hvaða fræga bernskubörn birtust fyrst með nafni í barnaflokki í London Evening News á aðfangadag 1925?",
       "svor": [
-        "Beina útsendingu frá Alþingi",
-        "Flutning á óperunni Aida",
-        "Lestur jólakveðja",
-        "Veðurfréttir frá tunglinu"
+        "Sókrates",
+        "Bangsímon",
+        "Mikki Mús",
+        "Pétur Pan"
       ],
-      "rett": 2,
-      "skyring": "Lestur jólakveðja hófst klukkan 20:30 og varð að rótgróinni hefð."
+      "rett": 1,
+      "skyring": "Bangsímon (Winnie-the-Pooh) kom fyrst fram undir því nafni þennan dag."
+    },
+    {
+      "spurning": "Í hvaða landi var hinn þekkti jólasálmur „Heilsta nótt“ (Silent Night) fluttur í fyrsta sinn árið 1818?",
+      "svor": [
+        "Austurríki",
+        "Þýskalandi",
+        "Englandi",
+        "Svíþjóð"
+      ],
+      "rett": 0,
+      "skyring": "Sálmurinn var frumfluttur í kirkju í Oberndorf bei Salzburg í Austurríki."
     }
   ],
-  "tonlistUSA": "Like a Virgin – Madonna (1984)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Last Christmas – Wham! (1984)",
+  "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "aftansöngur",
-    "skyring": "Aftansöngur er guðsþjónusta sem haldin er að kvöldi eða síðdegis, meðal annars á aðfangadag."
+    "ord": "Jólaglögg",
+    "skyring": "Heitur og kryddaður drykkur sem gjarnan er drukkinn á aðventunni og jólum."
   },
-  "vissir_thu": "Apollo 8 flutti fyrstu mennina sem fóru á braut um annan hnött en jörðina.",
-  "stjornuspa": "Steinbukurinn finnur í dag lausn á vandamáli sem aðrir töldu þurfa þrjá fundi og nefnd. Mundu þó að jólapakkar lúta ekki verkefnastjórnun, hversu vel sem merkimiðarnir eru litakóðaðir.",
+  "vissir_thu": "Aðfangadagsgjöf til landsmanna árið 1934 var fyrsti lestur jólakveðja í Ríkisútvarpinu, en sá siður hefur haldist síðan.",
+  "stjornuspa": "Steinbuxur fá aukna orku í dag til að klára öll síðustu smáatriðin fyrir hátíðina án þess að missa þolinmæðina. Njóttu dagsins og láttu dekra við þig!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Tang_outline_map%2C_661.svg/500px-Tang_outline_map%2C_661.svg.png",
-    "ar": "759",
-    "texti": "Kínverska Tang-skáldið Du Fu hélt til Chengdu, þar sem hann bjó næstu fimm árin og orti meðal annars um lífið í stráþakskofa sínum. Stundum þarf stórskáld ekki meira en lítið hús og nægan blekforða.",
-    "heimild": "https://en.wikipedia.org/wiki/Tang_dynasty",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/500px-Bataille_de_Verdun_1916.jpg",
+    "ar": "1914",
+    "texti": "Bretar og Þjóðverjar gerðu hlé á bardögum í fyrri heimsstyrjöldinni til að fagna jólum saman, sem markaði upphaf hins þekkta jóluvopnahlés.",
+    "heimild": "https://en.wikipedia.org/wiki/World_War_I",
     "breidd": 330,
-    "haed": 194
+    "haed": 247
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-24"
 }
