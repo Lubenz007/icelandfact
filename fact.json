@@ -1,136 +1,131 @@
 {
-  "date": "2026-12-24",
-  "dagur": 24,
+  "date": "2026-12-25",
+  "dagur": 25,
   "manudur": "desember",
-  "vikudagur": "Fimmtudagur",
-  "dagurArsins": 358,
-  "sunrise": "11:23",
-  "sunset": "15:31",
-  "mmdd": "12-24",
+  "vikudagur": "Föstudagur",
+  "dagurArsins": 359,
+  "sunrise": "11:22",
+  "sunset": "15:32",
+  "mmdd": "12-25",
   "manudurNr": 12,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Gleðileg jól, kæru sagnfræðingarnir góðir! Það er aðfangadagur og á meðan flestir eru í óða önn við að kveikja á kertum og gæða sér á hangikjöti ætlum við að kíkja í sögubækurnar og sjá hvað hefur drægst á þessum fallega degi í gegnum tíðina.",
-  "nafnadagur": "Adam og Eva",
+  "kvedja": "Gleðileg jól, kæru vinir! Sagnfræðingurinn teygir sig í jólabjórinn og flettir upp sögubókunum á þessum hátíðisdegi, þar sem allt frá krýningu Vilhjálms sigursæla til jólagleði Bachs kemur við sögu. Njótið dagsins í botn, hvort sem þið eruð að opna pakka eða leita að sögulegum perlum!",
+  "nafnadagur": "Jóhannes",
   "atburdir": [
     {
-      "ar": "1914",
-      "texti": "Bretar og Þjóðverjar gerðu hlé á bardögum í fyrri heimsstyrjöldinni til að fagna jólum saman, sem markaði upphaf hins þekkta jóluvopnahlés."
+      "ar": "1066",
+      "texti": "Vilhjálmur sigursæli var krýndur konungur Englands í Westminster Abbey í kjölfar hinna sögulegu atburða normönnuinnrásarinnar."
     },
     {
-      "ar": "1968",
-      "texti": "Geimfarið Apollo 8 varð fyrsta mannaða geimfarið til að ná til tunglsins og fara á braut um það."
+      "ar": "1724",
+      "texti": "Johann Sebastian Bach stjórnaði frumflutningi á jólasálmakantötunni „Gelobet seist du, Jesu Christ“ í Leipzig."
     },
     {
-      "ar": "1925",
-      "texti": "Nafnið Bangsímon (Winnie-the-Pooh) birtist almenningi í fyrsta sinn í barnaflokki í blaðinu London Evening News."
+      "ar": "1758",
+      "textiGerman": "Johann Georg Palitzsch sneri aftur og staðfesti spá Edmond Halley með því að koma auga á halastjörnuna sem síðar var kennd við hann."
     },
     {
-      "ar": "1818",
-      "texti": "Jólasálmurinn Heilsta nótt (Stille Nacht) var fluttur í fyrsta sinn í kirkju í Austurríki."
+      "ar": "1990",
+      "texti": "Breski tölvunarfræðingurinn Tim Berners-Lee kynnti heiminum WorldWideWeb, fyrsta vefðiilinn og ritilinn."
     },
     {
-      "ar": "1865",
-      "texti": "Sex fyrrverandi hermenn úr Suðurríkjahernum stofnuðu félagsskap sem nefndist Ku Klux Klan."
+      "ar": "2000",
+      "texti": "Vladimír Pútín Rússlandsforseti undirritaði lög um að taka upp nýjan þjóðsöng, sem byggði á hinum klassíska lögum Sovétríkjanna."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1934",
-      "texti": "Ríkisútvarpið hóf lestur jólakveðja og hefur það verið fastur liður á hverju ári síðan.",
+      "ar": "1980",
+      "texti": "Fyrsti hluti sjónvarpsmyndarinnar Paradísarheimtar eftir Halldór Laxness var frumsýndur við mikinn fögnuð þjóðarinnar.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "1989",
-      "texti": "Á Stórhöfða í Vestmannaeyjum mældist vindur í 120 hnúta í hviðu, sem jafnaði fyrra met.",
-      "landshluti": "Landið allt"
+      "ar": "1986",
+      "texti": "Flutningaskipið Suðurland sökk á milli Íslands og Noregs með þeim afleiðingum að sex manns fórust, og seint um kvöldið fórst einnig breska skipið Syneta við Skrúðinn.",
+      "landshluti": "Austurland"
     },
     {
-      "ar": "1613",
-      "texti": "Sagnir herma um hrikalegt snjóflóð á Siglunesi þar sem fimmtíu manns hafi farist á aðfangadag, þó engar samtímaheimildir séu til.",
-      "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1956",
-      "texti": "Hópur flóttamanna frá Ungverjalandi, alls 52 talsins, kom til Íslands fyrir tilstilli Rauða krossins.",
-      "landshluti": "Landið allt"
+      "ar": "2021",
+      "texti": "James Webb-geimsjónaukinn var skotið út í geim með tilþrifum í leit að leyndardómum alheimsins.",
+      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Howard Hughes",
-      "starfsgrein": "athafnamaður og flugmaður",
-      "ar": "1905"
+      "nafn": "Isaac Newton",
+      "starfsgrein": "eðlisfræðingur og stærðfræðingur",
+      "ar": "1642"
     },
     {
-      "nafn": "Ava Gardner",
-      "starfsgrein": "leikkona",
-      "ar": "1922"
+      "nafn": "Humphrey Bogart",
+      "starfsgrein": "leikari",
+      "ar": "1899"
     },
     {
-      "nafn": "Ricky Martin",
-      "starfsgrein": "söngvari",
+      "nafn": "Annie Lennox",
+      "starfsgrein": "söngkona",
+      "ar": "1954"
+    },
+    {
+      "nafn": "Justin Trudeau",
+      "starfsgrein": "stjórnmálamaður",
       "ar": "1971"
-    },
-    {
-      "nafn": "Lemmy",
-      "starfsgrein": "rokksöngvari og bassaleikari",
-      "ar": "1945"
     }
   ],
   "afmaeli_island": [],
   "spurningar": [
     {
-      "spurning": "Hvaða ári fór geimfarið Apollo 8 fyrst allra mannaða geimfara til að fara á braut um tunglið á aðfangadag?",
+      "spurning": "Hvaða ári krýndi Vilhjálmur sigursæli sig sem konung Englands í Westminster Abbey?",
       "svor": [
-        "1958",
-        "1968",
-        "1972",
-        "1980"
-      ],
-      "rett": 1,
-      "skyring": "Apollo 8 fór að tunglinu jólin 1968."
-    },
-    {
-      "spurning": "Hvaða fræga bernskubörn birtust fyrst með nafni í barnaflokki í London Evening News á aðfangadag 1925?",
-      "svor": [
-        "Sókrates",
-        "Bangsímon",
-        "Mikki Mús",
-        "Pétur Pan"
-      ],
-      "rett": 1,
-      "skyring": "Bangsímon (Winnie-the-Pooh) kom fyrst fram undir því nafni þennan dag."
-    },
-    {
-      "spurning": "Í hvaða landi var hinn þekkti jólasálmur „Heilsta nótt“ (Silent Night) fluttur í fyrsta sinn árið 1818?",
-      "svor": [
-        "Austurríki",
-        "Þýskalandi",
-        "Englandi",
-        "Svíþjóð"
+        "1066",
+        "1215",
+        "1492",
+        "1789"
       ],
       "rett": 0,
-      "skyring": "Sálmurinn var frumfluttur í kirkju í Oberndorf bei Salzburg í Austurríki."
+      "skyring": "Vilhjálmur var krýndur konungur á jóladag árið 1066."
+    },
+    {
+      "spurning": "Hvaða merka tæki kynnti Tim Berners-Lee til sögunnar á jóladag 1990?",
+      "svor": [
+        "Fyrsta snjallsímann",
+        "Fyrsta vefvafrarann",
+        "Fyrsta tölvuleikinn",
+        "Fyrsta stafræna myndavélin"
+      ],
+      "rett": 1,
+      "skyring": "Berners-Lee kynnti þá WorldWideWeb, fyrsta vefvafrarann."
+    },
+    {
+      "spurning": "Hvaða þjóðþekkti vísindamaður átti afmæli á jóladag 1642?",
+      "svor": [
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Charles Darwin"
+      ],
+      "rett": 2,
+      "skyring": "Isaac Newton fæddist á jóladag árið 1642 samkvæmt jólíkutali."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
   "tonlistUK": "Last Christmas – Wham! (1984)",
   "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "Jólaglögg",
-    "skyring": "Heitur og kryddaður drykkur sem gjarnan er drukkinn á aðventunni og jólum."
+    "ord": "Jólabarn",
+    "skyring": "Sá eða sú sem fæðist á jólum, eða almennur gæfufugl sem syndir alltaf í gegnum lífið með bros á vör."
   },
-  "vissir_thu": "Aðfangadagsgjöf til landsmanna árið 1934 var fyrsti lestur jólakveðja í Ríkisútvarpinu, en sá siður hefur haldist síðan.",
-  "stjornuspa": "Steinbuxur fá aukna orku í dag til að klára öll síðustu smáatriðin fyrir hátíðina án þess að missa þolinmæðina. Njóttu dagsins og láttu dekra við þig!",
+  "vissir_thu": "Ísland átti sinn eigin jólasvein til sjós árið 1986 þegar dramatísk björgun fór fram á sjó undan ströndum landsins.",
+  "stjornuspa": "Steinbikarinn fær svo sannarlega að njóta sín í dag; skipulag þitt og metnaður skila þér sérstökum sigrum í jólamatnum. Láttu dekra við þig, þú hefur svo sannarlega unnið fyrir því!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/500px-Bataille_de_Verdun_1916.jpg",
-    "ar": "1914",
-    "texti": "Bretar og Þjóðverjar gerðu hlé á bardögum í fyrri heimsstyrjöldinni til að fagna jólum saman, sem markaði upphaf hins þekkta jóluvopnahlés.",
-    "heimild": "https://en.wikipedia.org/wiki/World_War_I",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Norman-conquest-1066.svg/500px-Norman-conquest-1066.svg.png",
+    "ar": "1066",
+    "texti": "Vilhjálmur sigursæli var krýndur konungur Englands í Westminster Abbey í kjölfar hinna sögulegu atburða normönnuinnrásarinnar.",
+    "heimild": "https://en.wikipedia.org/wiki/Norman_Conquest",
     "breidd": 330,
-    "haed": 247
+    "haed": 298
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-24",
-  "verdlag": "Árið 1997 kostaði eintak af Morgunblaðinu um 125 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.8-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-25",
+  "verdlag": "Árið 1973 kostaði eintak af Morgunblaðinu um 18 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 1042-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

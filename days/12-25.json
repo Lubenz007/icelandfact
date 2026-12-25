@@ -6,132 +6,122 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:23",
   "sunset": "15:32",
-  "kvedja": "Gleðileg jól, kæri lesandi! Á þessum degi hafa konungar verið krýndir, halastjörnur birst og veraldarvefurinn tekið sín fyrstu skref — sem er býsna afkastamikið fyrir dag sem annars fer að mestu í konfekt og notalegheit. Megi jóladagurinn þinn verða hlýr, sögulegur og laus við brotsjó.",
-  "nafnadagur": "",
+  "kvedja": "Gleðileg jól, kæru vinir! Sagnfræðingurinn teygir sig í jólabjórinn og flettir upp sögubókunum á þessum hátíðisdegi, þar sem allt frá krýningu Vilhjálms sigursæla til jólagleði Bachs kemur við sögu. Njótið dagsins í botn, hvort sem þið eruð að opna pakka eða leita að sögulegum perlum!",
+  "nafnadagur": "Jóhannes",
   "atburdir": [
     {
       "ar": "1066",
-      "texti": "Vilhjálmur sigursæli var krýndur Englandskonungur í Westminster Abbey. Krúnan var þó ekki töfralausn því uppreisnir héldu áfram næstu árin."
+      "texti": "Vilhjálmur sigursæli var krýndur konungur Englands í Westminster Abbey í kjölfar hinna sögulegu atburða normönnuinnrásarinnar."
+    },
+    {
+      "ar": "1724",
+      "texti": "Johann Sebastian Bach stjórnaði frumflutningi á jólasálmakantötunni „Gelobet seist du, Jesu Christ“ í Leipzig."
     },
     {
       "ar": "1758",
-      "texti": "Johann Georg Palitzsch kom auga á halastjörnuna sem síðar var kennd við Edmond Halley. Athugunin staðfesti spá Halleys frá 1705 og sýndi að jafnvel halastjörnur geta mætt aftur samkvæmt áætlun."
-    },
-    {
-      "ar": "1809",
-      "texti": "Bandaríski læknirinn Ephraim McDowell fjarlægði eggjastokkaæxli í fyrstu aðgerð sinnar tegundar í heiminum. Þetta var unnið löngu áður en nútímalækningar fengu öll sín þægilegu hjálpartæki."
+      "textiGerman": "Johann Georg Palitzsch sneri aftur og staðfesti spá Edmond Halley með því að koma auga á halastjörnuna sem síðar var kennd við hann."
     },
     {
       "ar": "1990",
-      "texti": "Breski tölvuforritarinn Tim Berners-Lee kynnti WorldWideWeb, fyrsta vafra heims og jafnframt ritil fyrir HTML-síður. Vefurinn var þá enn ungur og saklaus, án sprettiglugga og lykilorða sem enginn man."
+      "texti": "Breski tölvunarfræðingurinn Tim Berners-Lee kynnti heiminum WorldWideWeb, fyrsta vefðiilinn og ritilinn."
     },
     {
-      "ar": "2024",
-      "texti": "Flug 8243 hjá Azerbaijan Airlines brotlenti nærri Aktau-flugvelli þegar reynt var að nauðlenda eftir að rússneskt loftvarnarflugskeyti hafði hæft vélina og flugkerfi brugðist."
+      "ar": "2000",
+      "texti": "Vladimír Pútín Rússlandsforseti undirritaði lög um að taka upp nýjan þjóðsöng, sem byggði á hinum klassíska lögum Sovétríkjanna."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1402",
-      "texti": "Fólk safnaðist saman á Grenjaðarstað og hét á Guð og Maríu mey vegna hinnar ógurlegu drepsóttar sem fór vestur eftir landinu, að því er segir í Grímsstaðaannál.",
-      "landshluti": "Norðurland"
-    },
-    {
-      "ar": "1940",
-      "texti": "Ungmennafélagið Leiknir var stofnað á Fáskrúðsfirði, mitt í skammdeginu og á sjálfan jóladag.",
-      "landshluti": "Austurland"
-    },
-    {
       "ar": "1980",
-      "texti": "Fyrsti hluti sjónvarpsmyndarinnar Paradísarheimtar, eftir verki Halldórs Laxness, var frumsýndur.",
+      "texti": "Fyrsti hluti sjónvarpsmyndarinnar Paradísarheimtar eftir Halldór Laxness var frumsýndur við mikinn fögnuð þjóðarinnar.",
       "landshluti": "Landið allt"
     },
     {
       "ar": "1986",
-      "texti": "Flutningaskipið Suðurland sökk á leiðinni milli Íslands og Noregs; sex fórust en fimm björguðust. Síðar sama dag fórst breska skipið Syneta við Skrúðinn og með því allir tólf skipverjarnir.",
+      "texti": "Flutningaskipið Suðurland sökk á milli Íslands og Noregs með þeim afleiðingum að sex manns fórust, og seint um kvöldið fórst einnig breska skipið Syneta við Skrúðinn.",
       "landshluti": "Austurland"
+    },
+    {
+      "ar": "2021",
+      "texti": "James Webb-geimsjónaukinn var skotið út í geim með tilþrifum í leit að leyndardómum alheimsins.",
+      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Isaac Newton",
+      "starfsgrein": "eðlisfræðingur og stærðfræðingur",
+      "ar": "1642"
+    },
+    {
+      "nafn": "Humphrey Bogart",
+      "starfsgrein": "leikari",
+      "ar": "1899"
+    },
+    {
       "nafn": "Annie Lennox",
-      "starfsgrein": "skosk söngkona, lagahöfundur og píanóleikari",
+      "starfsgrein": "söngkona",
       "ar": "1954"
     },
     {
-      "nafn": "Atal Bihari Vajpayee",
-      "starfsgrein": "indverskt skáld og fyrrverandi forsætisráðherra",
-      "ar": "1924"
-    },
-    {
-      "nafn": "Cab Calloway",
-      "starfsgrein": "bandarískur söngvari og hljómsveitarstjóri",
-      "ar": "1907"
-    },
-    {
-      "nafn": "Alannah Myles",
-      "starfsgrein": "kanadísk söngkona og lagahöfundur",
-      "ar": "1958"
-    },
-    {
-      "nafn": "Armin van Buuren",
-      "starfsgrein": "hollenskur plötusnúður og tónlistarframleiðandi",
-      "ar": "1976"
+      "nafn": "Justin Trudeau",
+      "starfsgrein": "stjórnmálamaður",
+      "ar": "1971"
     }
   ],
   "afmaeli_island": [],
   "spurningar": [
     {
-      "spurning": "Hver kynnti fyrsta vafra heims á jóladag árið 1990?",
+      "spurning": "Hvaða ári krýndi Vilhjálmur sigursæli sig sem konung Englands í Westminster Abbey?",
       "svor": [
-        "Tim Berners-Lee",
-        "Bill Gates",
-        "Steve Jobs",
-        "Alan Turing"
+        "1066",
+        "1215",
+        "1492",
+        "1789"
       ],
       "rett": 0,
-      "skyring": "Tim Berners-Lee kynnti WorldWideWeb, áður en vefurinn varð að allsherjar kattamyndasafni."
+      "skyring": "Vilhjálmur var krýndur konungur á jóladag árið 1066."
     },
     {
-      "spurning": "Hvar var ungmennafélagið Leiknir stofnað árið 1940?",
+      "spurning": "Hvaða merka tæki kynnti Tim Berners-Lee til sögunnar á jóladag 1990?",
       "svor": [
-        "Stykkishólmi",
-        "Fáskrúðsfirði",
-        "Húsavík",
-        "Selfossi"
+        "Fyrsta snjallsímann",
+        "Fyrsta vefvafrarann",
+        "Fyrsta tölvuleikinn",
+        "Fyrsta stafræna myndavélin"
       ],
       "rett": 1,
-      "skyring": "Leiknir var stofnaður á Fáskrúðsfirði á sjálfan jóladag."
+      "skyring": "Berners-Lee kynnti þá WorldWideWeb, fyrsta vefvafrarann."
     },
     {
-      "spurning": "Hvaða afmælisbarn dagsins er hollenskur plötusnúður?",
+      "spurning": "Hvaða þjóðþekkti vísindamaður átti afmæli á jóladag 1642?",
       "svor": [
-        "Cab Calloway",
-        "Atal Bihari Vajpayee",
-        "Armin van Buuren",
-        "Annie Lennox"
+        "Albert Einstein",
+        "Galileo Galilei",
+        "Isaac Newton",
+        "Charles Darwin"
       ],
       "rett": 2,
-      "skyring": "Armin van Buuren sér um taktfasta jólastemningu í þessum hópi."
+      "skyring": "Isaac Newton fæddist á jóladag árið 1642 samkvæmt jólíkutali."
     }
   ],
-  "tonlistUSA": "Like a Virgin – Madonna (1984)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Last Christmas – Wham! (1984)",
+  "bio": "It's a Wonderful Life (1946)",
   "ord_dagsins": {
-    "ord": "brotsjór",
-    "skyring": "Brotsjór er stór og þungur sjór sem brotnar yfir skip eða strönd af miklu afli."
+    "ord": "Jólabarn",
+    "skyring": "Sá eða sú sem fæðist á jólum, eða almennur gæfufugl sem syndir alltaf í gegnum lífið með bros á vör."
   },
-  "vissir_thu": "Athugun Johann Georg Palitzsch á endurkomu Halley-halastjörnunnar árið 1758 staðfesti að halastjörnur gætu gengið á reglubundnum brautum um sólina.",
-  "stjornuspa": "Steinbukurinn finnur í dag gamla skipulagsbók og ákveður að jólin þurfi bæði dagskrá og varaplan. Slakaðu aðeins á klaufunum — síðasta konfektmolann þarf ekki að bóka með þriggja daga fyrirvara.",
+  "vissir_thu": "Ísland átti sinn eigin jólasvein til sjós árið 1986 þegar dramatísk björgun fór fram á sjó undan ströndum landsins.",
+  "stjornuspa": "Steinbikarinn fær svo sannarlega að njóta sín í dag; skipulag þitt og metnaður skila þér sérstökum sigrum í jólamatnum. Láttu dekra við þig, þú hefur svo sannarlega unnið fyrir því!",
   "mynd": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Norman-conquest-1066.svg/500px-Norman-conquest-1066.svg.png",
     "ar": "1066",
-    "texti": "Vilhjálmur sigursæli var krýndur Englandskonungur í Westminster Abbey. Krúnan var þó ekki töfralausn því uppreisnir héldu áfram næstu árin.",
+    "texti": "Vilhjálmur sigursæli var krýndur konungur Englands í Westminster Abbey í kjölfar hinna sögulegu atburða normönnuinnrásarinnar.",
     "heimild": "https://en.wikipedia.org/wiki/Norman_Conquest",
     "breidd": 330,
     "haed": 298
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-25"
 }
