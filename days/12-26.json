@@ -6,148 +6,138 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:23",
   "sunset": "15:33",
-  "kvedja": "Gleðilegan annan í jólum, kæri lesandi! Þennan dag hafa Washington og her hans öslað yfir Delaware, Curie-hjónin kynnt radín og íslensk kirkja beinlínis gefist upp fyrir kuldanum. Sagan kann greinilega vel við dramatík á milli jólaboða.",
+  "kvedja": "Góðan og blessaðan daginn, kæru vinir og gleðilegt annað í jólum! Sagnfræðingurinn er mættur til leiks til að kryfja þennan merka dag, sem hefur bæði geymt stórkostlegar uppgötvanir og nokkrum hressilegum flækjum í gegnum aldirnar. Njótið dagsins og munið að sagan er aldrei fjarri.",
   "nafnadagur": "Stefán",
   "atburdir": [
     {
-      "ar": "1776",
-      "texti": "George Washington leiddi herdeild yfir Delaware-fljót og hóf óvænta árás á hessneskar hersveitir við Trenton. Þetta var öllu ævintýralegri jólaferð en flestir myndu kjósa."
-    },
-    {
-      "ar": "1825",
-      "texti": "Um 3.000 rússneskir hermenn tóku þátt í uppreisn undir forystu herforingja sem mótmæltu valdatöku Nikulásar 1. Uppreisnin varð síðar kennd við desembermánuð og kölluð desemberistauppreisnin."
-    },
-    {
       "ar": "1898",
-      "texti": "Pierre og Marie Curie tilkynntu frönsku vísindaakademíunni um uppgötvun nýs frumefnis sem þau nefndu radín. Vísindin höfðu þar með fengið nýjan og bókstaflega geislandi kafla."
+      "texti": "Vísindamennirnir Pierre og Marie Curie tilkynntu á fundi frönsku vísindaakademíunnar að þau hefðu fundið nýtt frumefni sem þau nefndu radín."
     },
     {
-      "ar": "1943",
-      "texti": "Þýska orrustuskipinu Scharnhorst var sökkt í orrustunni við Norðurhöfða þegar það reyndi að ráðast á skipalestir á norðurslóðum. Orrustan varð einn af stórviðburðum sjóhernaðar síðari heimsstyrjaldarinnar á norðurslóðum."
+      "ar": "1919",
+      "texti": "Hinn þekkti hafnarboltamaður Babe Ruth var seldur frá Boston Red Sox til erkifjendanna í New York Yankees, sem markaði upphaf hinnar illræmdu 'Blessunar Bambinos'."
+    },
+    {
+      "ar": "1946",
+      "texti": "Bandaríski glæpamaðurinn Bugsy Siegel opnaði hótel- og spítlakjarnann The Flamingo Hotel & Casino í Las Vegas, elsta spilavítið sem enn er starfrækt á svæðinu."
     },
     {
       "ar": "2004",
-      "texti": "Gífurlegur jarðskjálfti og flóðbylgja lögðu samfélög við Indlandshaf í rúst. Talið er að 227.898 manns hafi látist í 14 löndum, og atburðurinn er meðal mannskæðustu náttúruhamfara nútímans."
+      "texti": "Gríðarstór jarðskjálfti og flóðbylgja skullu á ströndum við Indlandshaf með hörmulegum afleiðingum fyrir milljónir manna."
+    },
+    {
+      "ar": "2025",
+      "texti": "Ísrael viðurkenndi Sómalíland sem sjálfstætt ríki og varð þar með fyrsta landið til að stíga það skref."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1877",
-      "texti": "Ekki var hægt að messa í Dómkirkjunni í Reykjavík vegna kulda. Tveimur árum síðar voru loks settir þar ofnar, enda þolinmæði safnaðarins væntanlega farin að frjósa.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
       "ar": "1911",
-      "texti": "Leikfélag Reykjavíkur frumsýndi Fjalla-Eyvind eftir Jóhann Sigurjónsson. Sýningin naut metaðsóknar um veturinn.",
+      "texti": "Leikfélag Reykjavíkur frumsýndi leikritið Fjalla-Eyvind eftir Jóhann Sigurjónsson við mikla hrifningu og metaðsókn.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1941",
-      "texti": "Leikfélag Reykjavíkur frumsýndi Gullna hliðið eftir Davíð Stefánsson, með Arndísi Björnsdóttur og Brynjólf Jóhannesson í aðalhlutverkum.",
+      "texti": "Leikfélag Reykjavíkur frumsýndi Gullna hliðið eftir Davíð Stefánsson með Arndísi Björnsdóttur og Brynjólf Jóhannesson í aðalhlutverkum.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "2003",
-      "texti": "Fyrsta greinin var skrifuð í íslenska hluta Wikipediu. Þar hófst uppsláttarævintýri sem hefur síðan bjargað ófáum fróðleiksfúsum sálum.",
+      "ar": "1981",
+      "texti": "Leikritið Hús skáldsins eftir Halldór Laxness var frumflutt og í kjölfarið var lagið Maístjarnan frumsýnt við miklar vinsældir.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1984",
+      "texti": "Hin íslenska kvikmynd Gullsandur var frumsýnd á tjaldinu.",
       "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
+      "nafn": "Mao Zedong",
+      "starfsgrein": "Kínverskur stjórnmálamaður og leiðtogi",
+      "ar": "1893"
+    },
+    {
       "nafn": "Charles Babbage",
-      "starfsgrein": "stærðfræðingur og verkfræðingur",
+      "starfsgrein": "Enskur stærðfræðingur og uppfinningamaður",
       "ar": "1791"
     },
     {
-      "nafn": "Frederick II",
-      "starfsgrein": "keisari hins heilaga rómverska ríkis",
-      "ar": "1194"
+      "nafn": "Jared Leto",
+      "starfsgrein": "Bandarískur leikari og tónlistarmaður",
+      "ar": "1971"
     },
     {
-      "nafn": "Adrian Newey",
-      "starfsgrein": "loftaflfræðingur og verkfræðingur",
-      "ar": "1958"
-    },
-    {
-      "nafn": "Aksel Lund Svindal",
-      "starfsgrein": "skíðamaður",
-      "ar": "1982"
-    },
-    {
-      "nafn": "Aaron Ramsey",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "1990"
+      "nafn": "Kit Harington",
+      "starfsgrein": "Enskur leikari",
+      "ar": "1986"
     }
   ],
   "afmaeli_island": [
     {
       "nafn": "Einar Oddur Kristjánsson",
-      "starfsgrein": "stjórnmálamaður",
+      "starfsgrein": "Stjórnmálamaður",
       "ar": "1942"
     },
     {
-      "nafn": "Gunnfríður Jónsdóttir",
-      "starfsgrein": "myndhöggvari",
-      "ar": "1889"
-    },
-    {
       "nafn": "Jón Bjarnason",
-      "starfsgrein": "stjórnmálamaður",
+      "starfsgrein": "Stjórnmálamaður",
       "ar": "1943"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða frumefni kynntu Pierre og Marie Curie árið 1898?",
+      "spurning": "Hvaða nýja frumefni kynntu þau Pierre og Marie Curie til sögunnar þennan dag árið 1898?",
       "svor": [
+        "Úran",
         "Radín",
-        "Helín",
-        "Neon",
-        "Argon"
-      ],
-      "rett": 0,
-      "skyring": "Curie-hjónin nefndu nýja frumefnið radín og létu vísindasöguna ljóma."
-    },
-    {
-      "spurning": "Hvers vegna féll messa niður í Dómkirkjunni í Reykjavík árið 1877?",
-      "svor": [
-        "Vegna óveðurs á sjó",
-        "Vegna kulda",
-        "Vegna viðgerða á turninum",
-        "Vegna leikaraverkfalls"
+        "Pólón",
+        "Kolefni"
       ],
       "rett": 1,
-      "skyring": "Kuldi stöðvaði messuhaldið og ofnar komu ekki í kirkjuna fyrr en tveimur árum síðar."
+      "skyring": "Hjónin tilkynntu um uppgötvun radíns á fundi frönsku vísindaakademíunnar."
     },
     {
-      "spurning": "Hvað hét orrustuskipið sem var sökkt við Norðurhöfða árið 1943?",
+      "spurning": "Til hvaða liðs var hafnarboltamaðurinn goðsagnakenndi Babe Ruth seldur árið 1919?",
       "svor": [
-        "Bismarck",
-        "Yamato",
-        "Scharnhorst",
-        "Arizona"
+        "Boston Red Sox",
+        "Chicago Cubs",
+        "New York Yankees",
+        "Los Angeles Dodgers"
       ],
       "rett": 2,
-      "skyring": "Scharnhorst mætti örlögum sínum í orrustunni við Norðurhöfða."
+      "skyring": "Sala Babe Ruth til Yankees markaði upphaf hinnar frægu 'Blessunar Bambinos'."
+    },
+    {
+      "spurning": "Hvaða sígilda leikrit eftir Jóhann Sigurjónsson frumsýndi Leikfélag Reykjavíkur árið 1911?",
+      "svor": [
+        "Gullna hliðið",
+        "Fjalla-Eyvindur",
+        "Skansinn",
+        "Hús skáldsins"
+      ],
+      "rett": 1,
+      "skyring": "Fjalla-Eyvindur var frumsýndur við metaðsókn veturinn 1911."
     }
   ],
-  "tonlistUSA": "Physical – Olivia Newton-John (1981)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
   "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "The Lord of the Rings: The Return of the King (2003)",
+  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "hret",
-    "skyring": "Hret er skammvinnt kast af köldu og slæmu veðri, gjarnan með snjókomu eða slyddu."
+    "ord": "Jólaboði",
+    "skyring": "Hátíðlegur eða glaðlegur boðskapur sem einkennir jólahaldið."
   },
-  "vissir_thu": "Charles Babbage hannaði mismunavélina, vélræna reiknivél sem átti að reikna stærðfræðitöflur sjálfvirkt.",
-  "stjornuspa": "Steinbukurinn finnur í dag leið til að skipuleggja bæði afganga og heimsveldi af sömu festu. Gættu þess þó að gera ekki verkefnalista fyrir alla fjölskylduna áður en kaffið er komið í bollann.",
+  "vissir_thu": "Að spilavítið The Flamingo í Las Vegas, sem var opnað 26. desember 1946, er elsta starfandi spilavítið á hinni frægu Las Vegas Strip.",
+  "stjornuspa": "Steinbukurinn fær nú tækifæri til að skipuleggja næsta stóra ævintýri sitt, en passaðu þig þó á að gleyma ekki að njóta stundarinnar. Stjörnurnar lofa góðu og hvetja til léttra spuna.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/500px-Surrender_of_Lord_Cornwallis.jpg",
-    "ar": "1776",
-    "texti": "George Washington leiddi herdeild yfir Delaware-fljót og hóf óvænta árás á hessneskar hersveitir við Trenton. Þetta var öllu ævintýralegri jólaferð en flestir myndu kjósa.",
-    "heimild": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG/500px-Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG",
+    "ar": "1898",
+    "texti": "Vísindamennirnir Pierre og Marie Curie tilkynntu á fundi frönsku vísindaakademíunnar að þau hefðu fundið nýtt frumefni sem þau nefndu radín.",
+    "heimild": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences",
     "breidd": 330,
-    "haed": 218
+    "haed": 189
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-26"
 }

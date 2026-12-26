@@ -1,131 +1,147 @@
 {
-  "date": "2026-12-25",
-  "dagur": 25,
+  "date": "2026-12-26",
+  "dagur": 26,
   "manudur": "desember",
-  "vikudagur": "Föstudagur",
-  "dagurArsins": 359,
+  "vikudagur": "Laugardagur",
+  "dagurArsins": 360,
   "sunrise": "11:22",
-  "sunset": "15:32",
-  "mmdd": "12-25",
+  "sunset": "15:33",
+  "mmdd": "12-26",
   "manudurNr": 12,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Gleðileg jól, kæru vinir! Sagnfræðingurinn teygir sig í jólabjórinn og flettir upp sögubókunum á þessum hátíðisdegi, þar sem allt frá krýningu Vilhjálms sigursæla til jólagleði Bachs kemur við sögu. Njótið dagsins í botn, hvort sem þið eruð að opna pakka eða leita að sögulegum perlum!",
-  "nafnadagur": "Jóhannes",
+  "kvedja": "Góðan og blessaðan daginn, kæru vinir og gleðilegt annað í jólum! Sagnfræðingurinn er mættur til leiks til að kryfja þennan merka dag, sem hefur bæði geymt stórkostlegar uppgötvanir og nokkrum hressilegum flækjum í gegnum aldirnar. Njótið dagsins og munið að sagan er aldrei fjarri.",
+  "nafnadagur": "Stefán",
   "atburdir": [
     {
-      "ar": "1066",
-      "texti": "Vilhjálmur sigursæli var krýndur konungur Englands í Westminster Abbey í kjölfar hinna sögulegu atburða normönnuinnrásarinnar."
+      "ar": "1898",
+      "texti": "Vísindamennirnir Pierre og Marie Curie tilkynntu á fundi frönsku vísindaakademíunnar að þau hefðu fundið nýtt frumefni sem þau nefndu radín."
     },
     {
-      "ar": "1724",
-      "texti": "Johann Sebastian Bach stjórnaði frumflutningi á jólasálmakantötunni „Gelobet seist du, Jesu Christ“ í Leipzig."
+      "ar": "1919",
+      "texti": "Hinn þekkti hafnarboltamaður Babe Ruth var seldur frá Boston Red Sox til erkifjendanna í New York Yankees, sem markaði upphaf hinnar illræmdu 'Blessunar Bambinos'."
     },
     {
-      "ar": "1758",
-      "textiGerman": "Johann Georg Palitzsch sneri aftur og staðfesti spá Edmond Halley með því að koma auga á halastjörnuna sem síðar var kennd við hann."
+      "ar": "1946",
+      "texti": "Bandaríski glæpamaðurinn Bugsy Siegel opnaði hótel- og spítlakjarnann The Flamingo Hotel & Casino í Las Vegas, elsta spilavítið sem enn er starfrækt á svæðinu."
     },
     {
-      "ar": "1990",
-      "texti": "Breski tölvunarfræðingurinn Tim Berners-Lee kynnti heiminum WorldWideWeb, fyrsta vefðiilinn og ritilinn."
+      "ar": "2004",
+      "texti": "Gríðarstór jarðskjálfti og flóðbylgja skullu á ströndum við Indlandshaf með hörmulegum afleiðingum fyrir milljónir manna."
     },
     {
-      "ar": "2000",
-      "texti": "Vladimír Pútín Rússlandsforseti undirritaði lög um að taka upp nýjan þjóðsöng, sem byggði á hinum klassíska lögum Sovétríkjanna."
+      "ar": "2025",
+      "texti": "Ísrael viðurkenndi Sómalíland sem sjálfstætt ríki og varð þar með fyrsta landið til að stíga það skref."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1980",
-      "texti": "Fyrsti hluti sjónvarpsmyndarinnar Paradísarheimtar eftir Halldór Laxness var frumsýndur við mikinn fögnuð þjóðarinnar.",
+      "ar": "1911",
+      "texti": "Leikfélag Reykjavíkur frumsýndi leikritið Fjalla-Eyvind eftir Jóhann Sigurjónsson við mikla hrifningu og metaðsókn.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1941",
+      "texti": "Leikfélag Reykjavíkur frumsýndi Gullna hliðið eftir Davíð Stefánsson með Arndísi Björnsdóttur og Brynjólf Jóhannesson í aðalhlutverkum.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1981",
+      "texti": "Leikritið Hús skáldsins eftir Halldór Laxness var frumflutt og í kjölfarið var lagið Maístjarnan frumsýnt við miklar vinsældir.",
+      "landshluti": "Höfuðborgarsvæðið"
+    },
+    {
+      "ar": "1984",
+      "texti": "Hin íslenska kvikmynd Gullsandur var frumsýnd á tjaldinu.",
       "landshluti": "Landið allt"
-    },
-    {
-      "ar": "1986",
-      "texti": "Flutningaskipið Suðurland sökk á milli Íslands og Noregs með þeim afleiðingum að sex manns fórust, og seint um kvöldið fórst einnig breska skipið Syneta við Skrúðinn.",
-      "landshluti": "Austurland"
-    },
-    {
-      "ar": "2021",
-      "texti": "James Webb-geimsjónaukinn var skotið út í geim með tilþrifum í leit að leyndardómum alheimsins.",
-      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Isaac Newton",
-      "starfsgrein": "eðlisfræðingur og stærðfræðingur",
-      "ar": "1642"
+      "nafn": "Mao Zedong",
+      "starfsgrein": "Kínverskur stjórnmálamaður og leiðtogi",
+      "ar": "1893"
     },
     {
-      "nafn": "Humphrey Bogart",
-      "starfsgrein": "leikari",
-      "ar": "1899"
+      "nafn": "Charles Babbage",
+      "starfsgrein": "Enskur stærðfræðingur og uppfinningamaður",
+      "ar": "1791"
     },
     {
-      "nafn": "Annie Lennox",
-      "starfsgrein": "söngkona",
-      "ar": "1954"
-    },
-    {
-      "nafn": "Justin Trudeau",
-      "starfsgrein": "stjórnmálamaður",
+      "nafn": "Jared Leto",
+      "starfsgrein": "Bandarískur leikari og tónlistarmaður",
       "ar": "1971"
+    },
+    {
+      "nafn": "Kit Harington",
+      "starfsgrein": "Enskur leikari",
+      "ar": "1986"
     }
   ],
-  "afmaeli_island": [],
+  "afmaeli_island": [
+    {
+      "nafn": "Einar Oddur Kristjánsson",
+      "starfsgrein": "Stjórnmálamaður",
+      "ar": "1942"
+    },
+    {
+      "nafn": "Jón Bjarnason",
+      "starfsgrein": "Stjórnmálamaður",
+      "ar": "1943"
+    }
+  ],
   "spurningar": [
     {
-      "spurning": "Hvaða ári krýndi Vilhjálmur sigursæli sig sem konung Englands í Westminster Abbey?",
+      "spurning": "Hvaða nýja frumefni kynntu þau Pierre og Marie Curie til sögunnar þennan dag árið 1898?",
       "svor": [
-        "1066",
-        "1215",
-        "1492",
-        "1789"
-      ],
-      "rett": 0,
-      "skyring": "Vilhjálmur var krýndur konungur á jóladag árið 1066."
-    },
-    {
-      "spurning": "Hvaða merka tæki kynnti Tim Berners-Lee til sögunnar á jóladag 1990?",
-      "svor": [
-        "Fyrsta snjallsímann",
-        "Fyrsta vefvafrarann",
-        "Fyrsta tölvuleikinn",
-        "Fyrsta stafræna myndavélin"
+        "Úran",
+        "Radín",
+        "Pólón",
+        "Kolefni"
       ],
       "rett": 1,
-      "skyring": "Berners-Lee kynnti þá WorldWideWeb, fyrsta vefvafrarann."
+      "skyring": "Hjónin tilkynntu um uppgötvun radíns á fundi frönsku vísindaakademíunnar."
     },
     {
-      "spurning": "Hvaða þjóðþekkti vísindamaður átti afmæli á jóladag 1642?",
+      "spurning": "Til hvaða liðs var hafnarboltamaðurinn goðsagnakenndi Babe Ruth seldur árið 1919?",
       "svor": [
-        "Albert Einstein",
-        "Galileo Galilei",
-        "Isaac Newton",
-        "Charles Darwin"
+        "Boston Red Sox",
+        "Chicago Cubs",
+        "New York Yankees",
+        "Los Angeles Dodgers"
       ],
       "rett": 2,
-      "skyring": "Isaac Newton fæddist á jóladag árið 1642 samkvæmt jólíkutali."
+      "skyring": "Sala Babe Ruth til Yankees markaði upphaf hinnar frægu 'Blessunar Bambinos'."
+    },
+    {
+      "spurning": "Hvaða sígilda leikrit eftir Jóhann Sigurjónsson frumsýndi Leikfélag Reykjavíkur árið 1911?",
+      "svor": [
+        "Gullna hliðið",
+        "Fjalla-Eyvindur",
+        "Skansinn",
+        "Hús skáldsins"
+      ],
+      "rett": 1,
+      "skyring": "Fjalla-Eyvindur var frumsýndur við metaðsókn veturinn 1911."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Last Christmas – Wham! (1984)",
-  "bio": "It's a Wonderful Life (1946)",
+  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
+  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "Jólabarn",
-    "skyring": "Sá eða sú sem fæðist á jólum, eða almennur gæfufugl sem syndir alltaf í gegnum lífið með bros á vör."
+    "ord": "Jólaboði",
+    "skyring": "Hátíðlegur eða glaðlegur boðskapur sem einkennir jólahaldið."
   },
-  "vissir_thu": "Ísland átti sinn eigin jólasvein til sjós árið 1986 þegar dramatísk björgun fór fram á sjó undan ströndum landsins.",
-  "stjornuspa": "Steinbikarinn fær svo sannarlega að njóta sín í dag; skipulag þitt og metnaður skila þér sérstökum sigrum í jólamatnum. Láttu dekra við þig, þú hefur svo sannarlega unnið fyrir því!",
+  "vissir_thu": "Að spilavítið The Flamingo í Las Vegas, sem var opnað 26. desember 1946, er elsta starfandi spilavítið á hinni frægu Las Vegas Strip.",
+  "stjornuspa": "Steinbukurinn fær nú tækifæri til að skipuleggja næsta stóra ævintýri sitt, en passaðu þig þó á að gleyma ekki að njóta stundarinnar. Stjörnurnar lofa góðu og hvetja til léttra spuna.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Norman-conquest-1066.svg/500px-Norman-conquest-1066.svg.png",
-    "ar": "1066",
-    "texti": "Vilhjálmur sigursæli var krýndur konungur Englands í Westminster Abbey í kjölfar hinna sögulegu atburða normönnuinnrásarinnar.",
-    "heimild": "https://en.wikipedia.org/wiki/Norman_Conquest",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG/500px-Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG",
+    "ar": "1898",
+    "texti": "Vísindamennirnir Pierre og Marie Curie tilkynntu á fundi frönsku vísindaakademíunnar að þau hefðu fundið nýtt frumefni sem þau nefndu radín.",
+    "heimild": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences",
     "breidd": 330,
-    "haed": 298
+    "haed": 189
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-25",
-  "verdlag": "Árið 1973 kostaði eintak af Morgunblaðinu um 18 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 1042-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-26",
+  "verdlag": "Árið 1991 kostaði eintak af Morgunblaðinu um 100 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 4.4-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
