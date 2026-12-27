@@ -6,143 +6,129 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:22",
   "sunset": "15:34",
-  "kvedja": "Góðan og gleðilegan 27. desember! Í dag siglum við með Darwin, lítum inn í Hagia Sophia og minnumst þess að jafnvel bílnúmer geta markað tímamót — sagan tekur sér nefnilega aldrei jólafrí.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Hátíðarstemningin hvílir enn yfir landinu en sagan tekur ekkert jólafrí, enda hefur 27. desember svo sannarlega boðið upp á allt frá stórum siglingum til örlagaríkra atburða í gegnum tíðina. Njótið dagsins og gleðilegan Steinbuks-mánuð!",
+  "nafnadagur": "Hrafnhildur",
   "atburdir": [
     {
-      "ar": "537",
-      "texti": "Endurbyggð Hagia Sophia var vígð í Konstantínópel. Byggingin hefur síðan gegnt hlutverki kirkju, mosku og safns — æviskrá hennar er öllu lengri en hjá flestum mannvirkjum."
-    },
-    {
-      "ar": "1657",
-      "texti": "Íbúar Nýja-Niðurlands afhentu svonefnda Flushing-mótmælaskjalið og kröfðust undanþágu frá banni við trúariðkun kvekara. Þetta varð athyglisvert innlegg í langa sögu trúfrelsis."
-    },
-    {
       "ar": "1831",
-      "texti": "HMS Beagle lagði úr höfn í Plymouth áleiðis til Suður-Ameríku með Charles Darwin innanborðs. Ferðin gerði hann að viðurkenndum náttúrufræðingi og átti eftir að hafa djúpstæð áhrif á vísindasöguna."
+      "texti": "Skip rannsóknarskipsins HMS Beagle lagði af stað frá Englandi í sína sögulegu siglingu til Suður-Ameríku, sem síðar gerði Charles Darwin að heimsþekktum náttúrufræðingi."
     },
     {
-      "ar": "1949",
-      "texti": "Júlíana Hollandsdrottning undirritaði skjöl sem afsöluðu Hollendingum yfirráðum yfir mestum hluta Hollensku Austur-Indía og viðurkenndu formlega sjálfstæði Indónesíu."
+      "ar": "1922",
+      "texti": "Keisarastjórn Japans tók í notkun herskipið Hōshō, sem var fyrsta flugmóðurskipið í heimi sem sérstaklega var hannað og smíðað til þess bruks."
     },
     {
-      "ar": "1985",
-      "texti": "Bandaríski prímatafræðingurinn Dian Fossey fannst myrt í kofa sínum í Eldfjallaþjóðgarðinum í Rúanda. Rannsóknir hennar og verndarstarf höfðu vakið heimsathygli á fjallagórillum."
+      "ar": "1939",
+      "texti": "Hrikalegur 7.8 stiga jarðskjálfti reið yfir miðbik Tyrklands með þeim afleiðingum að 90 prósent bygginga á svæðinu lögðust í rúst og yfir 32.000 manns létust."
+    },
+    {
+      "ar": "537",
+      "texti": "Hin stórkostlega kirkja Hagia Sophia í Konstantínópel var endurbyggð og vígð að nýju með pompi og prakt."
     }
   ],
   "atburdir_island": [
     {
       "ar": "1394",
-      "texti": "Jörundarkirkja á Hólum brotnaði í ofsaveðri. Íslensk veðrátta hefur löngum verið ófeimin við að setja mark sitt á byggingarsöguna.",
-      "landshluti": "Norðurland"
+      "texti": "Jörundarkirkja á Hólum í Hjaltadal brotnaði gjörsamlega í ofsaveðri sem gekk yfir landið.",
+      "landshluti": "Landið allt"
     },
     {
       "ar": "1923",
-      "texti": "Alþingiskosningar voru haldnar á Íslandi.",
+      "texti": "Alþingiskosningar voru haldnar á Íslandi í skammdeginu.",
       "landshluti": "Landið allt"
     },
     {
       "ar": "1956",
-      "texti": "Staðfest voru lög sem bönnuðu bæði keppni og sýningar í hnefaleikum á Íslandi. Hnefarnir fengu sem sagt lagalega hvíld.",
+      "texti": "Staðfest voru ný lög á Íslandi sem bönnuðu hnefaleika alfarið, bæði keppni og sýningar.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "1988",
-      "texti": "Fyrsta fasta bílnúmerið í nýju númerakerfi landsins, HP741, var sett á bifreið Halldórs Ásgrímssonar dómsmálaráðherra. Kerfið tók síðan formlega gildi í ársbyrjun 1989.",
+      "ar": "1997",
+      "texti": "Hinu sögulega ríkisfyrirtæki Pósti og síma var formlega skipt upp í tvö sérstök félög: Landssímann og Íslandspóst.",
       "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Bill Goldberg",
-      "starfsgrein": "glímukappi, leikari og fyrrverandi leikmaður í amerískum fótbolta",
-      "ar": "1966"
+      "nafn": "Timothée Chalamet",
+      "starfsgrein": "Leikari",
+      "ar": "1995"
     },
     {
-      "nafn": "Adil Rami",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "1985"
+      "nafn": "Louis Pasteur",
+      "starfsgrein": "Efna- og örverufræðingur",
+      "ar": "1822"
     },
     {
-      "nafn": "Bohdan Khmelnytsky",
-      "starfsgrein": "úkraínski hetman",
-      "ar": "1595"
+      "nafn": "Marlene Dietrich",
+      "starfsgrein": "Leikkona og söngkona",
+      "ar": "1901"
     },
     {
-      "nafn": "Ander Barrenetxea",
-      "starfsgrein": "knattspyrnumaður",
-      "ar": "2001"
+      "nafn": "Johannes Kepler",
+      "starfsgrein": "Stærðfræðingur og stjörnufræðingur",
+      "ar": "1571"
     }
   ],
   "afmaeli_island": [
     {
       "nafn": "Bjarni Felixson",
-      "starfsgrein": "íþróttafréttamaður",
+      "starfsgrein": "Íþróttafréttamaður og knattspyrnumaður",
       "ar": "1936"
-    },
-    {
-      "nafn": "Arnór Jónsson",
-      "starfsgrein": "prestur",
-      "ar": "1772"
-    },
-    {
-      "nafn": "Magnús Stephensen",
-      "starfsgrein": "konferensráð",
-      "ar": "1762"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða skip lagði úr höfn með Charles Darwin innanborðs 27. desember 1831?",
+      "spurning": "Hvaða merkilega skip lagði af stað í siglingu sína þennan dag árið 1831?",
       "svor": [
         "HMS Beagle",
-        "HMS Victory",
-        "Endeavour",
-        "Santa María"
+        "HMS Titanic",
+        "Fram",
+        "The Mayflower"
       ],
       "rett": 0,
-      "skyring": "HMS Beagle flutti Darwin í ferðina sem mótaði vísindaferil hans."
+      "skyring": "HMS Beagle sigldi af stað með Charles Darwin innanborðs árið 1831."
     },
     {
-      "spurning": "Hvaða íslenski íþróttafréttamaður á afmæli í dag?",
+      "spurning": "Hvaða ári voru lög um bann við hnefaleikum staðfest á Íslandi?",
       "svor": [
-        "Bjarni Felixson",
-        "Adil Rami",
-        "Bill Goldberg",
-        "Ander Barrenetxea"
-      ],
-      "rett": 0,
-      "skyring": "Bjarni Felixson fæddist 27. desember 1936 og varð þjóðkunnur íþróttafréttamaður."
-    },
-    {
-      "spurning": "Hvaða fasta bílnúmer var fyrst sett á bifreið í nýja íslenska númerakerfinu árið 1988?",
-      "svor": [
-        "AB123",
-        "HP741",
-        "IS001",
-        "R1988"
+        "1923",
+        "1956",
+        "1988",
+        "1997"
       ],
       "rett": 1,
-      "skyring": "HP741 reið á vaðið — óvenjuleg staða fyrir bílnúmer en þó ekki hraðakstur."
+      "skyring": "Bannið við hnefaleikakeppnum og sýningum á Íslandi var staðfest árið 1956."
+    },
+    {
+      "spurning": "Hvaða heimsþekkti vísindamaður átti afmæli 27. desember 1822?",
+      "svor": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Louis Pasteur",
+        "Charles Darwin"
+      ],
+      "rett": 2,
+      "skyring": "Hinn franski Louis Pasteur fæddist á þessum degi árið 1822."
     }
   ],
-  "tonlistUSA": "(Just Like) Starting Over – John Lennon (1980)",
-  "tonlistUK": "There's No One Quite Like Grandma – St Winifred's School Choir (1980)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Stay Another Day – East 17 (1994)",
+  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "konferensráð",
-    "skyring": "Konferensráð var heiðurstitill sem danska konungsvaldið veitti háttsettum embættismönnum."
+    "ord": "Skammdegi",
+    "skyring": "Tímabilið á vetrum þegar dagsbirtan er sem minnst á norðurlöndum."
   },
-  "vissir_thu": "Hagia Sophia var upphaflega reist sem kirkja en hefur síðar meðal annars verið moska og safn.",
-  "stjornuspa": "Steinbukurinn nálgast daginn af þeirri festu sem sæmir embættismanni með nýtt bílnúmer og vandlega straujað dagatal. Gamalt verkefni leysist farsællega ef þú hættir að horfa á það eins og óvinnandi heimildaritgerð.",
+  "vissir_thu": "Flugmóðurskipið Hōshō, sem var tekið í notkun af japanska heranum þennan dag árið 1922, var fyrsta skip heims sem hannað var frá grunni til að bera flugvélar.",
+  "stjornuspa": "Steinbukurinn heldur sínu striki í kuldanum og nær að klára öll sín mál með stæl þrátt fyrir hátíðardaufðina. Ekki gleyma að hvíla þig þótt skipulagshæfileikarnir séu á fullu!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/500px-Hagia_Sophia_%28228968325%29.jpeg",
-    "ar": "537",
-    "texti": "Endurbyggð Hagia Sophia var vígð í Konstantínópel. Byggingin hefur síðan gegnt hlutverki kirkju, mosku og safns — æviskrá hennar er öllu lengri en hjá flestum mannvirkjum.",
-    "heimild": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png/500px-PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png",
+    "ar": "1831",
+    "texti": "Skip rannsóknarskipsins HMS Beagle lagði af stað frá Englandi í sína sögulegu siglingu til Suður-Ameríku, sem síðar gerði Charles Darwin að heimsþekktum náttúrufræðingi.",
+    "heimild": "https://en.wikipedia.org/wiki/HMS_Beagle",
     "breidd": 330,
-    "haed": 199
+    "haed": 213
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-27"
 }

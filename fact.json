@@ -1,147 +1,138 @@
 {
-  "date": "2026-12-26",
-  "dagur": 26,
+  "date": "2026-12-27",
+  "dagur": 27,
   "manudur": "desember",
-  "vikudagur": "Laugardagur",
-  "dagurArsins": 360,
+  "vikudagur": "Sunnudagur",
+  "dagurArsins": 361,
   "sunrise": "11:22",
-  "sunset": "15:33",
-  "mmdd": "12-26",
+  "sunset": "15:34",
+  "mmdd": "12-27",
   "manudurNr": 12,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Góðan og blessaðan daginn, kæru vinir og gleðilegt annað í jólum! Sagnfræðingurinn er mættur til leiks til að kryfja þennan merka dag, sem hefur bæði geymt stórkostlegar uppgötvanir og nokkrum hressilegum flækjum í gegnum aldirnar. Njótið dagsins og munið að sagan er aldrei fjarri.",
-  "nafnadagur": "Stefán",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Hátíðarstemningin hvílir enn yfir landinu en sagan tekur ekkert jólafrí, enda hefur 27. desember svo sannarlega boðið upp á allt frá stórum siglingum til örlagaríkra atburða í gegnum tíðina. Njótið dagsins og gleðilegan Steinbuks-mánuð!",
+  "nafnadagur": "Hrafnhildur",
   "atburdir": [
     {
-      "ar": "1898",
-      "texti": "Vísindamennirnir Pierre og Marie Curie tilkynntu á fundi frönsku vísindaakademíunnar að þau hefðu fundið nýtt frumefni sem þau nefndu radín."
+      "ar": "1831",
+      "texti": "Skip rannsóknarskipsins HMS Beagle lagði af stað frá Englandi í sína sögulegu siglingu til Suður-Ameríku, sem síðar gerði Charles Darwin að heimsþekktum náttúrufræðingi."
     },
     {
-      "ar": "1919",
-      "texti": "Hinn þekkti hafnarboltamaður Babe Ruth var seldur frá Boston Red Sox til erkifjendanna í New York Yankees, sem markaði upphaf hinnar illræmdu 'Blessunar Bambinos'."
+      "ar": "1922",
+      "texti": "Keisarastjórn Japans tók í notkun herskipið Hōshō, sem var fyrsta flugmóðurskipið í heimi sem sérstaklega var hannað og smíðað til þess bruks."
     },
     {
-      "ar": "1946",
-      "texti": "Bandaríski glæpamaðurinn Bugsy Siegel opnaði hótel- og spítlakjarnann The Flamingo Hotel & Casino í Las Vegas, elsta spilavítið sem enn er starfrækt á svæðinu."
+      "ar": "1939",
+      "texti": "Hrikalegur 7.8 stiga jarðskjálfti reið yfir miðbik Tyrklands með þeim afleiðingum að 90 prósent bygginga á svæðinu lögðust í rúst og yfir 32.000 manns létust."
     },
     {
-      "ar": "2004",
-      "texti": "Gríðarstór jarðskjálfti og flóðbylgja skullu á ströndum við Indlandshaf með hörmulegum afleiðingum fyrir milljónir manna."
-    },
-    {
-      "ar": "2025",
-      "texti": "Ísrael viðurkenndi Sómalíland sem sjálfstætt ríki og varð þar með fyrsta landið til að stíga það skref."
+      "ar": "537",
+      "texti": "Hin stórkostlega kirkja Hagia Sophia í Konstantínópel var endurbyggð og vígð að nýju með pompi og prakt."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1911",
-      "texti": "Leikfélag Reykjavíkur frumsýndi leikritið Fjalla-Eyvind eftir Jóhann Sigurjónsson við mikla hrifningu og metaðsókn.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1394",
+      "texti": "Jörundarkirkja á Hólum í Hjaltadal brotnaði gjörsamlega í ofsaveðri sem gekk yfir landið.",
+      "landshluti": "Landið allt"
     },
     {
-      "ar": "1941",
-      "texti": "Leikfélag Reykjavíkur frumsýndi Gullna hliðið eftir Davíð Stefánsson með Arndísi Björnsdóttur og Brynjólf Jóhannesson í aðalhlutverkum.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1923",
+      "texti": "Alþingiskosningar voru haldnar á Íslandi í skammdeginu.",
+      "landshluti": "Landið allt"
     },
     {
-      "ar": "1981",
-      "texti": "Leikritið Hús skáldsins eftir Halldór Laxness var frumflutt og í kjölfarið var lagið Maístjarnan frumsýnt við miklar vinsældir.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1956",
+      "texti": "Staðfest voru ný lög á Íslandi sem bönnuðu hnefaleika alfarið, bæði keppni og sýningar.",
+      "landshluti": "Landið allt"
     },
     {
-      "ar": "1984",
-      "texti": "Hin íslenska kvikmynd Gullsandur var frumsýnd á tjaldinu.",
+      "ar": "1997",
+      "texti": "Hinu sögulega ríkisfyrirtæki Pósti og síma var formlega skipt upp í tvö sérstök félög: Landssímann og Íslandspóst.",
       "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Mao Zedong",
-      "starfsgrein": "Kínverskur stjórnmálamaður og leiðtogi",
-      "ar": "1893"
+      "nafn": "Timothée Chalamet",
+      "starfsgrein": "Leikari",
+      "ar": "1995"
     },
     {
-      "nafn": "Charles Babbage",
-      "starfsgrein": "Enskur stærðfræðingur og uppfinningamaður",
-      "ar": "1791"
+      "nafn": "Louis Pasteur",
+      "starfsgrein": "Efna- og örverufræðingur",
+      "ar": "1822"
     },
     {
-      "nafn": "Jared Leto",
-      "starfsgrein": "Bandarískur leikari og tónlistarmaður",
-      "ar": "1971"
+      "nafn": "Marlene Dietrich",
+      "starfsgrein": "Leikkona og söngkona",
+      "ar": "1901"
     },
     {
-      "nafn": "Kit Harington",
-      "starfsgrein": "Enskur leikari",
-      "ar": "1986"
+      "nafn": "Johannes Kepler",
+      "starfsgrein": "Stærðfræðingur og stjörnufræðingur",
+      "ar": "1571"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Einar Oddur Kristjánsson",
-      "starfsgrein": "Stjórnmálamaður",
-      "ar": "1942"
-    },
-    {
-      "nafn": "Jón Bjarnason",
-      "starfsgrein": "Stjórnmálamaður",
-      "ar": "1943"
+      "nafn": "Bjarni Felixson",
+      "starfsgrein": "Íþróttafréttamaður og knattspyrnumaður",
+      "ar": "1936"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða nýja frumefni kynntu þau Pierre og Marie Curie til sögunnar þennan dag árið 1898?",
+      "spurning": "Hvaða merkilega skip lagði af stað í siglingu sína þennan dag árið 1831?",
       "svor": [
-        "Úran",
-        "Radín",
-        "Pólón",
-        "Kolefni"
+        "HMS Beagle",
+        "HMS Titanic",
+        "Fram",
+        "The Mayflower"
       ],
-      "rett": 1,
-      "skyring": "Hjónin tilkynntu um uppgötvun radíns á fundi frönsku vísindaakademíunnar."
+      "rett": 0,
+      "skyring": "HMS Beagle sigldi af stað með Charles Darwin innanborðs árið 1831."
     },
     {
-      "spurning": "Til hvaða liðs var hafnarboltamaðurinn goðsagnakenndi Babe Ruth seldur árið 1919?",
+      "spurning": "Hvaða ári voru lög um bann við hnefaleikum staðfest á Íslandi?",
       "svor": [
-        "Boston Red Sox",
-        "Chicago Cubs",
-        "New York Yankees",
-        "Los Angeles Dodgers"
+        "1923",
+        "1956",
+        "1988",
+        "1997"
+      ],
+      "rett": 1,
+      "skyring": "Bannið við hnefaleikakeppnum og sýningum á Íslandi var staðfest árið 1956."
+    },
+    {
+      "spurning": "Hvaða heimsþekkti vísindamaður átti afmæli 27. desember 1822?",
+      "svor": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Louis Pasteur",
+        "Charles Darwin"
       ],
       "rett": 2,
-      "skyring": "Sala Babe Ruth til Yankees markaði upphaf hinnar frægu 'Blessunar Bambinos'."
-    },
-    {
-      "spurning": "Hvaða sígilda leikrit eftir Jóhann Sigurjónsson frumsýndi Leikfélag Reykjavíkur árið 1911?",
-      "svor": [
-        "Gullna hliðið",
-        "Fjalla-Eyvindur",
-        "Skansinn",
-        "Hús skáldsins"
-      ],
-      "rett": 1,
-      "skyring": "Fjalla-Eyvindur var frumsýndur við metaðsókn veturinn 1911."
+      "skyring": "Hinn franski Louis Pasteur fæddist á þessum degi árið 1822."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
+  "tonlistUK": "Stay Another Day – East 17 (1994)",
   "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "Jólaboði",
-    "skyring": "Hátíðlegur eða glaðlegur boðskapur sem einkennir jólahaldið."
+    "ord": "Skammdegi",
+    "skyring": "Tímabilið á vetrum þegar dagsbirtan er sem minnst á norðurlöndum."
   },
-  "vissir_thu": "Að spilavítið The Flamingo í Las Vegas, sem var opnað 26. desember 1946, er elsta starfandi spilavítið á hinni frægu Las Vegas Strip.",
-  "stjornuspa": "Steinbukurinn fær nú tækifæri til að skipuleggja næsta stóra ævintýri sitt, en passaðu þig þó á að gleyma ekki að njóta stundarinnar. Stjörnurnar lofa góðu og hvetja til léttra spuna.",
+  "vissir_thu": "Flugmóðurskipið Hōshō, sem var tekið í notkun af japanska heranum þennan dag árið 1922, var fyrsta skip heims sem hannað var frá grunni til að bera flugvélar.",
+  "stjornuspa": "Steinbukurinn heldur sínu striki í kuldanum og nær að klára öll sín mál með stæl þrátt fyrir hátíðardaufðina. Ekki gleyma að hvíla þig þótt skipulagshæfileikarnir séu á fullu!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG/500px-Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG",
-    "ar": "1898",
-    "texti": "Vísindamennirnir Pierre og Marie Curie tilkynntu á fundi frönsku vísindaakademíunnar að þau hefðu fundið nýtt frumefni sem þau nefndu radín.",
-    "heimild": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png/500px-PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png",
+    "ar": "1831",
+    "texti": "Skip rannsóknarskipsins HMS Beagle lagði af stað frá Englandi í sína sögulegu siglingu til Suður-Ameríku, sem síðar gerði Charles Darwin að heimsþekktum náttúrufræðingi.",
+    "heimild": "https://en.wikipedia.org/wiki/HMS_Beagle",
     "breidd": 330,
-    "haed": 189
+    "haed": 213
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-26",
-  "verdlag": "Árið 1991 kostaði eintak af Morgunblaðinu um 100 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 4.4-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-27",
+  "verdlag": "Árið 1970 kostaði eintak af Morgunblaðinu um 10 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 1495-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
