@@ -1,138 +1,152 @@
 {
-  "date": "2026-12-27",
-  "dagur": 27,
+  "date": "2026-12-28",
+  "dagur": 28,
   "manudur": "desember",
-  "vikudagur": "Sunnudagur",
-  "dagurArsins": 361,
+  "vikudagur": "Mánudagur",
+  "dagurArsins": 362,
   "sunrise": "11:22",
-  "sunset": "15:34",
-  "mmdd": "12-27",
+  "sunset": "15:36",
+  "mmdd": "12-28",
   "manudurNr": 12,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Hátíðarstemningin hvílir enn yfir landinu en sagan tekur ekkert jólafrí, enda hefur 27. desember svo sannarlega boðið upp á allt frá stórum siglingum til örlagaríkra atburða í gegnum tíðina. Njótið dagsins og gleðilegan Steinbuks-mánuð!",
-  "nafnadagur": "Hrafnhildur",
+  "kvedja": "Góðan og blessaðan daginn, kæru vinir! Þegar jólamaturinn er að setjast að í botninum á sálartruminni skulum við rifja upp hvað hefur sögulega drifið á okkar daga þennan 28. desember, frá því að kirkjur fuku á Hólum yfir í það þegar Galileo sá Neptúnus en hélt hann væri föst stjarna. Njótið dagsins af mikilli speki Steinbuksins!",
+  "nafnadagur": "Los",
   "atburdir": [
     {
-      "ar": "1831",
-      "texti": "Skip rannsóknarskipsins HMS Beagle lagði af stað frá Englandi í sína sögulegu siglingu til Suður-Ameríku, sem síðar gerði Charles Darwin að heimsþekktum náttúrufræðingi."
+      "ar": "1612",
+      "texti": "Galileo Galilei varð fyrstur manna til að koma auga á plánetuna Neptúnus gegnum sjónauka sinn, þótt hann héldi henni sigldri til hafnar sem fastastjörnu."
     },
     {
-      "ar": "1922",
-      "texti": "Keisarastjórn Japans tók í notkun herskipið Hōshō, sem var fyrsta flugmóðurskipið í heimi sem sérstaklega var hannað og smíðað til þess bruks."
+      "ar": "1895",
+      "texti": "Portúgalski riddaraliðsforinginn Mouzinho de Albuquerque handsamaði og setti Gungunhana keisara Gaza-veldisins af í Austur-Afríku."
     },
     {
-      "ar": "1939",
-      "texti": "Hrikalegur 7.8 stiga jarðskjálfti reið yfir miðbik Tyrklands með þeim afleiðingum að 90 prósent bygginga á svæðinu lögðust í rúst og yfir 32.000 manns létust."
+      "ar": "1908",
+      "texti": "Gífurlegur jarðskjálfti og flóðbylgja skullu á suðurhluta Ítalíu, með þeim afleiðingum að atburðurinn varð að minnsta kosti 75.000 manns að bana."
     },
     {
-      "ar": "537",
-      "texti": "Hin stórkostlega kirkja Hagia Sophia í Konstantínópel var endurbyggð og vígð að nýju með pompi og prakt."
+      "ar": "1925",
+      "texti": "Tókýó-sumosambandið varð að All-Japan Sumo Association fyrir tilstilli ríkiserfingjans Hirohito, sem lagði grundvöllinn að fagmennsku í íþróttinni."
+    },
+    {
+      "ar": "1967",
+      "texti": "Bandaríska viðskiptakonan Muriel Siebert braut blað í sögunni og varð fyrsta konan til að eiga sæti í Kauphöllinni í New York."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1394",
-      "texti": "Jörundarkirkja á Hólum í Hjaltadal brotnaði gjörsamlega í ofsaveðri sem gekk yfir landið.",
-      "landshluti": "Landið allt"
+      "ar": "1393",
+      "texti": "Jörundarkirkja á Hólum í Hjaltadal fauk hreinlega út í veður og vind í óveðri á fjórða degi jóla.",
+      "landshluti": "Norðurland"
     },
     {
-      "ar": "1923",
-      "texti": "Alþingiskosningar voru haldnar á Íslandi í skammdeginu.",
-      "landshluti": "Landið allt"
+      "ar": "1871",
+      "texti": "Leikritið Nýársnóttin eftir Indriða Einarsson var frumsýnt á skólalofti Lærða skólans í Reykjavík.",
+      "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1956",
-      "texti": "Staðfest voru ný lög á Íslandi sem bönnuðu hnefaleika alfarið, bæði keppni og sýningar.",
-      "landshluti": "Landið allt"
+      "ar": "1894",
+      "texti": "Mikið ofviðri gerði á vestanverðu landinu og olli miklum skaða í Reykjavík, en loftþrýstingur féll um 60 millibör á einum sólarhring.",
+      "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1997",
-      "texti": "Hinu sögulega ríkisfyrirtæki Pósti og síma var formlega skipt upp í tvö sérstök félög: Landssímann og Íslandspóst.",
-      "landshluti": "Landið allt"
+      "ar": "1975",
+      "texti": "Þriðja þorskastríðið náði hæðum þegar breska freigátan Andromeda sigldi á íslenska varðskipið Tý.",
+      "landshluti": "Erlendis"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Timothée Chalamet",
-      "starfsgrein": "Leikari",
-      "ar": "1995"
+      "nafn": "Denzel Washington",
+      "starfsgrein": "leikari og leikstjóri",
+      "ar": "1954"
     },
     {
-      "nafn": "Louis Pasteur",
-      "starfsgrein": "Efna- og örverufræðingur",
-      "ar": "1822"
+      "nafn": "Maggie Smith",
+      "starfsgrein": "leikkona",
+      "ar": "1934"
     },
     {
-      "nafn": "Marlene Dietrich",
-      "starfsgrein": "Leikkona og söngkona",
-      "ar": "1901"
+      "nafn": "Stan Lee",
+      "starfsgrein": "myndasöguhöfundur",
+      "ar": "1922"
     },
     {
-      "nafn": "Johannes Kepler",
-      "starfsgrein": "Stærðfræðingur og stjörnufræðingur",
-      "ar": "1571"
+      "nafn": "John Legend",
+      "starfsgrein": "söngvari og lagahöfundur",
+      "ar": "1978"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Bjarni Felixson",
-      "starfsgrein": "Íþróttafréttamaður og knattspyrnumaður",
-      "ar": "1936"
+      "nafn": "Magnús Á. Árnason",
+      "starfsgrein": "myndlistarmaður",
+      "ar": "1894"
+    },
+    {
+      "nafn": "Elly Vilhjálms",
+      "starfsgrein": "söngkona",
+      "ar": "1935"
+    },
+    {
+      "nafn": "Edda Andrésdóttir",
+      "starfsgrein": "fjölmiðlakona og rithöfundur",
+      "ar": "1952"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða merkilega skip lagði af stað í siglingu sína þennan dag árið 1831?",
+      "spurning": "Hvaða stjörnufræðingur sá plánetuna Neptúnus fyrstur manna árið 1612, þótt hann héldi henni vera föstustjörnu?",
       "svor": [
-        "HMS Beagle",
-        "HMS Titanic",
-        "Fram",
-        "The Mayflower"
-      ],
-      "rett": 0,
-      "skyring": "HMS Beagle sigldi af stað með Charles Darwin innanborðs árið 1831."
-    },
-    {
-      "spurning": "Hvaða ári voru lög um bann við hnefaleikum staðfest á Íslandi?",
-      "svor": [
-        "1923",
-        "1956",
-        "1988",
-        "1997"
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Nicolaus Copernicus"
       ],
       "rett": 1,
-      "skyring": "Bannið við hnefaleikakeppnum og sýningum á Íslandi var staðfest árið 1956."
+      "skyring": "Galileo tók eftir plánetunni en taldi hana ranglega vera stjörnu."
     },
     {
-      "spurning": "Hvaða heimsþekkti vísindamaður átti afmæli 27. desember 1822?",
+      "spurning": "Hvaða íslenska kirkja fauk í óveðri á fjórða degi jóla árið 1393?",
       "svor": [
-        "Albert Einstein",
-        "Isaac Newton",
-        "Louis Pasteur",
-        "Charles Darwin"
+        "Jörundarkirkja á Hólum",
+        "Skálholtsdómkirkja",
+        "Hraungerðiskirkja",
+        "Þingeyrakirkja"
+      ],
+      "rett": 0,
+      "skyring": "Jörundarkirkja á Hólum í Hjaltadal lét undan veðrinu þennan dag."
+    },
+    {
+      "spurning": "Hvaða ár varð Muriel Siebert fyrsta konan til að eiga sæti í Kauphöllinni í New York?",
+      "svor": [
+        "1945",
+        "1955",
+        "1967",
+        "1981"
       ],
       "rett": 2,
-      "skyring": "Hinn franski Louis Pasteur fæddist á þessum degi árið 1822."
+      "skyring": "Muriel Siebert ruddi brautina árið 1967."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Stay Another Day – East 17 (1994)",
+  "tonlistUK": "Merry Xmas Everybody – Slade (1973)",
   "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "Skammdegi",
-    "skyring": "Tímabilið á vetrum þegar dagsbirtan er sem minnst á norðurlöndum."
+    "ord": "Jólaskap",
+    "skyring": "Sá gleðilegi eða friðsæli hugblær sem gjarnan fylgir jólahátíðinni."
   },
-  "vissir_thu": "Flugmóðurskipið Hōshō, sem var tekið í notkun af japanska heranum þennan dag árið 1922, var fyrsta skip heims sem hannað var frá grunni til að bera flugvélar.",
-  "stjornuspa": "Steinbukurinn heldur sínu striki í kuldanum og nær að klára öll sín mál með stæl þrátt fyrir hátíðardaufðina. Ekki gleyma að hvíla þig þótt skipulagshæfileikarnir séu á fullu!",
+  "vissir_thu": "Að Galileo Galilei skrifaði í stjörnuskrá sína að Neptúnus væri bara venjuleg stjörnuagnarsudda, langt á undan því að vita að um plánetu væri að ræða.",
+  "stjornuspa": "Steinbukurinn tekur nú á málum affarasællar en vanalega og skipuleggur nýja árið niður í síðasta smáatriði. Ekki gleyma þó að hlæja að sjálfum þér í kuldanum!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png/500px-PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan.png",
-    "ar": "1831",
-    "texti": "Skip rannsóknarskipsins HMS Beagle lagði af stað frá Englandi í sína sögulegu siglingu til Suður-Ameríku, sem síðar gerði Charles Darwin að heimsþekktum náttúrufræðingi.",
-    "heimild": "https://en.wikipedia.org/wiki/HMS_Beagle",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff/lossy-page1-330px-Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff.jpg",
+    "ar": "1612",
+    "texti": "Galileo Galilei varð fyrstur manna til að koma auga á plánetuna Neptúnus gegnum sjónauka sinn, þótt hann héldi henni sigldri til hafnar sem fastastjörnu.",
+    "heimild": "https://en.wikipedia.org/wiki/Galileo_Galilei",
     "breidd": 330,
-    "haed": 213
+    "haed": 419
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-27",
+  "uppfaert": "2026-12-28",
   "verdlag": "Árið 1970 kostaði eintak af Morgunblaðinu um 10 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 1495-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
