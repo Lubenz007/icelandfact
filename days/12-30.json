@@ -6,148 +6,143 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:21",
   "sunset": "15:39",
-  "kvedja": "Góðan 30. desember, kæri lesandi! Dagurinn teygir sig frá írskum orrustuvöllum ársins 999 til ísilagðra sundanna við Reykjavík, með viðkomu í C++ og kirkjuhljómleikum — býsna drjúg dagskrá áður en áramótin ganga í garð.",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við búa okkur undir vetrarkuldann, rifja upp bæði stóratburði og stjörnur og minnast þess að árið er senn á enda. Njótið dagsins með brosi á vör og kaffi í bolla.",
   "nafnadagur": "Davíð",
   "atburdir": [
     {
-      "ar": "999",
-      "texti": "Sameinaðar hersveitir Munster og Meath brutu á bak aftur uppreisn Leinster og Dyflinnar á Írlandi. Þannig lauk árþúsundinu þar með látum fremur en lágstemmdri áramótakveðju."
-    },
-    {
-      "ar": "1460",
-      "texti": "Í orrustunni við Wakefield sigruðu Lancaster-liðar her York-ættarinnar og Ríkharður af York féll. Rósastríðin báru fallegt nafn en voru sannarlega enginn blómvöndur."
-    },
-    {
-      "ar": "1903",
-      "texti": "Eldur í Iroquois-leikhúsinu í Chicago varð meira en 600 manns að bana. Þetta var einn mannskæðasti eldsvoði í einni byggingu í sögu Bandaríkjanna."
-    },
-    {
-      "ar": "1940",
-      "texti": "Arroyo Seco Parkway, ein af fyrstu hraðbrautum Bandaríkjanna, var formlega vígð milli miðborgar Los Angeles og Pasadena. Bílaborgin var farin að finna sitt sögulega akreinaspor."
+      "ar": "2006",
+      "texti": "Saddam Hussein, fyrrverandi forseti Íraks, var tekinn af lífi eftir að hafa verið fundinn sekur um glæpi gegn mannkyni."
     },
     {
       "ar": "2006",
-      "texti": "Indónesíska ferjan MV Senopati Nusantara sökk í óveðri á Jövuhafi og að minnsta kosti 400 manns fórust. Slysið varð eitt af alvarlegustu sjóslysum landsins á síðari árum."
+      "texti": "Baskneski aðskilnaðarhópurinn ETA sprengdi bílasprengju á Barajas-flugvelli í Madríd og endaði þar með níu mánaða vopnahlé."
+    },
+    {
+      "ar": "1916",
+      "texti": "Rússneski dulspekingurinn Grígórí Raspútín var ráðinn af dögum í Pétursborg af hópi aðalsmanna sem óttuðust áhrif hans."
+    },
+    {
+      "ar": "1902",
+      "texti": "Könnunarleiðangur Robert Falcon Scott náði nýju suðurmarki í Suðurskautslandinu."
+    },
+    {
+      "ar": "1813",
+      "texti": "Bretar náðu á sitt vald borginni Buffalo í New York-fylki og brenndu nánast öll hús hennar til grunna í stríðinu 1812."
     }
   ],
   "atburdir_island": [
     {
       "ar": "1301",
-      "texti": "Mikill jarðskjálfti reið yfir Suðurland og hús féllu, einkum á Rangárvöllum.",
+      "texti": "Mikill jarðskjálfti reið yfir á Suðurlandi þar sem hús féllu, einkum á Rangárvöllum.",
       "landshluti": "Suðurland"
     },
     {
       "ar": "1880",
-      "texti": "Frost voru svo hörð og langvinn að unnt var að ganga á ís frá Reykjavík og upp á Kjalarnes — samgöngumáti sem enginn myndi fá samþykktan í dag.",
+      "texti": "Svo hörð og langvarandi frost voru á Íslandi að gengið var á ís frá Reykjavík og upp á Kjalarnes.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
       "ar": "1883",
-      "texti": "Fyrstu kirkjuhljómleikar á Íslandi voru haldnir í Dómkirkjunni í Reykjavík.",
+      "texti": "Fyrstu kirkjuhljómleikar á Íslandi voru haldnir í dómkirkjunni í Reykjavík.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1887",
-      "texti": "Bríet Bjarnhéðinsdóttir varð fyrst íslenskra kvenna til að flytja opinberan fyrirlestur. Erindi hennar í Góðtemplarahúsinu í Reykjavík fjallaði um hagi og réttindi kvenna.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1935",
+      "texti": "Eldur kom upp á jólatrésskemmtun í samkomuhúsinu Skildi í Keflavík og fórust tíu manns.",
+      "landshluti": "Reykjanes"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Andra Day",
-      "starfsgrein": "söngkona og lagahöfundur",
+      "nafn": "LeBron James",
+      "starfsgrein": "Körfuknattleiksmaður",
       "ar": "1984"
     },
     {
-      "nafn": "Bjarne Stroustrup",
-      "starfsgrein": "tölvunarfræðingur og skapari C++",
-      "ar": "1950"
-    },
-    {
-      "nafn": "Berti Vogts",
-      "starfsgrein": "knattspyrnumaður og þjálfari",
+      "nafn": "Patti Smith",
+      "starfsgrein": "Tónlistarkona og skáld",
       "ar": "1946"
     },
     {
-      "nafn": "Al Smith",
-      "starfsgrein": "lögmaður og stjórnmálamaður",
-      "ar": "1873"
+      "nafn": "Tiger Woods",
+      "starfsgrein": "Golfari",
+      "ar": "1975"
     },
     {
-      "nafn": "Titus",
-      "starfsgrein": "rómverskur keisari",
-      "ar": "39"
+      "nafn": "Rudyard Kipling",
+      "starfsgrein": "Rithöfundur",
+      "ar": "1865"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Bjarni Thorarensen",
-      "starfsgrein": "amtmaður og skáld",
-      "ar": "1786"
-    },
-    {
       "nafn": "Adda Bára Sigfúsdóttir",
-      "starfsgrein": "veðurfræðingur og stjórnmálamaður",
+      "starfsgrein": "Veðurfræðingur og stjórnmálamaður",
       "ar": "1926"
     },
     {
+      "nafn": "Bjarni Thorarensen",
+      "starfsgrein": "Amtmaður og skáld",
+      "ar": "1786"
+    },
+    {
       "nafn": "Stefán Aðalsteinsson",
-      "starfsgrein": "búfræðingur",
+      "starfsgrein": "Búfræðingur og erfðafræðingur",
       "ar": "1928"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvar voru fyrstu kirkjuhljómleikar á Íslandi haldnir árið 1883?",
+      "spurning": "Hvaða þekkti rússneski dulspekingur var ráðinn af dögum 30. desember 1916?",
       "svor": [
-        "Í Dómkirkjunni í Reykjavík",
-        "Í Hallgrímskirkju",
-        "Í Skálholtsdómkirkju",
-        "Í Akureyrarkirkju"
+        "Grígórí Raspútín",
+        "Vladimír Lenin",
+        "Lev Troskí",
+        "Nikulás II Rússakeisari"
       ],
       "rett": 0,
-      "skyring": "Dómkirkjan í Reykjavík hýsti þessa tónelsku tímamótastund."
+      "skyring": "Hópur aðalsmanna í Pétursborg banaði Raspútín vegna áhrifa hans."
     },
     {
-      "spurning": "Hvaða forritunarmál skapaði afmælisbarnið Bjarne Stroustrup?",
+      "spurning": "Hvaða landshluta reið mikill jarðskjálfti yfir þann 30. desember 1301?",
       "svor": [
-        "Python",
-        "C++",
-        "Java",
-        "Pascal"
+        "Suðurlandi",
+        "Vestfjörðum",
+        "Norðurlandi",
+        "Austfjörðum"
       ],
-      "rett": 1,
-      "skyring": "Stroustrup skapaði C++, tungumál sem hefur kennt ófáum forriturum bæði þolinmæði og semíkommur."
+      "rett": 0,
+      "skyring": "Jarðskjálftinn olli því að hús féllu, einkum á Rangárvöllum."
     },
     {
-      "spurning": "Hvaða íslenska baráttukona flutti opinberan fyrirlestur um hagi og réttindi kvenna árið 1887?",
+      "spurning": "Hvaða íslenska kennileiti var gengið yfir í miklum frostum 30. desember 1880?",
       "svor": [
-        "Auður Laxness",
-        "Vigdís Finnbogadóttir",
-        "Bríet Bjarnhéðinsdóttir",
-        "Ingibjörg H. Bjarnason"
+        "Úr Reykjavík og upp á Kjalarnes",
+        "Yfir Hvalfjörðinn",
+        "Á milli Akureyrar og Dalvíkur",
+        "Yfir Lagarfljót"
       ],
-      "rett": 2,
-      "skyring": "Bríet Bjarnhéðinsdóttir steig þar sögulegt skref fyrir réttindi íslenskra kvenna."
+      "rett": 0,
+      "skyring": "Frostið var svo mikið að fólk gekk á ís frá Reykjavík yfir á Kjalarnes."
     }
   ],
-  "tonlistUSA": "Another Day in Paradise – Phil Collins (1989)",
-  "tonlistUK": "Do They Know It's Christmas? – Band Aid (1984)",
-  "bio": "Home Alone (1990)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Mr. Brightside – The Killers (2004)",
+  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "árbítur",
-    "skyring": "Árbítur er morgunverður eða máltíð sem neytt er snemma dags."
+    "ord": "jafndægur",
+    "skyring": "Sá tími á árinu er dagur og nótt eru jafnlangir um allan heim."
   },
-  "vissir_thu": "Bjarne Stroustrup, sem fæddist þennan dag árið 1950, skapaði forritunarmálið C++.",
-  "stjornuspa": "Steinbukurinn tekur síðustu verkefni ársins föstum tökum, enda er ókláraður listi náttúrulegur óvinur hans. Mundu þó að jafnvel metnaðarfullar geitur mega tylla sér niður, fá sér árbít og láta alheiminn sjá um eitt eða tvö smáatriði.",
+  "vissir_thu": "Árið 1880 var frostið í Reykjavík svo svakalegt að menn gátu gengið á ísinum alla leið frá borginni og yfir að Kjalarnesi.",
+  "stjornuspa": "Steinbukurinn fær tækifæri til að sýna skipulagshæfileika sína nú þegar árið er á enda renna. Vertu þó viss um að taka smá hlé og njóta þess að dekra við þig.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Beheading_duke_somerset.jpg/500px-Beheading_duke_somerset.jpg",
-    "ar": "1460",
-    "texti": "Í orrustunni við Wakefield sigruðu Lancaster-liðar her York-ættarinnar og Ríkharður af York féll. Rósastríðin báru fallegt nafn en voru sannarlega enginn blómvöndur.",
-    "heimild": "https://en.wikipedia.org/wiki/Wars_of_the_Roses",
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/59/Senopati_Nusantara.jpg/330px-Senopati_Nusantara.jpg",
+    "ar": "2006",
+    "texti": "Saddam Hussein, fyrrverandi forseti Íraks, var tekinn af lífi eftir að hafa verið fundinn sekur um glæpi gegn mannkyni.",
+    "heimild": "https://en.wikipedia.org/wiki/MV_Senopati_Nusantara",
     "breidd": 330,
-    "haed": 408
+    "haed": 201
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-30"
 }

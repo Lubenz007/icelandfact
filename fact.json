@@ -1,152 +1,152 @@
 {
-  "date": "2026-12-28",
-  "dagur": 28,
+  "date": "2026-12-30",
+  "dagur": 30,
   "manudur": "desember",
-  "vikudagur": "Mánudagur",
-  "dagurArsins": 362,
-  "sunrise": "11:22",
-  "sunset": "15:36",
-  "mmdd": "12-28",
+  "vikudagur": "Miðvikudagur",
+  "dagurArsins": 364,
+  "sunrise": "11:20",
+  "sunset": "15:39",
+  "mmdd": "12-30",
   "manudurNr": 12,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Góðan og blessaðan daginn, kæru vinir! Þegar jólamaturinn er að setjast að í botninum á sálartruminni skulum við rifja upp hvað hefur sögulega drifið á okkar daga þennan 28. desember, frá því að kirkjur fuku á Hólum yfir í það þegar Galileo sá Neptúnus en hélt hann væri föst stjarna. Njótið dagsins af mikilli speki Steinbuksins!",
-  "nafnadagur": "Los",
+  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við búa okkur undir vetrarkuldann, rifja upp bæði stóratburði og stjörnur og minnast þess að árið er senn á enda. Njótið dagsins með brosi á vör og kaffi í bolla.",
+  "nafnadagur": "Davíð",
   "atburdir": [
     {
-      "ar": "1612",
-      "texti": "Galileo Galilei varð fyrstur manna til að koma auga á plánetuna Neptúnus gegnum sjónauka sinn, þótt hann héldi henni sigldri til hafnar sem fastastjörnu."
+      "ar": "2006",
+      "texti": "Saddam Hussein, fyrrverandi forseti Íraks, var tekinn af lífi eftir að hafa verið fundinn sekur um glæpi gegn mannkyni."
     },
     {
-      "ar": "1895",
-      "texti": "Portúgalski riddaraliðsforinginn Mouzinho de Albuquerque handsamaði og setti Gungunhana keisara Gaza-veldisins af í Austur-Afríku."
+      "ar": "2006",
+      "texti": "Baskneski aðskilnaðarhópurinn ETA sprengdi bílasprengju á Barajas-flugvelli í Madríd og endaði þar með níu mánaða vopnahlé."
     },
     {
-      "ar": "1908",
-      "texti": "Gífurlegur jarðskjálfti og flóðbylgja skullu á suðurhluta Ítalíu, með þeim afleiðingum að atburðurinn varð að minnsta kosti 75.000 manns að bana."
+      "ar": "1916",
+      "texti": "Rússneski dulspekingurinn Grígórí Raspútín var ráðinn af dögum í Pétursborg af hópi aðalsmanna sem óttuðust áhrif hans."
     },
     {
-      "ar": "1925",
-      "texti": "Tókýó-sumosambandið varð að All-Japan Sumo Association fyrir tilstilli ríkiserfingjans Hirohito, sem lagði grundvöllinn að fagmennsku í íþróttinni."
+      "ar": "1902",
+      "texti": "Könnunarleiðangur Robert Falcon Scott náði nýju suðurmarki í Suðurskautslandinu."
     },
     {
-      "ar": "1967",
-      "texti": "Bandaríska viðskiptakonan Muriel Siebert braut blað í sögunni og varð fyrsta konan til að eiga sæti í Kauphöllinni í New York."
+      "ar": "1813",
+      "texti": "Bretar náðu á sitt vald borginni Buffalo í New York-fylki og brenndu nánast öll hús hennar til grunna í stríðinu 1812."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1393",
-      "texti": "Jörundarkirkja á Hólum í Hjaltadal fauk hreinlega út í veður og vind í óveðri á fjórða degi jóla.",
-      "landshluti": "Norðurland"
+      "ar": "1301",
+      "texti": "Mikill jarðskjálfti reið yfir á Suðurlandi þar sem hús féllu, einkum á Rangárvöllum.",
+      "landshluti": "Suðurland"
     },
     {
-      "ar": "1871",
-      "texti": "Leikritið Nýársnóttin eftir Indriða Einarsson var frumsýnt á skólalofti Lærða skólans í Reykjavík.",
+      "ar": "1880",
+      "texti": "Svo hörð og langvarandi frost voru á Íslandi að gengið var á ís frá Reykjavík og upp á Kjalarnes.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1894",
-      "texti": "Mikið ofviðri gerði á vestanverðu landinu og olli miklum skaða í Reykjavík, en loftþrýstingur féll um 60 millibör á einum sólarhring.",
+      "ar": "1883",
+      "texti": "Fyrstu kirkjuhljómleikar á Íslandi voru haldnir í dómkirkjunni í Reykjavík.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1975",
-      "texti": "Þriðja þorskastríðið náði hæðum þegar breska freigátan Andromeda sigldi á íslenska varðskipið Tý.",
-      "landshluti": "Erlendis"
+      "ar": "1935",
+      "texti": "Eldur kom upp á jólatrésskemmtun í samkomuhúsinu Skildi í Keflavík og fórust tíu manns.",
+      "landshluti": "Reykjanes"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Denzel Washington",
-      "starfsgrein": "leikari og leikstjóri",
-      "ar": "1954"
+      "nafn": "LeBron James",
+      "starfsgrein": "Körfuknattleiksmaður",
+      "ar": "1984"
     },
     {
-      "nafn": "Maggie Smith",
-      "starfsgrein": "leikkona",
-      "ar": "1934"
+      "nafn": "Patti Smith",
+      "starfsgrein": "Tónlistarkona og skáld",
+      "ar": "1946"
     },
     {
-      "nafn": "Stan Lee",
-      "starfsgrein": "myndasöguhöfundur",
-      "ar": "1922"
+      "nafn": "Tiger Woods",
+      "starfsgrein": "Golfari",
+      "ar": "1975"
     },
     {
-      "nafn": "John Legend",
-      "starfsgrein": "söngvari og lagahöfundur",
-      "ar": "1978"
+      "nafn": "Rudyard Kipling",
+      "starfsgrein": "Rithöfundur",
+      "ar": "1865"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Magnús Á. Árnason",
-      "starfsgrein": "myndlistarmaður",
-      "ar": "1894"
+      "nafn": "Adda Bára Sigfúsdóttir",
+      "starfsgrein": "Veðurfræðingur og stjórnmálamaður",
+      "ar": "1926"
     },
     {
-      "nafn": "Elly Vilhjálms",
-      "starfsgrein": "söngkona",
-      "ar": "1935"
+      "nafn": "Bjarni Thorarensen",
+      "starfsgrein": "Amtmaður og skáld",
+      "ar": "1786"
     },
     {
-      "nafn": "Edda Andrésdóttir",
-      "starfsgrein": "fjölmiðlakona og rithöfundur",
-      "ar": "1952"
+      "nafn": "Stefán Aðalsteinsson",
+      "starfsgrein": "Búfræðingur og erfðafræðingur",
+      "ar": "1928"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða stjörnufræðingur sá plánetuna Neptúnus fyrstur manna árið 1612, þótt hann héldi henni vera föstustjörnu?",
+      "spurning": "Hvaða þekkti rússneski dulspekingur var ráðinn af dögum 30. desember 1916?",
       "svor": [
-        "Isaac Newton",
-        "Galileo Galilei",
-        "Johannes Kepler",
-        "Nicolaus Copernicus"
-      ],
-      "rett": 1,
-      "skyring": "Galileo tók eftir plánetunni en taldi hana ranglega vera stjörnu."
-    },
-    {
-      "spurning": "Hvaða íslenska kirkja fauk í óveðri á fjórða degi jóla árið 1393?",
-      "svor": [
-        "Jörundarkirkja á Hólum",
-        "Skálholtsdómkirkja",
-        "Hraungerðiskirkja",
-        "Þingeyrakirkja"
+        "Grígórí Raspútín",
+        "Vladimír Lenin",
+        "Lev Troskí",
+        "Nikulás II Rússakeisari"
       ],
       "rett": 0,
-      "skyring": "Jörundarkirkja á Hólum í Hjaltadal lét undan veðrinu þennan dag."
+      "skyring": "Hópur aðalsmanna í Pétursborg banaði Raspútín vegna áhrifa hans."
     },
     {
-      "spurning": "Hvaða ár varð Muriel Siebert fyrsta konan til að eiga sæti í Kauphöllinni í New York?",
+      "spurning": "Hvaða landshluta reið mikill jarðskjálfti yfir þann 30. desember 1301?",
       "svor": [
-        "1945",
-        "1955",
-        "1967",
-        "1981"
+        "Suðurlandi",
+        "Vestfjörðum",
+        "Norðurlandi",
+        "Austfjörðum"
       ],
-      "rett": 2,
-      "skyring": "Muriel Siebert ruddi brautina árið 1967."
+      "rett": 0,
+      "skyring": "Jarðskjálftinn olli því að hús féllu, einkum á Rangárvöllum."
+    },
+    {
+      "spurning": "Hvaða íslenska kennileiti var gengið yfir í miklum frostum 30. desember 1880?",
+      "svor": [
+        "Úr Reykjavík og upp á Kjalarnes",
+        "Yfir Hvalfjörðinn",
+        "Á milli Akureyrar og Dalvíkur",
+        "Yfir Lagarfljót"
+      ],
+      "rett": 0,
+      "skyring": "Frostið var svo mikið að fólk gekk á ís frá Reykjavík yfir á Kjalarnes."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Merry Xmas Everybody – Slade (1973)",
+  "tonlistUK": "Mr. Brightside – The Killers (2004)",
   "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "Jólaskap",
-    "skyring": "Sá gleðilegi eða friðsæli hugblær sem gjarnan fylgir jólahátíðinni."
+    "ord": "jafndægur",
+    "skyring": "Sá tími á árinu er dagur og nótt eru jafnlangir um allan heim."
   },
-  "vissir_thu": "Að Galileo Galilei skrifaði í stjörnuskrá sína að Neptúnus væri bara venjuleg stjörnuagnarsudda, langt á undan því að vita að um plánetu væri að ræða.",
-  "stjornuspa": "Steinbukurinn tekur nú á málum affarasællar en vanalega og skipuleggur nýja árið niður í síðasta smáatriði. Ekki gleyma þó að hlæja að sjálfum þér í kuldanum!",
+  "vissir_thu": "Árið 1880 var frostið í Reykjavík svo svakalegt að menn gátu gengið á ísinum alla leið frá borginni og yfir að Kjalarnesi.",
+  "stjornuspa": "Steinbukurinn fær tækifæri til að sýna skipulagshæfileika sína nú þegar árið er á enda renna. Vertu þó viss um að taka smá hlé og njóta þess að dekra við þig.",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff/lossy-page1-330px-Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff.jpg",
-    "ar": "1612",
-    "texti": "Galileo Galilei varð fyrstur manna til að koma auga á plánetuna Neptúnus gegnum sjónauka sinn, þótt hann héldi henni sigldri til hafnar sem fastastjörnu.",
-    "heimild": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/59/Senopati_Nusantara.jpg/330px-Senopati_Nusantara.jpg",
+    "ar": "2006",
+    "texti": "Saddam Hussein, fyrrverandi forseti Íraks, var tekinn af lífi eftir að hafa verið fundinn sekur um glæpi gegn mannkyni.",
+    "heimild": "https://en.wikipedia.org/wiki/MV_Senopati_Nusantara",
     "breidd": 330,
-    "haed": 419
+    "haed": 201
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-28",
-  "verdlag": "Árið 1970 kostaði eintak af Morgunblaðinu um 10 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 1495-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-30",
+  "verdlag": "Árið 1988 kostaði eintak af Morgunblaðinu um 70 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 6.6-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }
