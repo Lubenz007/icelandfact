@@ -1,152 +1,142 @@
 {
-  "date": "2026-12-30",
-  "dagur": 30,
+  "date": "2026-12-31",
+  "dagur": 31,
   "manudur": "desember",
-  "vikudagur": "Miðvikudagur",
-  "dagurArsins": 364,
-  "sunrise": "11:20",
-  "sunset": "15:39",
-  "mmdd": "12-30",
+  "vikudagur": "Fimmtudagur",
+  "dagurArsins": 365,
+  "sunrise": "11:19",
+  "sunset": "15:41",
+  "mmdd": "12-31",
   "manudurNr": 12,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Góðan og blessaðan daginn, kæru sagnfræðingar góðir! Í dag skulum við búa okkur undir vetrarkuldann, rifja upp bæði stóratburði og stjörnur og minnast þess að árið er senn á enda. Njótið dagsins með brosi á vör og kaffi í bolla.",
-  "nafnadagur": "Davíð",
+  "kvedja": "Gleðilegt gamlárskvöld, kæru lesendur! Í dag kveðjum við árið og lítum yfir farinn veg með bros á vör, enda hefur 31. desember margt til að bera í sögu heimsins, allt frá djarfri bjórleigu til þjóðlegra áramótabrenna. Ég vona að flugeldarnir lýsi upp kvöldið hjá ykkur og að þið komið heilu og höldnu inn í nýtt ár!",
+  "nafnadagur": "Silvester",
   "atburdir": [
     {
-      "ar": "2006",
-      "texti": "Saddam Hussein, fyrrverandi forseti Íraks, var tekinn af lífi eftir að hafa verið fundinn sekur um glæpi gegn mannkyni."
+      "ar": "1759",
+      "texti": "Arthur Guinness undirritaði fræga 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni til að hefja framleiðslu á hinu heimsþekkta stout-bjór, Guinness."
     },
     {
-      "ar": "2006",
-      "texti": "Baskneski aðskilnaðarhópurinn ETA sprengdi bílasprengju á Barajas-flugvelli í Madríd og endaði þar með níu mánaða vopnahlé."
+      "ar": "1999",
+      "texti": "Vladímír Pútín varð starfandi forseti Rússlands í kjölfar óvæntrar afsagnar Borísar Jeltsíns."
     },
     {
-      "ar": "1916",
-      "texti": "Rússneski dulspekingurinn Grígórí Raspútín var ráðinn af dögum í Pétursborg af hópi aðalsmanna sem óttuðust áhrif hans."
+      "ar": "1907",
+      "texti": "New York-borg hélt sína fyrstu árlegu kúlufellingu (ball drop) á Tígultorgi í tilefni af nýársfagnaði."
     },
     {
-      "ar": "1902",
-      "texti": "Könnunarleiðangur Robert Falcon Scott náði nýju suðurmarki í Suðurskautslandinu."
+      "ar": "1909",
+      "texti": "Manhattanbrúin opnaði fyrir umferð og tengdi saman neðri hluta Manhattan og miðbæ Brooklyn."
     },
     {
-      "ar": "1813",
-      "texti": "Bretar náðu á sitt vald borginni Buffalo í New York-fylki og brenndu nánast öll hús hennar til grunna í stríðinu 1812."
+      "ar": "1857",
+      "texti": "Viktoria Bretadrottning valdi Ottawa, þáverandi lítinn skógarhöggsturbæ, til að verða höfuðborg nýlendunnar Kanada."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1301",
-      "texti": "Mikill jarðskjálfti reið yfir á Suðurlandi þar sem hús féllu, einkum á Rangárvöllum.",
-      "landshluti": "Suðurland"
-    },
-    {
-      "ar": "1880",
-      "texti": "Svo hörð og langvarandi frost voru á Íslandi að gengið var á ís frá Reykjavík og upp á Kjalarnes.",
+      "ar": "1791",
+      "texti": "Skólapiltar í Hólavallarskóla héldu fyrstu áramótabrennu sem vitað er um með vissu hérlendis.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1883",
-      "texti": "Fyrstu kirkjuhljómleikar á Íslandi voru haldnir í dómkirkjunni í Reykjavík.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1914",
+      "texti": "Gleðskapur var með mesta móti í Reykjavík á gamlárskvöld, en frá og með miðnætti tók gildi almennt bann við sölu og framleiðslu áfengis á Íslandi.",
+      "landshluti": "Landið allt"
     },
     {
-      "ar": "1935",
-      "texti": "Eldur kom upp á jólatrésskemmtun í samkomuhúsinu Skildi í Keflavík og fórust tíu manns.",
-      "landshluti": "Reykjanes"
+      "ar": "1962",
+      "texti": "Icecan-sæstrengurinn milli Íslands og Kanada var formlega tekinn í notkun.",
+      "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1990",
+      "texti": "Vinsæli útvarpsþátturinn Kryddsíld var sendur út í fyrsta sinn á Bylgjunni.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "LeBron James",
-      "starfsgrein": "Körfuknattleiksmaður",
-      "ar": "1984"
+      "nafn": "Sir Alex Ferguson",
+      "starfsgrein": "knattspyrnustjóri",
+      "ar": "1941"
     },
     {
-      "nafn": "Patti Smith",
-      "starfsgrein": "Tónlistarkona og skáld",
-      "ar": "1946"
+      "nafn": "Val Kilmer",
+      "starfsgrein": "leikari",
+      "ar": "1959"
     },
     {
-      "nafn": "Tiger Woods",
-      "starfsgrein": "Golfari",
-      "ar": "1975"
-    },
-    {
-      "nafn": "Rudyard Kipling",
-      "starfsgrein": "Rithöfundur",
-      "ar": "1865"
+      "nafn": "Henri Matisse",
+      "starfsgrein": "málari og myndhöggvari",
+      "ar": "1869"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Adda Bára Sigfúsdóttir",
-      "starfsgrein": "Veðurfræðingur og stjórnmálamaður",
-      "ar": "1926"
+      "nafn": "Jóhann J.E. Kúld",
+      "starfsgrein": "rithöfundur",
+      "ar": "1902"
     },
     {
-      "nafn": "Bjarni Thorarensen",
-      "starfsgrein": "Amtmaður og skáld",
-      "ar": "1786"
-    },
-    {
-      "nafn": "Stefán Aðalsteinsson",
-      "starfsgrein": "Búfræðingur og erfðafræðingur",
-      "ar": "1928"
+      "nafn": "Gils Guðmundsson",
+      "starfsgrein": "rithöfundur og stjórnmálamaður",
+      "ar": "1914"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða þekkti rússneski dulspekingur var ráðinn af dögum 30. desember 1916?",
+      "spurning": "Hversu lengi hljóðaði leigusamningurinn sem Arthur Guinness undirritaði fyrir brugghúsið sitt árið 1759?",
       "svor": [
-        "Grígórí Raspútín",
-        "Vladimír Lenin",
-        "Lev Troskí",
-        "Nikulás II Rússakeisari"
+        "100 ár",
+        "999 ár",
+        "9.000 ár",
+        "Um óákveðinn tíma"
       ],
-      "rett": 0,
-      "skyring": "Hópur aðalsmanna í Pétursborg banaði Raspútín vegna áhrifa hans."
+      "rett": 2,
+      "skyring": "Arthur gerði sannkallað langtímasamkomulag og tryggði sér húsnæðið í heil 9.000 ár!"
     },
     {
-      "spurning": "Hvaða landshluta reið mikill jarðskjálfti yfir þann 30. desember 1301?",
+      "spurning": "Hvaða borg valdi Viktoria Bretadrottning árið 1857 til að vera ný höfuðborg Kanada?",
       "svor": [
-        "Suðurlandi",
-        "Vestfjörðum",
-        "Norðurlandi",
-        "Austfjörðum"
+        "Toronto",
+        "Ottawa",
+        "Montreal",
+        "Vancouver"
       ],
-      "rett": 0,
-      "skyring": "Jarðskjálftinn olli því að hús féllu, einkum á Rangárvöllum."
+      "rett": 1,
+      "skyring": "Ottawa var þá lítill skógarhöggsturbær en varð fyrir valinu sem höfuðborg."
     },
     {
-      "spurning": "Hvaða íslenska kennileiti var gengið yfir í miklum frostum 30. desember 1880?",
+      "spurning": "Hvaða árleg nýárshefð fór fyrst fram í Times Square í New York árið 1907?",
       "svor": [
-        "Úr Reykjavík og upp á Kjalarnes",
-        "Yfir Hvalfjörðinn",
-        "Á milli Akureyrar og Dalvíkur",
-        "Yfir Lagarfljót"
+        "Kúlufelling (ball drop)",
+        "Flugeldasýning í Central Park",
+        "Stórkostleg tónleikaröð",
+        "Kampavínssturta"
       ],
       "rett": 0,
-      "skyring": "Frostið var svo mikið að fólk gekk á ís frá Reykjavík yfir á Kjalarnes."
+      "skyring": "Þá var hinu fræga upphaflega kúlufellingar-atriði (ball drop) hleypt af stokkunum á Tígultorgi."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
-  "tonlistUK": "Mr. Brightside – The Killers (2004)",
-  "bio": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "The Godfather (1972)",
   "ord_dagsins": {
-    "ord": "jafndægur",
-    "skyring": "Sá tími á árinu er dagur og nótt eru jafnlangir um allan heim."
+    "ord": "Áramót",
+    "skyring": "Tímamót þegar eldra ár kveður og nýtt tekur við."
   },
-  "vissir_thu": "Árið 1880 var frostið í Reykjavík svo svakalegt að menn gátu gengið á ísinum alla leið frá borginni og yfir að Kjalarnesi.",
-  "stjornuspa": "Steinbukurinn fær tækifæri til að sýna skipulagshæfileika sína nú þegar árið er á enda renna. Vertu þó viss um að taka smá hlé og njóta þess að dekra við þig.",
+  "vissir_thu": "Að árið 1999 þegar Borís Jeltsín sagði af sér á gamlárskvöld tók Vladímír Pútín við sem settur forseti Rússlands og stýrði landinu inn í nýja árþúsundið.",
+  "stjornuspa": "Steinbuxur fá heldur betur rækilegt tækifæri til að skína í kvöld, enda búnar að skipuleggja nýársfagnaðinn frá því í sumar. Slakaðu á herðunum og njóttu þess að skála fyrir nýjum ævintýrum!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/5/59/Senopati_Nusantara.jpg/330px-Senopati_Nusantara.jpg",
-    "ar": "2006",
-    "texti": "Saddam Hussein, fyrrverandi forseti Íraks, var tekinn af lífi eftir að hafa verið fundinn sekur um glæpi gegn mannkyni.",
-    "heimild": "https://en.wikipedia.org/wiki/MV_Senopati_Nusantara",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Guinness.jpg/500px-Arthur_Guinness.jpg",
+    "ar": "1759",
+    "texti": "Arthur Guinness undirritaði fræga 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni til að hefja framleiðslu á hinu heimsþekkta stout-bjór, Guinness.",
+    "heimild": "https://en.wikipedia.org/wiki/Arthur_Guinness",
     "breidd": 330,
-    "haed": 201
+    "haed": 353
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-30",
-  "verdlag": "Árið 1988 kostaði eintak af Morgunblaðinu um 70 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 6.6-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2026-12-31",
+  "verdlag": "Árið 1979 kostaði eintak af Morgunblaðinu um 180 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 135-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

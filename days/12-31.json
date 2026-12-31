@@ -6,77 +6,67 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:20",
   "sunset": "15:40",
-  "kvedja": "Komdu sæll á síðasta degi ársins! Í dag leigjum við brugghús til 9.000 ára, kveikjum áramótabrennu með skólapiltum og horfum á tímakúluna síga yfir Times Square — allt áður en korkarnir fara á flug. Megi áramótin verða björt, hlý og laus við óvænt gluggaskattsframtöl.",
-  "nafnadagur": "",
+  "kvedja": "Gleðilegt gamlárskvöld, kæru lesendur! Í dag kveðjum við árið og lítum yfir farinn veg með bros á vör, enda hefur 31. desember margt til að bera í sögu heimsins, allt frá djarfri bjórleigu til þjóðlegra áramótabrenna. Ég vona að flugeldarnir lýsi upp kvöldið hjá ykkur og að þið komið heilu og höldnu inn í nýtt ár!",
+  "nafnadagur": "Silvester",
   "atburdir": [
     {
       "ar": "1759",
-      "texti": "Arthur Guinness undirritaði 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni, gegn 45 punda ársleigu, og hóf þar bruggun Guinness. Sumir hugsa fram í tímann; Guinness hugsaði nánast fram yfir tímann."
-    },
-    {
-      "ar": "1857",
-      "texti": "Viktoría Bretadrottning valdi Ottawa, þá fremur smáan skógarhöggsbæ, sem höfuðborg bresku nýlendunnar Kanada. Þar með fékk sagarrykið óvænta stöðuhækkun."
-    },
-    {
-      "ar": "1907",
-      "texti": "Fyrsta árlega tímakúlan var látin síga á Times Square í New York sem hluti af áramótafagnaði borgarinnar. Hefð fæddist sem síðan hefur fengið milljónir manna til að telja aftur á bak í kór."
+      "texti": "Arthur Guinness undirritaði fræga 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni til að hefja framleiðslu á hinu heimsþekkta stout-bjór, Guinness."
     },
     {
       "ar": "1999",
-      "texti": "Panama tók við fullum yfirráðum yfir Panamaskurðarsvæðinu af Bandaríkjunum samkvæmt Torrijos–Carter-samningunum. Mikilvæg siglingaleið skipti um hendur án þess að þurfa sjálf að skipta um stefnu."
+      "texti": "Vladímír Pútín varð starfandi forseti Rússlands í kjölfar óvæntrar afsagnar Borísar Jeltsíns."
     },
     {
-      "ar": "2004",
-      "texti": "Taipei 101 í Taívan var opnuð almenningi sem hæsta bygging heims. Skýjakljúfurinn varð samstundis eins konar upphrópunarmerki á sjóndeildarhring Taipei."
+      "ar": "1907",
+      "texti": "New York-borg hélt sína fyrstu árlegu kúlufellingu (ball drop) á Tígultorgi í tilefni af nýársfagnaði."
+    },
+    {
+      "ar": "1909",
+      "texti": "Manhattanbrúin opnaði fyrir umferð og tengdi saman neðri hluta Manhattan og miðbæ Brooklyn."
+    },
+    {
+      "ar": "1857",
+      "texti": "Viktoria Bretadrottning valdi Ottawa, þáverandi lítinn skógarhöggsturbæ, til að verða höfuðborg nýlendunnar Kanada."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1787",
-      "texti": "Einokunarversluninni lauk á Íslandi og frá 1. janúar 1788 máttu allir þegnar Danakonungs stunda hér verslun. Það voru sannkölluð viðskiptaleg áramót.",
-      "landshluti": "Landið allt"
-    },
-    {
       "ar": "1791",
-      "texti": "Skólapiltar í Hólavallarskóla héldu fyrstu áramótabrennuna sem öruggar heimildir eru um á Íslandi. Ungmennin voru þannig komin í hátíðarskipulagningu löngu áður en til urðu viðburðasíður.",
+      "texti": "Skólapiltar í Hólavallarskóla héldu fyrstu áramótabrennu sem vitað er um með vissu hérlendis.",
       "landshluti": "Höfuðborgarsvæðið"
     },
     {
-      "ar": "1874",
-      "texti": "Á Espihóli í Eyjafirði lauk þjóðhátíðarárinu með mikilli samkomu í snjóskála, þar sem borð, bekkir og jafnvel ræðustóll voru úr ís. Veislusalurinn hefur tæplega þurft mikla kælingu.",
-      "landshluti": "Norðurland"
+      "ar": "1914",
+      "texti": "Gleðskapur var með mesta móti í Reykjavík á gamlárskvöld, en frá og með miðnætti tók gildi almennt bann við sölu og framleiðslu áfengis á Íslandi.",
+      "landshluti": "Landið allt"
     },
     {
       "ar": "1962",
-      "texti": "Icecan-sæstrengurinn milli Íslands og Kanada var tekinn í notkun og færði löndin nær hvort öðru í fjarskiptum, þótt Atlantshafið héldi sínu striki.",
+      "texti": "Icecan-sæstrengurinn milli Íslands og Kanada var formlega tekinn í notkun.",
       "landshluti": "Landið allt"
+    },
+    {
+      "ar": "1990",
+      "texti": "Vinsæli útvarpsþátturinn Kryddsíld var sendur út í fyrsta sinn á Bylgjunni.",
+      "landshluti": "Höfuðborgarsvæðið"
     }
   ],
   "afmaeli": [
     {
       "nafn": "Sir Alex Ferguson",
-      "starfsgrein": "knattspyrnumaður og knattspyrnustjóri",
+      "starfsgrein": "knattspyrnustjóri",
       "ar": "1941"
     },
     {
-      "nafn": "Charles Edward Stuart",
-      "starfsgrein": "skoskur kröfuhafi til bresku krúnunnar",
-      "ar": "1720"
+      "nafn": "Val Kilmer",
+      "starfsgrein": "leikari",
+      "ar": "1959"
     },
     {
-      "nafn": "Charles Cornwallis",
-      "starfsgrein": "hershöfðingi og stjórnmálamaður",
-      "ar": "1738"
-    },
-    {
-      "nafn": "Andreas Vesalius",
-      "starfsgrein": "líffærafræðingur og læknir",
-      "ar": "1514"
-    },
-    {
-      "nafn": "Alex Salmond",
-      "starfsgrein": "hagfræðingur og stjórnmálamaður",
-      "ar": "1954"
+      "nafn": "Henri Matisse",
+      "starfsgrein": "málari og myndhöggvari",
+      "ar": "1869"
     }
   ],
   "afmaeli_island": [
@@ -84,60 +74,65 @@
       "nafn": "Jóhann J.E. Kúld",
       "starfsgrein": "rithöfundur",
       "ar": "1902"
+    },
+    {
+      "nafn": "Gils Guðmundsson",
+      "starfsgrein": "rithöfundur og stjórnmálamaður",
+      "ar": "1914"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Til hve langs tíma leigði Arthur Guinness St. James's Gate-brugghúsið?",
+      "spurning": "Hversu lengi hljóðaði leigusamningurinn sem Arthur Guinness undirritaði fyrir brugghúsið sitt árið 1759?",
       "svor": [
-        "99 ára",
-        "500 ára",
-        "9.000 ára",
-        "Ævilangt og einum degi betur"
+        "100 ár",
+        "999 ár",
+        "9.000 ár",
+        "Um óákveðinn tíma"
       ],
       "rett": 2,
-      "skyring": "Leigusamningurinn var til 9.000 ára, sem verður að teljast býsna traust langtímaáætlun."
+      "skyring": "Arthur gerði sannkallað langtímasamkomulag og tryggði sér húsnæðið í heil 9.000 ár!"
     },
     {
-      "spurning": "Hverjir héldu fyrstu áramótabrennuna sem öruggar heimildir eru um á Íslandi?",
+      "spurning": "Hvaða borg valdi Viktoria Bretadrottning árið 1857 til að vera ný höfuðborg Kanada?",
       "svor": [
-        "Sjómenn í Vestmannaeyjum",
-        "Skólapiltar í Hólavallarskóla",
-        "Alþingismenn á Þingvöllum",
-        "Kaupmenn á Akureyri"
+        "Toronto",
+        "Ottawa",
+        "Montreal",
+        "Vancouver"
       ],
       "rett": 1,
-      "skyring": "Skólapiltar í Hólavallarskóla tendruðu þessa sögulegu brennu árið 1791."
+      "skyring": "Ottawa var þá lítill skógarhöggsturbær en varð fyrir valinu sem höfuðborg."
     },
     {
-      "spurning": "Hvaða mannvirki var opnað almenningi árið 2004 sem þáverandi hæsta bygging heims?",
+      "spurning": "Hvaða árleg nýárshefð fór fyrst fram í Times Square í New York árið 1907?",
       "svor": [
-        "Taipei 101",
-        "Empire State-byggingin",
-        "Manhattanbrúin",
-        "Panamaskurðurinn"
+        "Kúlufelling (ball drop)",
+        "Flugeldasýning í Central Park",
+        "Stórkostleg tónleikaröð",
+        "Kampavínssturta"
       ],
       "rett": 0,
-      "skyring": "Taipei 101 tók á móti almenningi og trónaði þá hæst allra bygginga."
+      "skyring": "Þá var hinu fræga upphaflega kúlufellingar-atriði (ball drop) hleypt af stokkunum á Tígultorgi."
     }
   ],
-  "tonlistUSA": "I Will Always Love You – Whitney Houston (1992)",
-  "tonlistUK": "Bohemian Rhapsody / These Are the Days of Our Lives – Queen (1991)",
-  "bio": "Titanic (1997)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "The Godfather (1972)",
   "ord_dagsins": {
-    "ord": "áramót",
-    "skyring": "Áramót eru skilin milli gamla ársins og þess nýja, þegar eitt ár kveður og annað tekur við."
+    "ord": "Áramót",
+    "skyring": "Tímamót þegar eldra ár kveður og nýtt tekur við."
   },
-  "vissir_thu": "Arthur Guinness samdi um 9.000 ára leigu á brugghúsinu við St. James's Gate árið 1759 fyrir 45 pund á ári.",
-  "stjornuspa": "Steinbukurinn gengur skipulega inn í nýja árið, með markmiðin snyrtilega skráð og blýantinn yddan. Mundu þó að jafnvel metnaðarfullar geitur mega dansa á borðum — svo lengi sem borðið er traust og reikningurinn greiddur.",
+  "vissir_thu": "Að árið 1999 þegar Borís Jeltsín sagði af sér á gamlárskvöld tók Vladímír Pútín við sem settur forseti Rússlands og stýrði landinu inn í nýja árþúsundið.",
+  "stjornuspa": "Steinbuxur fá heldur betur rækilegt tækifæri til að skína í kvöld, enda búnar að skipuleggja nýársfagnaðinn frá því í sumar. Slakaðu á herðunum og njóttu þess að skála fyrir nýjum ævintýrum!",
   "mynd": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Guinness.jpg/500px-Arthur_Guinness.jpg",
     "ar": "1759",
-    "texti": "Arthur Guinness undirritaði 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni, gegn 45 punda ársleigu, og hóf þar bruggun Guinness. Sumir hugsa fram í tímann; Guinness hugsaði nánast fram yfir tímann.",
+    "texti": "Arthur Guinness undirritaði fræga 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni til að hefja framleiðslu á hinu heimsþekkta stout-bjór, Guinness.",
     "heimild": "https://en.wikipedia.org/wiki/Arthur_Guinness",
     "breidd": 330,
     "haed": 353
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2026-12-31"
 }
