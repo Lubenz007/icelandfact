@@ -1,142 +1,147 @@
 {
-  "date": "2026-12-31",
-  "dagur": 31,
-  "manudur": "desember",
-  "vikudagur": "Fimmtudagur",
-  "dagurArsins": 365,
-  "sunrise": "11:19",
-  "sunset": "15:41",
-  "mmdd": "12-31",
-  "manudurNr": 12,
+  "date": "2027-01-02",
+  "dagur": 2,
+  "manudur": "janúar",
+  "vikudagur": "Laugardagur",
+  "dagurArsins": 2,
+  "sunrise": "11:17",
+  "sunset": "15:45",
+  "mmdd": "01-02",
+  "manudurNr": 1,
   "stjornumerki": "Steinbukur",
-  "kvedja": "Gleðilegt gamlárskvöld, kæru lesendur! Í dag kveðjum við árið og lítum yfir farinn veg með bros á vör, enda hefur 31. desember margt til að bera í sögu heimsins, allt frá djarfri bjórleigu til þjóðlegra áramótabrenna. Ég vona að flugeldarnir lýsi upp kvöldið hjá ykkur og að þið komið heilu og höldnu inn í nýtt ár!",
-  "nafnadagur": "Silvester",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í hlutverk bæði geimfara og sagnfræðinga, enda gerast stórtíðindi bæði hátt uppi í himingeimnum og hér niðri á jörðu niðri á þessum merka degi. Munið að halda ykkur föstum og njóta dagsins með smá sögulegu kryddi!",
+  "nafnadagur": "Lilja",
   "atburdir": [
     {
-      "ar": "1759",
-      "texti": "Arthur Guinness undirritaði fræga 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni til að hefja framleiðslu á hinu heimsþekkta stout-bjór, Guinness."
+      "ar": "1959",
+      "texti": "Sovétríkin skutu Luna 1 á loft, en það var fyrsta geimfarið sem náði að nálgast tunglið."
     },
     {
-      "ar": "1999",
-      "texti": "Vladímír Pútín varð starfandi forseti Rússlands í kjölfar óvæntrar afsagnar Borísar Jeltsíns."
+      "ar": "2004",
+      "texti": "Geimkönnunarfarið Stardust flaug framhjá halastjörnunni Wild 2 og tókst að safna sýnum úr hala hennar."
     },
     {
-      "ar": "1907",
-      "texti": "New York-borg hélt sína fyrstu árlegu kúlufellingu (ball drop) á Tígultorgi í tilefni af nýársfagnaði."
+      "ar": "1991",
+      "texti": "Sharon Pratt Dixon var svarin inni sem borgarstjóri Washington, D.C., og varð þar með fyrsta blökkukonan til að gegna því embætti."
     },
     {
-      "ar": "1909",
-      "texti": "Manhattanbrúin opnaði fyrir umferð og tengdi saman neðri hluta Manhattan og miðbæ Brooklyn."
+      "ar": "1860",
+      "texti": "Hinn svokallaði reikistjörnusýndur Vulkan var tilkynntur á fundi í frönsku vísindaakademíunni í París."
     },
     {
-      "ar": "1857",
-      "texti": "Viktoria Bretadrottning valdi Ottawa, þáverandi lítinn skógarhöggsturbæ, til að verða höfuðborg nýlendunnar Kanada."
+      "ar": "1777",
+      "texti": "Hersveitir George Washington hrintu breskri árás í orrustunni við Assunpink Creek í New Jersey."
     }
   ],
   "atburdir_island": [
     {
-      "ar": "1791",
-      "texti": "Skólapiltar í Hólavallarskóla héldu fyrstu áramótabrennu sem vitað er um með vissu hérlendis.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1653",
+      "texti": "Mikið tjón varð á Eyrarbakka og víðar í sjávarflóði sem nefnt hefur verið Háeyrarflóðið.",
+      "landshluti": "Suðurland"
     },
     {
-      "ar": "1914",
-      "texti": "Gleðskapur var með mesta móti í Reykjavík á gamlárskvöld, en frá og með miðnætti tók gildi almennt bann við sölu og framleiðslu áfengis á Íslandi.",
+      "ar": "1994",
+      "texti": "Flestir sjómenn á Íslandi fóru í verkfall sem stóð í 14 daga, þar til Alþingi setti bráðabirgðalög.",
       "landshluti": "Landið allt"
     },
     {
-      "ar": "1962",
-      "texti": "Icecan-sæstrengurinn milli Íslands og Kanada var formlega tekinn í notkun.",
-      "landshluti": "Landið allt"
+      "ar": "2010",
+      "texti": "Krýsuvíkurkirkja brann til kaldra kola eftir íkveikju.",
+      "landshluti": "Reykjanes"
     },
     {
-      "ar": "1990",
-      "texti": "Vinsæli útvarpsþátturinn Kryddsíld var sendur út í fyrsta sinn á Bylgjunni.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1871",
+      "texti": "Stöðulögin gengu í gildi, en þau kváðu á um að Ísland væri óaðskiljanlegur hluti hins danska ríkis.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Sir Alex Ferguson",
-      "starfsgrein": "knattspyrnustjóri",
-      "ar": "1941"
+      "nafn": "Kemi Badenoch",
+      "starfsgrein": "stjórnmálakona",
+      "ar": "1980"
     },
     {
-      "nafn": "Val Kilmer",
+      "nafn": "Kate Bosworth",
+      "starfsgrein": "leikkona",
+      "ar": "1983"
+    },
+    {
+      "nafn": "Cuba Gooding Jr.",
       "starfsgrein": "leikari",
-      "ar": "1959"
+      "ar": "1968"
     },
     {
-      "nafn": "Henri Matisse",
-      "starfsgrein": "málari og myndhöggvari",
-      "ar": "1869"
+      "nafn": "Christy Turlington",
+      "starfsgrein": "sæti",
+      "ar": "1969"
     }
   ],
   "afmaeli_island": [
     {
-      "nafn": "Jóhann J.E. Kúld",
-      "starfsgrein": "rithöfundur",
-      "ar": "1902"
+      "nafn": "Björgólfur Guðmundsson",
+      "starfsgrein": "athafnamaður",
+      "ar": "1941"
     },
     {
-      "nafn": "Gils Guðmundsson",
-      "starfsgrein": "rithöfundur og stjórnmálamaður",
-      "ar": "1914"
+      "nafn": "Jón Gnarr",
+      "starfsgrein": "gamanleikari og fyrrverandi borgarstjóri",
+      "ar": "1967"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hversu lengi hljóðaði leigusamningurinn sem Arthur Guinness undirritaði fyrir brugghúsið sitt árið 1759?",
+      "spurning": "Hvaða land skaut geimfarinu Luna 1 á loft árið 1959?",
       "svor": [
-        "100 ár",
-        "999 ár",
-        "9.000 ár",
-        "Um óákveðinn tíma"
-      ],
-      "rett": 2,
-      "skyring": "Arthur gerði sannkallað langtímasamkomulag og tryggði sér húsnæðið í heil 9.000 ár!"
-    },
-    {
-      "spurning": "Hvaða borg valdi Viktoria Bretadrottning árið 1857 til að vera ný höfuðborg Kanada?",
-      "svor": [
-        "Toronto",
-        "Ottawa",
-        "Montreal",
-        "Vancouver"
+        "Bandaríkin",
+        "Sovétríkin",
+        "Frakkland",
+        "Kína"
       ],
       "rett": 1,
-      "skyring": "Ottawa var þá lítill skógarhöggsturbær en varð fyrir valinu sem höfuðborg."
+      "skyring": "Sovétríkin skutu Luna 1 á loft frá Baikonur-geimstöðinni."
     },
     {
-      "spurning": "Hvaða árleg nýárshefð fór fyrst fram í Times Square í New York árið 1907?",
+      "spurning": "Hvaða hlut safnaði geimfarið Stardust úr hala halastjörnunnar Wild 2 árið 2004?",
       "svor": [
-        "Kúlufelling (ball drop)",
-        "Flugeldasýning í Central Park",
-        "Stórkostleg tónleikaröð",
-        "Kampavínssturta"
+        "Vatnsgufu",
+        "Geimryki",
+        "Steinefni",
+        "Ískristalla"
       ],
-      "rett": 0,
-      "skyring": "Þá var hinu fræga upphaflega kúlufellingar-atriði (ball drop) hleypt af stokkunum á Tígultorgi."
+      "rett": 1,
+      "skyring": "Stardust flaug í gegnum halann og safnaði agnum af geimryki."
+    },
+    {
+      "spurning": "Hvað nefndist hið mannskæða sjávarflóð sem olli miklu tjóni á Eyrarbakka árið 1653?",
+      "svor": [
+        "Suðurlandsskjálftinn",
+        "Flóðið mikla",
+        "Háeyrarflóðið",
+        "Eyrarbakkabylgjan"
+      ],
+      "rett": 2,
+      "skyring": "Sjávarflóðið er kennt við Háeyri og nefnist Háeyrarflóðið."
     }
   ],
   "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
   "tonlistUK": "Careless Whisper – George Michael (1984)",
-  "bio": "The Godfather (1972)",
+  "bio": "Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "Áramót",
-    "skyring": "Tímamót þegar eldra ár kveður og nýtt tekur við."
+    "ord": "Geimur",
+    "skyring": "Rýmið eða alheimurinn allur sem teygir sig út í hið óendanlega."
   },
-  "vissir_thu": "Að árið 1999 þegar Borís Jeltsín sagði af sér á gamlárskvöld tók Vladímír Pútín við sem settur forseti Rússlands og stýrði landinu inn í nýja árþúsundið.",
-  "stjornuspa": "Steinbuxur fá heldur betur rækilegt tækifæri til að skína í kvöld, enda búnar að skipuleggja nýársfagnaðinn frá því í sumar. Slakaðu á herðunum og njóttu þess að skála fyrir nýjum ævintýrum!",
+  "vissir_thu": "Árið 1959 varð Luna 1 fyrsta geimfarið til að ná nágrenni tunglsins, sem markaði upphaf geimaldarinnar.",
+  "stjornuspa": "Sem Steinbukur ertu fastur fyrir eins og klettur, en passaðu þig á að klifra ekki of hátt án þess að líta í kringum þig. Leyfðu skemmtilegum óvæntum uppákomum að koma þér á óvart í dag!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Guinness.jpg/500px-Arthur_Guinness.jpg",
-    "ar": "1759",
-    "texti": "Arthur Guinness undirritaði fræga 9.000 ára leigusamning um St. James's Gate-brugghúsið í Dyflinni til að hefja framleiðslu á hinu heimsþekkta stout-bjór, Guinness.",
-    "heimild": "https://en.wikipedia.org/wiki/Arthur_Guinness",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg/500px-RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
+    "ar": "1959",
+    "texti": "Sovétríkin skutu Luna 1 á loft, en það var fyrsta geimfarið sem náði að nálgast tunglið.",
+    "heimild": "https://en.wikipedia.org/wiki/Luna_1",
     "breidd": 330,
-    "haed": 353
+    "haed": 418
   },
   "veitandi": "Gemini",
-  "uppfaert": "2026-12-31",
-  "verdlag": "Árið 1979 kostaði eintak af Morgunblaðinu um 180 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 135-falt síðan þá, samkvæmt vísitölu neysluverðs."
+  "uppfaert": "2027-01-02",
+  "verdlag": "Árið 2003 kostaði eintak af Morgunblaðinu um 190 kr. á Íslandi. Almennt verðlag á Íslandi hefur hækkað um u.þ.b. 3.0-falt síðan þá, samkvæmt vísitölu neysluverðs."
 }

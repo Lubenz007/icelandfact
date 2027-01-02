@@ -6,67 +6,57 @@
   "stjornumerki": "Steinbukur",
   "sunrise": "11:18",
   "sunset": "15:45",
-  "kvedja": "Gleðilegan 2. janúar! Í dag flökkum við frá páfakjöri á sjöttu öld yfir í tunglferðir og íslensk sjávarflóð — enda kann sagan sjaldnast að sitja kyrr. Taktu daginn með ró Steinbuksins og örlitlu geimryki í augum.",
-  "nafnadagur": "",
+  "kvedja": "Góðan og blessaðan daginn, kæru lesendur! Í dag skulum við bregða okkur í hlutverk bæði geimfara og sagnfræðinga, enda gerast stórtíðindi bæði hátt uppi í himingeimnum og hér niðri á jörðu niðri á þessum merka degi. Munið að halda ykkur föstum og njóta dagsins með smá sögulegu kryddi!",
+  "nafnadagur": "Lilja",
   "atburdir": [
     {
-      "ar": "533",
-      "texti": "Rómverski presturinn Mercurius var kjörinn páfi og tók sér nafnið Jóhannes 2. Hann er talinn fyrsti páfinn sem tók upp nýtt nafn við embættistökuna."
-    },
-    {
-      "ar": "1777",
-      "texti": "Í bandaríska frelsisstríðinu hrundu sveitir George Washington árás Breta við Assunpink Creek nærri Trenton í New Jersey."
-    },
-    {
       "ar": "1959",
-      "texti": "Sovétríkin skutu Luna 1 á loft frá Baikonur. Geimfarið varð hið fyrsta til að komast í nágrenni tunglsins — dálítið eins og að missa af afrein en komast samt í sögubækurnar."
-    },
-    {
-      "ar": "1991",
-      "texti": "Sharon Pratt Dixon tók við embætti borgarstjóra Washington og varð fyrst bandarískra kvenna af afrískum uppruna til að gegna því embætti."
+      "texti": "Sovétríkin skutu Luna 1 á loft, en það var fyrsta geimfarið sem náði að nálgast tunglið."
     },
     {
       "ar": "2004",
-      "texti": "Geimkönnunarfarið Stardust flaug fram hjá halastjörnunni Wild 2 og safnaði ögnum úr hjúpi hennar. Sýnin voru síðar flutt til jarðar."
+      "texti": "Geimkönnunarfarið Stardust flaug framhjá halastjörnunni Wild 2 og tókst að safna sýnum úr hala hennar."
+    },
+    {
+      "ar": "1991",
+      "texti": "Sharon Pratt Dixon var svarin inni sem borgarstjóri Washington, D.C., og varð þar með fyrsta blökkukonan til að gegna því embætti."
+    },
+    {
+      "ar": "1860",
+      "texti": "Hinn svokallaði reikistjörnusýndur Vulkan var tilkynntur á fundi í frönsku vísindaakademíunni í París."
+    },
+    {
+      "ar": "1777",
+      "texti": "Hersveitir George Washington hrintu breskri árás í orrustunni við Assunpink Creek í New Jersey."
     }
   ],
   "atburdir_island": [
     {
       "ar": "1653",
-      "texti": "Háeyrarflóðið olli miklu tjóni á Eyrarbakka og víðar við ströndina.",
+      "texti": "Mikið tjón varð á Eyrarbakka og víðar í sjávarflóði sem nefnt hefur verið Háeyrarflóðið.",
       "landshluti": "Suðurland"
     },
     {
-      "ar": "1887",
-      "texti": "Prentarafélagið var stofnað, fyrsta verkalýðsfélag Íslands.",
-      "landshluti": "Höfuðborgarsvæðið"
-    },
-    {
-      "ar": "1932",
-      "texti": "Í kreppunni hófu söfnuðir Reykjavíkur að bjóða ókeypis máltíðir í Franska spítalanum og fátæk heimili fengu jafnframt mjólkursendingar.",
-      "landshluti": "Höfuðborgarsvæðið"
+      "ar": "1994",
+      "texti": "Flestir sjómenn á Íslandi fóru í verkfall sem stóð í 14 daga, þar til Alþingi setti bráðabirgðalög.",
+      "landshluti": "Landið allt"
     },
     {
       "ar": "2010",
       "texti": "Krýsuvíkurkirkja brann til kaldra kola eftir íkveikju.",
       "landshluti": "Reykjanes"
+    },
+    {
+      "ar": "1871",
+      "texti": "Stöðulögin gengu í gildi, en þau kváðu á um að Ísland væri óaðskiljanlegur hluti hins danska ríkis.",
+      "landshluti": "Landið allt"
     }
   ],
   "afmaeli": [
     {
-      "nafn": "Cuba Gooding Jr.",
-      "starfsgrein": "leikari og framleiðandi",
-      "ar": "1968"
-    },
-    {
-      "nafn": "Christy Turlington",
-      "starfsgrein": "fyrirsæta",
-      "ar": "1969"
-    },
-    {
-      "nafn": "Dax Shepard",
-      "starfsgrein": "leikari",
-      "ar": "1975"
+      "nafn": "Kemi Badenoch",
+      "starfsgrein": "stjórnmálakona",
+      "ar": "1980"
     },
     {
       "nafn": "Kate Bosworth",
@@ -74,9 +64,14 @@
       "ar": "1983"
     },
     {
-      "nafn": "Kemi Badenoch",
-      "starfsgrein": "stjórnmálakona",
-      "ar": "1980"
+      "nafn": "Cuba Gooding Jr.",
+      "starfsgrein": "leikari",
+      "ar": "1968"
+    },
+    {
+      "nafn": "Christy Turlington",
+      "starfsgrein": "sæti",
+      "ar": "1969"
     }
   ],
   "afmaeli_island": [
@@ -87,63 +82,62 @@
     },
     {
       "nafn": "Jón Gnarr",
-      "starfsgrein": "gamanleikari og fyrrverandi borgarstjóri Reykjavíkur",
+      "starfsgrein": "gamanleikari og fyrrverandi borgarstjóri",
       "ar": "1967"
     }
   ],
   "spurningar": [
     {
-      "spurning": "Hvaða geimfar varð fyrst til að komast í nágrenni tunglsins?",
+      "spurning": "Hvaða land skaut geimfarinu Luna 1 á loft árið 1959?",
       "svor": [
-        "Luna 1",
-        "Stardust",
-        "Mariner 9",
-        "Wild 2"
-      ],
-      "rett": 0,
-      "skyring": "Luna 1 þaut af stað árið 1959 og ruddi brautina, þótt tungllending væri ekki á dagskrá."
-    },
-    {
-      "spurning": "Hvað var Prentarafélagið, stofnað árið 1887?",
-      "svor": [
-        "Fyrsta dagblað Íslands",
-        "Fyrsta verkalýðsfélag Íslands",
-        "Fyrsta prentsmiðja landsins",
-        "Fyrsta bókasafn Reykjavíkur"
+        "Bandaríkin",
+        "Sovétríkin",
+        "Frakkland",
+        "Kína"
       ],
       "rett": 1,
-      "skyring": "Prentarafélagið var fyrsta verkalýðsfélag Íslands — stafirnir stóðu með sínu fólki."
+      "skyring": "Sovétríkin skutu Luna 1 á loft frá Baikonur-geimstöðinni."
     },
     {
-      "spurning": "Hvaða íslenski gamanleikari og fyrrverandi borgarstjóri á afmæli 2. janúar?",
+      "spurning": "Hvaða hlut safnaði geimfarið Stardust úr hala halastjörnunnar Wild 2 árið 2004?",
       "svor": [
-        "Dax Shepard",
-        "Björgólfur Guðmundsson",
-        "Jón Gnarr",
-        "Cuba Gooding Jr."
+        "Vatnsgufu",
+        "Geimryki",
+        "Steinefni",
+        "Ískristalla"
+      ],
+      "rett": 1,
+      "skyring": "Stardust flaug í gegnum halann og safnaði agnum af geimryki."
+    },
+    {
+      "spurning": "Hvað nefndist hið mannskæða sjávarflóð sem olli miklu tjóni á Eyrarbakka árið 1653?",
+      "svor": [
+        "Suðurlandsskjálftinn",
+        "Flóðið mikla",
+        "Háeyrarflóðið",
+        "Eyrarbakkabylgjan"
       ],
       "rett": 2,
-      "skyring": "Jón Gnarr fæddist árið 1967 og á því daginn með bæði páfa og geimförum."
+      "skyring": "Sjávarflóðið er kennt við Háeyri og nefnist Háeyrarflóðið."
     }
   ],
-  "tonlistUSA": "The Lion Sleeps Tonight – The Tokens (1962)",
-  "tonlistUK": "Bohemian Rhapsody – Queen (1976)",
-  "bio": "Star Wars: The Force Awakens (2015)",
+  "tonlistUSA": "All I Want for Christmas Is You – Mariah Carey (1994)",
+  "tonlistUK": "Careless Whisper – George Michael (1984)",
+  "bio": "Lord of the Rings: The Fellowship of the Ring (2001)",
   "ord_dagsins": {
-    "ord": "hjarn",
-    "skyring": "Hjarn er harður eða frosinn snjór, gjarnan með þéttri skel á yfirborðinu."
+    "ord": "Geimur",
+    "skyring": "Rýmið eða alheimurinn allur sem teygir sig út í hið óendanlega."
   },
-  "vissir_thu": "Mercurius páfi tók sér nafnið Jóhannes 2. og er talinn fyrsti páfinn sem skipti um nafn við embættistökuna.",
-  "utvarpspistill": "Í dag, 2. janúar, rifjum við upp að árið 533 varð Mercurius páfi og tók sér nafnið Jóhannes 2. Árið 1959 var Luna 1 skotið á loft og varð fyrsta geimfarið til að komast í nágrenni tunglsins. Hér heima minnumst við Háeyrarflóðsins 1653 og stofnunar Prentarafélagsins 1887. Svo á Jón Gnarr afmæli í dag — maður þarf greinilega bæði geimfar og góðan brandara til að koma janúar almennilega af stað.",
-  "stjornuspa": "Steinbukurinn skipuleggur árið eins og skrifstofustjóri með nýja möppu, en gamalt óafgreitt erindi gæti skotið upp kollinum. Haltu ró þinni, settu góða plötu á fóninn og mundu að jafnvel Luna 1 hitti ekki tunglið.",
+  "vissir_thu": "Árið 1959 varð Luna 1 fyrsta geimfarið til að ná nágrenni tunglsins, sem markaði upphaf geimaldarinnar.",
+  "stjornuspa": "Sem Steinbukur ertu fastur fyrir eins og klettur, en passaðu þig á að klifra ekki of hátt án þess að líta í kringum þig. Leyfðu skemmtilegum óvæntum uppákomum að koma þér á óvart í dag!",
   "mynd": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/500px-Surrender_of_Lord_Cornwallis.jpg",
-    "ar": "1777",
-    "texti": "American Revolutionary War: American forces under the command of George Washington repulsed a British attack at the Battle of the Assunpink Creek near Trenton, New Jersey.",
-    "heimild": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg/500px-RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg",
+    "ar": "1959",
+    "texti": "Sovétríkin skutu Luna 1 á loft, en það var fyrsta geimfarið sem náði að nálgast tunglið.",
+    "heimild": "https://en.wikipedia.org/wiki/Luna_1",
     "breidd": 330,
-    "haed": 218
+    "haed": 418
   },
-  "veitandi": "Azure OpenAI",
-  "uppfaert": "2026-09-26"
+  "veitandi": "Gemini",
+  "uppfaert": "2027-01-02"
 }
